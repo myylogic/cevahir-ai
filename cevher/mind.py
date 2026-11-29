@@ -4,13 +4,8 @@
 
 Everything here reads and writes one table of ties through four calls (``cevher.store``). Nothing is kept per
 experience: a sentence told adds counts to what its contexts were followed by; a dialogue adds counts to what the
-question's words brought, to the answer as it was said, to the answer as it was understood (every derivation that
-gives it, read on the question's own words), and to the frames that explain the answer from the question; and
+question's words brought, to the answer as lived, and to the frames that explain the answer from the question; and
 every way of reading keeps the record of its own claims in the same table.
-
-One operation (docs/architecture/FINAL_FORM.md, section 21): what followed a scene is explained by the cheapest
-derivation from the scene and from what the store holds; the derivation is kept; it is evidence only when an
-experience that did not make it confirms it; the closest reading speaks first, each by its own record.
 
 No word, language, mark or format is named in this file.
 """
@@ -31,7 +26,6 @@ R_CONST, R_CONSTF, R_TONE, R_FEAT = (code_of("\0role const"), code_of("\0role co
 O_TOLD, O_ASKED, O_ANSWER = code_of("\0origin told"), code_of("\0origin asked"), code_of("\0origin answer")
 BOS, END, HOLE = code_of("\0begin"), code_of("\0end"), code_of("\0place")
 R_PRE = code_of("\0role beginning")
-R_SIT, S_TOLD, S_OTHER = code_of("\0role situation"), code_of("\0place told of"), code_of("\0place neither")
 PREFIX = 12                                                  # how long a beginning of a sentence is kept as a context
 R_SEG, F0, F1, F2 = code_of("\0role run"), code_of("\0frame 0"), code_of("\0frame 1"), code_of("\0frame 2")
 NGRAM = 3                                                    # the longest context of words (a bound of a search)
@@ -52,7 +46,6 @@ class Mind:
         self.keep = ledger
         self.frames_tried = 0
         self.widen = True                                    # a constant the store can explain is opened
-        self.understood = True                               # a dialogue is also kept as it was understood
         self.reading = False                                 # while something is only read, nothing is written
         self.rewound: Optional[dict] = None                  # with a ledger: (key, value, the moment of a forgotten
         #                                                      write) -> the moment the tie had before that write
@@ -314,70 +307,6 @@ class Mind:
             items = self._parsed[sk] = self.spell[sk][len(SKELETON):].split(" ")
         return items
 
-    def _as_said(self, sk: int) -> bool:
-        """A skeleton every unit of which is its own: the answer as it was said, derived from nothing."""
-        return all(item == "*" for item in self._items(sk))
-
-    def _rule(self, c: tuple) -> bool:
-        """A claim made by a derivation (of a frame, or of the question itself), not by the answer as said."""
-        return bool(c[7]) or not self._as_said(c[5])
-
-    def _situation(self, qc: tuple, holes: tuple, memo: dict, depth: int) -> int:
-        """What the open places of a frame hold in this question: each a unit (one word, or a stretch the mind
-        answers on its own), a stretch something was told of, or neither. A way of reading keeps its record by
-        this situation: confirmed with units in its places, it is not thereby believed with an arbitrary stretch
-        of words in one. 0 where every place holds a unit."""
-        sit = 0
-        for h, (i, j) in enumerate(holes):
-            if j - i > 1 and self._answer(qc[i:j], memo, depth + 1) is None:
-                sit = mix(sit or R_SIT, mix(h + 1, S_TOLD if self.next(qc[i:j]) is not None else S_OTHER))
-        return sit
-
-    def _record(self, fcode: int, sk: int, sit: int = 0) -> float:
-        """The belief in a way of reading, in a situation: the rule on its record there."""
-        right, tried = self._way(fcode, sit)
-        return rule(self.S.get(right, sk), self.S.get(tried, sk))
-
-    @staticmethod
-    def _way(fcode: int, sit: int = 0) -> Tuple[int, int]:
-        """The keys of a way's record in a situation: (right, tried)."""
-        if not sit:
-            return mix(R_WAY, fcode), mix(R_WAYT, fcode)
-        return mix(mix(R_WAY, fcode), sit), mix(mix(R_WAYT, fcode), sit)
-
-    def _as_lived(self, sk: int, elements: tuple, holes: tuple) -> Optional[list]:
-        """A frame's skeleton written as a reading of the question itself: every reference to an open place
-        becomes references to the words that stood in it."""
-        place_of, at, h = {}, 0, 0
-        for e, el in enumerate(elements):
-            if el == HOLE:
-                i, j = holes[h]
-                place_of["h%d" % h] = list(range(i, j))
-                at, h = j, h + 1
-            else:
-                place_of["k%d" % e] = [at]
-                at += 1
-
-        def again(refs: str, sep: str) -> str:
-            return sep.join("k%d" % q for r in refs.split(sep) for q in place_of[r])
-        out = []
-        for item in self._items(sk):
-            kind = item[0]
-            if kind == "c":
-                out += ["c:k%d" % q for q in place_of[item[2:]]]
-            elif kind == "r":
-                if len(place_of[item[2:]]) != 1:
-                    return None
-                out.append("r:k%d" % place_of[item[2:]][0])
-            elif kind == "a":
-                out.append("a:" + again(item[2:], ","))
-            elif kind == "x":
-                refs, variant = item[2:].split(":")
-                out.append("x:" + again(refs, "+") + ":" + variant)
-            else:
-                out.append(item)
-        return out
-
     @staticmethod
     def _ref(ref: str, elements: tuple, holes: tuple, qc: tuple) -> tuple:
         if ref[0] == "h":
@@ -575,10 +504,8 @@ class Mind:
 
     def claims(self, qc: tuple, memo: dict, depth: int = 0, silent: bool = False) -> list:
         """Every claim the store makes for a question: (places kept, the way's belief, the claim's belief, the
-        answer, frame, skeleton, elements, open places, the situation). The question with no place open has the
-        answer as it was said and every derivation that gave it (the question as understood); a frame is believed
-        by its record in the situation its places are in here. With ``silent``, also the claims of ways not
-        believed at the line (to keep their record)."""
+        answer, frame, skeleton, elements, open places). With ``silent``, also the claims of ways not believed at
+        the line (to keep their record)."""
         out = []
         for fcode, holes in self._frames(qc, memo):
             ways = self.S.vals(mix(R_KNOWN, fcode))
@@ -587,14 +514,13 @@ class Mind:
                 continue
             elements = self.elements_of(qc, holes)
             spec = len(qc) - sum(j - i for i, j in holes)
-            sit = self._situation(qc, holes, memo, depth)
             for sk, _, _ in ways:
-                e_way = self._record(fcode, sk, sit)
+                e_way = rule(self.S.get(mix(R_WAY, fcode), sk), self.S.get(mix(R_WAYT, fcode), sk))
                 if e_way < LINE and not silent:
                     continue
                 got = self._fill(elements, holes, fcode, sk, qc, memo, depth)
                 if got is not None:
-                    out.append((spec, e_way, min(e_way, got[1]), got[0], fcode, sk, elements, holes, sit))
+                    out.append((spec, e_way, min(e_way, got[1]), got[0], fcode, sk, elements, holes))
         return out
 
     @staticmethod
@@ -629,15 +555,12 @@ class Mind:
 
     def asks(self, q: List[str]) -> bool:
         """Whether an utterance is, to this mind, a question: one it knows how to read (the utterance with places
-        open is a frame whose way is believed with what those places hold here), whether or not it has anything
-        to answer it with."""
+        open is a frame whose way is believed), whether or not it has anything to answer it with."""
         qc, memo = self.codes(q), {}
         for fcode, holes in self._frames(qc, memo):
             if holes:
-                ways = self.S.vals(mix(R_KNOWN, fcode))
-                if ways:
-                    sit = self._situation(qc, holes, memo, 0)
-                    if any(self._record(fcode, sk, sit) >= LINE for sk, _, _ in ways):
+                for sk, _, _ in self.S.vals(mix(R_KNOWN, fcode)):
+                    if rule(self.S.get(mix(R_WAY, fcode), sk), self.S.get(mix(R_WAYT, fcode), sk)) >= LINE:
                         return True
         return False
 
@@ -649,20 +572,14 @@ class Mind:
         said = self.chosen(self.claims(qc, {}))
         if said is None:
             return
-        if self._rule(said):                                 # a derivation: one more claim that was not right
-            self._add(self._way(said[4], said[8])[1], said[5])
-        else:                                                # the answer as said: each of its tokens is spoken against
+        if said[7]:                                          # a frame's way: one more claim that was not right
+            self._add(mix(R_WAYT, said[4]), said[5])
+        else:                                                # a memory: each of its tokens is spoken against
             for p in range(len(self._items(said[5]))):
                 self._bump(fold((said[4], said[5], p), R_CONST))
 
     def tone(self, fcode: int, sk: int) -> int:
         vs = self.S.vals(fold((fcode, sk), R_TONE))
-        if not vs and not self._as_said(sk):                 # the question as understood: the tone it was said in
-            for other, _, _ in self.S.vals(mix(R_KNOWN, fcode)):
-                if self._as_said(other):
-                    vs = self.S.vals(fold((fcode, other), R_TONE))
-                    if vs:
-                        break
         return vs[0][0] if vs else 0
 
     def answer(self, toks: List[str]) -> Optional[Tuple[List[str], float, str]]:
@@ -845,39 +762,36 @@ class Mind:
                 out.append(items)
         return tuple(elements), tuple(holes), out
 
-    def _born(self, fcode, sk, elements, holes, qc, ac, mk, memo, told) -> bool:
-        """A way of reading is written, unless the store holds it. The answer as it was said (no place open, every
-        unit its own) is a fact lived once. A derivation is a rule read from one dialogue, whether it is a frame
-        (places open) or a reading of the question itself (no place open): it has no confirmation until a dialogue
-        that did not make it confirms it, and says nothing until then."""
+    def _born(self, fcode, sk, elements, holes, qc, ac, mk, memo, told) -> None:
+        """A way of reading is written, unless the store holds it. The answer as lived (no place open) is a fact
+        lived once. A frame is a rule read from one dialogue: it has no confirmation until a dialogue that did not
+        make it confirms it, and says nothing until then."""
         if self.S.get(mix(R_KNOWN, fcode), sk):
-            return False
-        said = not holes and self._as_said(sk)
-        consts = [(p, ac[p]) for p in range(len(ac))] if said else self._fit(elements, holes, sk, qc, ac, memo)
-        if consts is None:
-            return False                                     # it does not give the answer it was read from
+            return
+        if holes and self._fit(elements, holes, sk, qc, ac, memo) is None:
+            return                                           # it does not give the answer it was read from
         told["new"] = told.get("new", 0) + 1
         self._add(mix(R_KNOWN, fcode), sk)
-        if said:
+        if not holes:
             self._add(mix(R_WAY, fcode), sk)
             self._add(mix(R_WAYT, fcode), sk)
-        elif holes:
+        else:
             self._add(mix(R_BIRTH, mix(fcode, sk)), mix(F0, memo[("runs", qc)][0][len(qc)]))
-        self._write_consts(fcode, sk, consts, holes, qc, mk if said or holes else 0)
-        return True
+        self._write_consts(fcode, sk, [(p, ac[p]) for p in range(len(ac))] if not holes else
+                           self._fit(elements, holes, sk, qc, ac, memo) or [], holes, qc, mk)
 
-    def _open_constant(self, said, qc, ac, mk, memo, told):
+    def _open_constant(self, said, qc, ac, mk, memo, told) -> None:
         """A token of a skeleton's own that the store can now explain is no longer its own: where the way that
         foresaw the answer keeps a token which is a word of the frame itself, or what such a word brings, the
         frame with that word open and the token read from it is written (a wider frame, read from one that was
         just confirmed)."""
-        fcode, sk, elements, holes = said[4:8]
+        _, _, _, _, fcode, sk, elements, holes = said
         items = self._items(sk)
         if "*" not in items or len(holes) >= 2:
-            return None
+            return
         consts = self._fit(elements, holes, sk, qc, ac, memo)
         if not consts:
-            return None
+            return
         inside = {i for a, b in holes for i in range(a, b)}
         for i in range(len(qc)):
             if i in inside:
@@ -933,11 +847,9 @@ class Mind:
                 else:
                     new_items.append(item)
             run = memo[("runs", qc)]
-            fwide, swide = self.frame_code(run, len(qc), wider), self._skeleton(new_items)
-            if self._born(fwide, swide, tuple(els), wider, qc, ac, mk, memo, told):
-                return fwide, swide, tuple(els), wider
-            return None
-        return None
+            self._born(self.frame_code(run, len(qc), wider), self._skeleton(new_items), tuple(els), wider, qc, ac, mk,
+                       memo, told)
+            return
 
     def watch(self, q: List[str], a: List[str], mark: str = "") -> dict:
         """A dialogue lived: the question's body, the answer's body, the answer's closing mark."""
@@ -956,79 +868,54 @@ class Mind:
                     continue
                 elements = self.elements_of(qc, holes)
                 spec = len(qc) - sum(j - i for i, j in holes)
-                sit = self._situation(qc, holes, memo, 0)    # (a way's record is the record of this situation)
                 for sk, _, _ in ways:
                     claim = self._fill(elements, holes, fcode, sk, qc, memo, 0)
                     if claim is not None:
-                        e_way = self._record(fcode, sk, sit)
-                        made.append((spec, e_way, min(e_way, claim[1]), claim[0], fcode, sk, elements, holes, sit))
+                        e_way = rule(self.S.get(mix(R_WAY, fcode), sk), self.S.get(mix(R_WAYT, fcode), sk))
+                        made.append((spec, e_way, min(e_way, claim[1]), claim[0], fcode, sk, elements, holes))
                     consts = self._fit(elements, holes, sk, qc, ac, memo)
                     if consts is not None:
-                        fits.append((fcode, sk, consts, holes, claim is not None and claim[0] == ac, elements))
+                        fits.append((fcode, sk, consts, holes, claim is not None and claim[0] == ac))
             said = self.chosen(made)
             right = [c for c in made if c[3] == ac]
             told["claims"] = len(made)
             told["said"] = None if said is None else said[3] == ac
-            # 2. the records. Every way that would have been right is believed more, unless this dialogue is no
-            # test of it (a rule is tested on what did not make it): a frame, in the very dialogue it was read
-            # from; a reading of the question itself, where the answer is the one that was said before (it was
-            # read from that answer). The way that would have spoken, and wrongly, is believed less; so is the
-            # answer as said, where it was believed, said otherwise, and another reading of the same question
-            # foresaw what came (where none did, the change is news, and the answer as said is corrected below).
+            # 2. the records. Every way that would have been right is believed more, unless this is the very
+            # dialogue it was read from (a rule is tested on what did not make it). The way that would have
+            # spoken, and wrongly, is believed less.
             here = mix(F0, memo[("runs", qc)][0][len(qc)])
-            as_before = any(c[3] == ac for c in made if not self._rule(c))
             for c in right:
                 if c[7] and self.S.get(mix(R_BIRTH, mix(c[4], c[5])), here):
                     continue
-                if not c[7] and as_before and self._rule(c):
-                    continue
-                right_key, tried_key = self._way(c[4], c[8])
-                self._add(tried_key, c[5])
-                self._add(right_key, c[5])
-            if said is not None and said[3] != ac and self._rule(said):
-                self._add(self._way(said[4], said[8])[1], said[5])
-            if any(not c[7] for c in right):
-                for c in made:
-                    if not self._rule(c) and c[3] != ac and c[2] >= LINE:
-                        self._add(mix(R_WAYT, c[4]), c[5])
+                self._add(mix(R_WAYT, c[4]), c[5])
+                self._add(mix(R_WAY, c[4]), c[5])
+            if said is not None and said[3] != ac and said[7]:
+                self._add(mix(R_WAYT, said[4]), said[5])     # (a memory is not a rule: it is corrected below)
             # 3. a way whose structure gives the answer, but which did not say it, learns the tokens of its own
             # (each way learns from what it did not foresee, whoever else did)
-            for fcode, sk, consts, holes, foresaw, _ in fits:
+            for fcode, sk, consts, holes, foresaw in fits:
                 if not foresaw:
-                    self._write_consts(fcode, sk, consts, holes, qc, mk if holes or self._as_said(sk) else 0)
+                    self._write_consts(fcode, sk, consts, holes, qc, mk)
             run = memo[("runs", qc)]
-            derived = [(f[0], f[1], f[5], f[3]) for f in fits if f[3]]       # the frames that give the answer
             if said is not None and said[3] == ac:
                 told["right"] = 1
                 if self.widen:
-                    wider = self._open_constant(said, qc, ac, mk, memo, told)
-                    if wider:
-                        derived.append(wider)
-            if not any(not f[3] and self._as_said(f[1]) for f in fits):
-                # 4. the answer as it was said is written, where the store holds no memory of the question (one it
-                # holds was confirmed or corrected above): a dialogue lived leaves its own trace, whoever foresaw it
-                self._born(here, self._skeleton(["*"] * len(ac)), qc, (), qc, ac, mk, memo, told)
+                    self._open_constant(said, qc, ac, mk, memo, told)
+            if not any(not f[3] for f in fits):
+                # 4. the answer as lived is written, where the store holds no memory of the question (one it holds
+                # was confirmed or corrected above): a dialogue lived leaves its own trace, whoever foresaw it
+                self._born(mix(F0, run[0][len(qc)]), self._skeleton(["*"] * len(ac)), qc, (), qc, ac, mk, memo, told)
             if not any(c[7] for c in right):
                 # 5. no frame would have given the answer (the mind may remember it, but that is not to have read
                 # it from the question): the frame that explains the answer from the question and from what the
                 # store holds now is written
                 got = self.explain(qc, ac, memo)
                 if got is not None and len(got[1]) <= 2:         # a frame is read with at most two places open
-                    fnew = self.frame_code(run, len(qc), got[1])
                     for items in got[2]:
-                        snew = self._skeleton(items)
-                        if self._born(fnew, snew, got[0], got[1], qc, ac, mk, memo, told):
-                            derived.append((fnew, snew, got[0], got[1]))
+                        self._born(self.frame_code(run, len(qc), got[1]), self._skeleton(items), got[0], got[1],
+                                   qc, ac, mk, memo, told)
                 elif got is not None:
                     told["wider"] = 1
-            # 5b. the question as understood: every derivation that gives the answer is also kept as a reading
-            # of this very question, on its own words. What was lived is remembered as it was understood, not
-            # only as it sounded: asked again after what it was derived from has changed, it is derived again.
-            if self.understood:
-                for fcode, sk, elements, holes in derived:
-                    items = self._as_lived(sk, elements, holes)
-                    if items is not None:
-                        self._born(here, self._skeleton(items), qc, (), qc, ac, mk, memo, told)
             # 6. what each word of the question brings
             qs, as_ = sorted(set(qc)), sorted(set(ac))
             self._bump(R_REL)
