@@ -392,7 +392,21 @@ def test_forgetting_leaves_cevahir_as_it_was_and_nothing_of_the_entry_anywhere(t
     assert c.reply("walk twice") == "W W ."
 
 
-def test_entries_forgotten_in_any_order_leave_the_same_mind(tmp_path):
+def test_a_silent_turn_judged_wrong_first_is_forgotten_with_its_moments():
+    c = Cevahir(ledger=True)
+    c.converse("kimse bunu bilmez")                          # silent, judged wrong, before anything else was lived:
+    c.feedback(False)                                        # it writes at a moment of its own, not at moment 0
+    c.tell("okul mavi .")
+    before = c.state_digest()
+    c.converse("okul mavi")
+    c.feedback(False)
+    c.tell("okul yeşil .")
+    for k in range(len(c.entries) - 1, 1, -1):
+        c.forget(k)
+    assert c.state_digest() == before
+
+
+def test_entries_forgotten_in_another_order_leave_the_same_mind_where_nothing_gave_way(tmp_path):
     def life(c):
         c.tell("halının rengi mavi .")
         c.watch("halının rengi ne ?", "mavi")

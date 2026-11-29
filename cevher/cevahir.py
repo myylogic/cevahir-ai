@@ -366,7 +366,9 @@ class Cevahir:
         self._letters(stream, e)
         q, _ = body(tokens(said))
         if answer:
-            self.mind.wrong(q)
+            self.mind.wrong(q)                               # (it moves the clock on)
+        else:
+            self.mind.clock += 1                             # every entry writes at a moment of its own
         self.mind.sequence(self.mind.codes(q), O_ASKED)
         self._end(e, "converse, judged wrong", said + " | " + answer, stream)
 
@@ -375,8 +377,12 @@ class Cevahir:
         that gave way to it is put back; and its text is destroyed wherever Cevahir keeps text: in the library of
         told sentences, in the ledger, in the history, and in the spellings (a word only this entry spelled is no
         longer spelled). Forgetting the entry lived last leaves Cevahir as it was before the entry
-        (``state_digest`` is equal). Forgetting an earlier one takes back what that entry wrote; what later
-        entries wrote because of it is theirs and stays."""
+        (``state_digest`` is equal), and so does forgetting the entries lived last, the last first. Forgetting an
+        earlier one takes back what that entry wrote; what later entries wrote because of it is theirs and stays.
+        Entries lived last forgotten in another order leave Cevahir as it was only where no tie gave way while
+        they were lived (a key that held more than seven values, or a full table): a tie put back where another
+        has since taken its place does not always find its place again (measured on random lives: 12 of 60 with
+        room, 5 of 8 in full tables)."""
         if self.entries is None:
             raise ValueError("Cevahir keeps no ledger (Cevahir(ledger=True))")
         self.flush()
