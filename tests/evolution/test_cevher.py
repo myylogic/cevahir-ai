@@ -138,6 +138,67 @@ def test_a_dialogue_lived_is_remembered_and_the_newest_answer_holds():
     assert c.reply("kedi ne yapar") == "kedi uyur"
 
 
+def test_a_dialogue_is_kept_as_it_was_understood_and_not_only_as_it_sounded():
+    c = Cevahir(ledger=True)
+    c.tell("benim adım ali .")
+    c.watch("benim adım ne ?", "senin adın ali .")
+    c.tell("benim adım kerem .")
+    # shown with one value, nothing tells what was said from what was meant: the answer as it was said holds
+    assert c.reply("benim adım ne ?") == "senin adın ali ."
+    c.watch("benim adım ne ?", "senin adın kerem .")         # the derivation foresaw what the answer as said did not
+    before, n = c.state_digest(), len(c.entries)
+    assert c.converse("benim adım deniz .") == ""            # a statement is lived as told and not answered
+    assert c.converse("benim adım ne ?") == "senin adın deniz ."
+    assert c.converse("bugün hava çok güzel .") == ""
+    assert c.converse("benim adım ne ?") == "senin adın deniz ."
+    c.tell("benim adım ece .")
+    assert c.reply("benim adım ne ?") == "senin adın ece ."  # derived again from what was told last
+    assert c.reply("senin adın ne ?") == ""                  # the reading is of that question, not of others
+    for k in range(len(c.entries) - 1, n - 1, -1):           # (the turn that waits is lived, then all are forgotten)
+        c.forget(k)
+    assert c.state_digest() == before and c.reply("benim adım ne ?") == "senin adın kerem ."
+
+
+def test_a_reading_of_a_question_says_nothing_until_an_answer_that_differs_confirms_it():
+    c = Cevahir()
+    for _ in range(3):                                       # the same dialogue three times: no test of how it was
+        c.tell("kedimin adı pamuk .")                        # understood (it was read from that very answer)
+        c.watch("kedimin adı ne ?", "kedinin adı pamuk .")
+    c.tell("kedimin adı duman .")
+    assert c.reply("kedimin adı ne ?") == "kedinin adı pamuk ."
+    c.watch("kedimin adı ne ?", "kedinin adı duman .")
+    c.tell("kedimin adı zeytin .")
+    assert c.reply("kedimin adı ne ?") == "kedinin adı zeytin ."
+    c.watch("kedimin adı ne ?", "kedinin adı pamuk .")       # a reading that spoke, and wrongly, is believed less,
+    c.watch("kedimin adı ne ?", "kedinin adı pamuk .")       # and the answer as said is believed again
+    c.tell("kedimin adı boncuk .")
+    assert c.reply("kedimin adı ne ?") == "kedinin adı pamuk ."
+
+
+def test_a_way_of_reading_keeps_its_record_by_what_its_places_hold():
+    c = Cevahir(ledger=True)
+    c.watch("günaydın", "günaydın")                          # two greetings, each answered with itself: the frame
+    c.watch("merhaba", "merhaba")                            # "anything -> the same" is read from one, confirmed by
+    assert c.reply("selam") == "selam"                       # the other, and holds for a word
+    assert c.reply("bugün hava çok güzel") == ""             # not for a stretch of words that is nothing on its own:
+    assert not c.mind.asks(["bugün", "hava", "çok", "güzel"])            # with such a stretch it was never confirmed
+    c.converse("bugün hava çok güzel .")
+    c.flush()
+    assert c.entries[-1]["kind"] == "tell"                   # so the statement is no question: it was told
+    assert c.reply("bugün hava çok güzel") == ""             # and told once more, it is still not said back
+    for _ in range(2):
+        for q, a in SCAN_LIFE:
+            c.watch(q, a + " .")
+    assert c.reply("zap twice and walk left") == "Z Z T W ."             # a whole in a place is a unit, as a word is
+    # a way confirmed with what something was told of in its place is believed there (and only there)
+    for thing, colour in (("masanın", "kahverengi"), ("defterin", "sarı"), ("perdenin", "mor")):
+        c.tell("%s rengi %s ." % (thing, colour))
+        c.watch("%s rengi ne ?" % thing, colour)
+    c.tell("halının rengi mavi .")
+    assert c.reply("halının rengi ne ?") == "mavi"
+    assert c.reply("kilimin rengi ne ?") == ""               # nothing was told of it
+
+
 def test_what_is_told_of_a_kind_is_said_of_a_member_never_asked():
     c = Cevahir()
     for _ in range(2):
