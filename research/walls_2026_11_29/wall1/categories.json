@@ -1,0 +1,21 @@
+{
+ "what": "Turkish words in categories, written by the builder before any similarity was computed, to judge whether counted similarity puts words of one category together. Words with two common meanings in lower case were left out (for example 'altı' six or under it, 'yedi' seven or ate, 'hala' aunt or still, 'kanun' an instrument or a law).",
+ "categories": {
+  "hayvan": ["kedi", "köpek", "inek", "koyun", "keçi", "aslan", "kaplan", "ayı", "fil", "tavşan"],
+  "renk": ["kırmızı", "mavi", "yeşil", "sarı", "siyah", "beyaz", "mor", "turuncu", "pembe", "gri"],
+  "şehir": ["ankara", "istanbul", "izmir", "bursa", "antalya", "adana", "konya", "trabzon", "samsun", "erzurum"],
+  "ülke": ["almanya", "fransa", "italya", "ispanya", "rusya", "japonya", "çin", "hindistan", "mısır", "yunanistan"],
+  "meslek": ["doktor", "öğretmen", "mühendis", "avukat", "hemşire", "polis", "asker", "çiftçi", "mimar", "gazeteci"],
+  "sayı": ["iki", "üç", "dört", "beş", "sekiz", "dokuz", "on", "yirmi", "otuz", "kırk"],
+  "ay": ["ocak", "şubat", "mart", "nisan", "mayıs", "haziran", "temmuz", "ağustos", "eylül", "ekim"],
+  "gün": ["pazartesi", "salı", "çarşamba", "perşembe", "cuma", "cumartesi", "pazar"],
+  "vücut": ["kol", "bacak", "ayak", "göz", "kulak", "burun", "ağız", "kalp", "mide", "parmak"],
+  "yiyecek": ["peynir", "süt", "bal", "zeytin", "domates", "patates", "elma", "armut", "üzüm", "karpuz"],
+  "element": ["demir", "bakır", "altın", "gümüş", "kurşun", "çinko", "oksijen", "hidrojen", "karbon", "azot"],
+  "çalgı": ["piyano", "keman", "gitar", "flüt", "davul", "bağlama", "trompet", "klarnet", "çello", "akordeon"],
+  "spor": ["futbol", "basketbol", "voleybol", "tenis", "güreş", "boks", "yüzme", "atletizm", "hentbol", "golf"],
+  "gezegen": ["merkür", "venüs", "mars", "jüpiter", "satürn", "uranüs", "neptün", "plüton"],
+  "akraba": ["anne", "baba", "kardeş", "abla", "dede", "nine", "amca", "dayı", "teyze", "torun"],
+  "dil": ["türkçe", "ingilizce", "almanca", "fransızca", "arapça", "farsça", "rusça", "italyanca", "ispanyolca", "japonca"]
+ }
+}
