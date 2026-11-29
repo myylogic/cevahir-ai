@@ -172,11 +172,11 @@ def test_asking_changes_nothing():
 
 def test_forgetting_an_entry_leaves_the_substance_as_if_it_had_never_been_lived():
     c = Cevahir(ledger=True)
-    empty = c.digest()
+    empty, empty_state = c.digest(), c.state_digest()
     for q, a in SCAN_LIFE:
         c.watch(q, a + " .")
     c.tell("Kedi süt içer ve uyur.")
-    kept, kept_moments = c.digest(), c.moments()
+    kept, kept_moments, kept_state = c.digest(), c.moments(), c.state_digest()
     c.read("Ankara Türkiye'nin başkentidir. İstanbul en kalabalık şehirdir. " * 80)      # a long text, many ties at once
     c.watch("gizli söz nedir ?", "mavi fil .")
     c.converse("zap twice")
@@ -184,11 +184,11 @@ def test_forgetting_an_entry_leaves_the_substance_as_if_it_had_never_been_lived(
     assert c.reply("gizli söz nedir ?") == "mavi fil ."
     for k in range(len(c.entries) - 1, len(SCAN_LIFE), -1):
         c.forget(k)
-    assert c.digest() == kept and c.moments() == kept_moments
+    assert c.digest() == kept and c.moments() == kept_moments and c.state_digest() == kept_state
     assert c.reply("gizli söz nedir ?") == ""
     for k in range(len(SCAN_LIFE), -1, -1):
         c.forget(k)
-    assert c.digest() == empty                               # forgotten to the last entry: nothing is left
+    assert c.digest() == empty and c.state_digest() == empty_state       # forgotten to the last entry: nothing is left
 
 
 def test_forgetting_is_exact_in_a_full_table_too():
@@ -198,14 +198,14 @@ def test_forgetting_is_exact_in_a_full_table_too():
     text = lambda n: " ".join(rng.choice(words) for _ in range(n)) + ". "
     c.read("".join(text(12) for _ in range(6000)))
     assert c.store.let_go + c.store.not_kept > 0 and c.letters.T.let_go > 0
-    before, moments = c.digest(), c.moments()
+    before, moments, state = c.digest(), c.moments(), c.state_digest()
     c.read("".join(text(12) for _ in range(600)))
     c.watch("bu ne ?", "bir deneme .")
     assert c.reply("bu ne ?") == "bir deneme ."               # what is new finds a place in a full table
     assert c.digest() != before
     c.forget(len(c.entries) - 1)
     c.forget(len(c.entries) - 2)
-    assert c.digest() == before and c.moments() == moments
+    assert c.digest() == before and c.moments() == moments and c.state_digest() == state
 
 
 def test_a_long_text_is_written_a_group_of_sentences_at_a_time_and_forgotten_exactly(monkeypatch):
@@ -217,11 +217,11 @@ def test_a_long_text_is_written_a_group_of_sentences_at_a_time_and_forgotten_exa
     c = Cevahir(budget_mb=OVERHEAD_MB + 1, ledger=True)
     c.read("".join(" ".join(rng.choice(words) for _ in range(9)) + ". " for _ in range(4000)))
     assert c.store.let_go + c.store.not_kept > 0
-    before, moments = c.digest(), c.moments()
+    before, moments, state = c.digest(), c.moments(), c.state_digest()
     c.read(text)
     assert c.digest() != before
     c.forget(len(c.entries) - 1)
-    assert c.digest() == before and c.moments() == moments
+    assert c.digest() == before and c.moments() == moments and c.state_digest() == state
     groups = list(module._groups(text, False))
     assert len(groups) == 40 and sum(len(g) for g, _, _ in groups) == 2500
     again = [s for _, x, y in groups for g, _, _ in module._groups(text[x:y], False) for s in g]
@@ -231,12 +231,12 @@ def test_a_long_text_is_written_a_group_of_sentences_at_a_time_and_forgotten_exa
 def test_source_code_read_by_lines_is_forgotten_exactly():
     c = Cevahir(ledger=True)
     c.read("Ankara Türkiye'nin başkentidir. İstanbul en kalabalık şehirdir. " * 80)
-    before = c.digest()
+    before, state = c.digest(), c.state_digest()
     code = "\n".join("x%d = f ( %d ) . y%d + z" % (i % 50, i % 7, i % 11) for i in range(3000))
     c.read(code, code=True)                                  # each line a sentence, whatever marks stand in it
     assert c.digest() != before
     c.forget(len(c.entries) - 1)
-    assert c.digest() == before
+    assert c.digest() == before and c.state_digest() == state
 
 
 def test_a_long_file_is_given_a_piece_at_a_time():
@@ -322,18 +322,137 @@ def test_forgetting_brings_back_what_was_told_last():
     c.tell("halının rengi mavi .")
     c.tell("halının rengi sarı .")
     assert c.reply("halının rengi ne ?") == "sarı"
-    digest, moments = c.digest(), c.moments()
+    digest, moments, state = c.digest(), c.moments(), c.state_digest()
     c.tell("halının rengi mavi .")                           # said again: the tie is an old one, written last now
     assert c.reply("halının rengi ne ?") == "mavi"
     c.forget(len(c.entries) - 1)
-    assert c.digest() == digest and c.moments() == moments
+    assert c.digest() == digest and c.moments() == moments and c.state_digest() == state
     assert c.reply("halının rengi ne ?") == "sarı"           # as if the last telling had never been lived
     long = "halının rengi mavi . " + "Ankara Türkiye'nin başkentidir. İstanbul en kalabalık şehirdir. " * 80
     c.read(long)                                             # the same, where a long text said it (many ties at once)
     assert c.reply("halının rengi ne ?") == "mavi"
     c.forget(len(c.entries) - 1)
-    assert c.digest() == digest and c.moments() == moments
+    assert c.digest() == digest and c.moments() == moments and c.state_digest() == state
     assert c.reply("halının rengi ne ?") == "sarı"
+
+
+def _held_anywhere(c, folder, words):
+    """The words of a list that are found anywhere Cevahir keeps text: the library, the spellings, the history,
+    the ledger, and the file a mind is kept in."""
+    import os
+    import zlib
+    c.save(os.path.join(folder, "kept"))
+    with np.load(os.path.join(folder, "kept", "cevher.npz")) as z:
+        kept = b"".join(z[name].tobytes() for name in z.files if z[name].dtype == np.uint8)
+    c._ledger.seek(0)
+    raw, ledger = c._ledger.read(), b""
+    for e in c.entries:
+        piece = raw[e["at"]:e["at"] + e["size"]]
+        if e["forgotten"]:
+            assert piece == bytes(e["size"])                 # a forgotten entry is erased where it was kept
+        else:
+            ledger += zlib.decompress(piece)
+    spelled = {c.mind.spell.get(int(code)) for code in c.mind.spell.state()["codes"]}
+    history = " ".join(e["text"] for e in c.entries).lower()
+    out = []
+    for w in words:
+        b = w.encode("utf-8")
+        if b in bytes(c.telling.blob) or b in kept or b in ledger or w in spelled or w in history \
+                or w in c.telling.words or w in c.telling.heard:
+            out.append(w)
+    return out
+
+
+def test_forgetting_leaves_cevahir_as_it_was_and_nothing_of_the_entry_anywhere(tmp_path):
+    c = Cevahir(ledger=str(tmp_path))
+    for q, a in SCAN_LIFE[:6]:
+        c.watch(q, a + " .")
+    c.tell("Kedi süt içer ve uyur.")
+    c.converse("merhaba")                                    # a turn nobody judged: lived when the next thing happens
+    c.flush()
+    before, n = c.state_digest(), len(c.entries)
+    secret = ["zümrütanka", "kafdağı", "simurg", "hüdhüd", "semender"]
+    c.tell("Zümrütanka Kafdağı'nda yaşar.")
+    c.watch("zümrütanka nerede yaşar ?", "Zümrütanka Kafdağı'nda yaşar.")
+    c.read("Simurg otuz kuştur. Simurg kendini arar.")       # a short text: a sentence at a time, kept to be told
+    c.read("Ankara Türkiye'nin başkentidir. Hüdhüd yol gösterir. " * 80)      # a long one: many ties at once
+    c.converse("zümrütanka nerede yaşar ?")
+    c.feedback(True)
+    c.converse("hüdhüd kimdir ?")
+    c.feedback(False)
+    c.converse("semender ateşte yaşar")
+    c.flush()
+    assert c.state_digest() != before
+    assert _held_anywhere(c, str(tmp_path), secret) == secret
+    for k in range(len(c.entries) - 1, n - 1, -1):
+        assert c.forget(k)["forgotten"]
+    assert c.state_digest() == before                        # everything it holds, not the ties alone
+    assert _held_anywhere(c, str(tmp_path), secret) == []
+    assert all(e["text"] == "" for e in c.entries[n:])
+    assert c.reply("walk twice") == "W W ."
+
+
+def test_entries_forgotten_in_any_order_leave_the_same_mind(tmp_path):
+    def life(c):
+        c.tell("halının rengi mavi .")
+        c.watch("halının rengi ne ?", "mavi")
+        c.tell("perdenin rengi mor .")
+        c.watch("perdenin rengi ne ?", "mor")
+        return c.state_digest(), len(c.entries)
+    late = [("tell", "ali ankara da ."), ("tell", "ali izmir de ."), ("tell", "ali ankara da ."),
+            ("tell", "ali ankara da ."), ("watch", "ali nerede ?", "ali ankara da ."),
+            ("read", "Leylek göç eder. Ali ankara da. " * 150), ("read", "Leylek göç eder. Turna da göç eder. " * 150),
+            ("tell", "turna bir kuştur .")]
+    for order in ([7, 6, 5, 4, 3, 2, 1, 0], [0, 1, 2, 3, 4, 5, 6, 7], [2, 3, 5, 6, 0, 7, 1, 4], [6, 5, 3, 2, 7, 4, 0, 1]):
+        c = Cevahir(ledger=True)
+        before, n = life(c)
+        for item in late:
+            getattr(c, item[0])(*item[1:])
+        for i in order:
+            c.forget(n + i)
+        assert c.state_digest() == before, order
+    # the moment of a tie two forgotten entries wrote is the moment of the write that is still lived
+    c = Cevahir(ledger=True)
+    life(c)
+    c.tell("kapının rengi beyaz .")
+    c.watch("kapının rengi ne ?", "beyaz")
+    c.tell("masanın rengi sarı .")
+    c.tell("masanın rengi yeşil .")
+    n = len(c.entries)
+    c.tell("masanın rengi sarı .")
+    c.tell("masanın rengi sarı .")
+    assert c.reply("masanın rengi ne ?") == "sarı"
+    c.forget(n)                                              # the earlier of the two first
+    c.forget(n + 1)
+    assert c.reply("masanın rengi ne ?") == "yeşil"          # what was told last, of what is still lived
+
+
+def test_an_earlier_entry_forgotten_takes_its_text_and_leaves_what_was_lived_since(tmp_path):
+    c = Cevahir(ledger=str(tmp_path))
+    c.tell("masanın rengi kahverengi .")
+    c.watch("masanın rengi ne ?", "kahverengi")
+    c.tell("defterin rengi sarı .")
+    c.watch("defterin rengi ne ?", "sarı")
+    n = len(c.entries)
+    c.tell("Karakulak dağda avlanır.")                       # two words only this entry holds, and one a later one has
+    c.tell("perdenin rengi mor .")
+    c.watch("perdenin rengi ne ?", "mor")
+    c.tell("Vaşak dağda yaşar.")
+    c.forget(n)
+    assert _held_anywhere(c, str(tmp_path), ["karakulak", "avlanır", "dağda"]) == ["dağda"]
+    assert c.reply("perdenin rengi ne ?") == "mor" and c.reply("masanın rengi ne ?") == "kahverengi"
+    assert c.forget(n) == {"forgotten": False}               # an entry is forgotten once
+    c.forget(len(c.entries) - 1)                             # the last entry that held the word they shared
+    assert _held_anywhere(c, str(tmp_path), ["dağda", "vaşak"]) == []
+
+
+def test_what_is_only_asked_is_kept_nowhere():
+    c = _taught(SCAN_LIFE, ledger=True)
+    before = c.state_digest()
+    assert c.reply("flibbertigibbet twice") in ("", "flibbertigibbet flibbertigibbet .")
+    assert c.answers(["zap twice", "quux and walk", "never met"])[0] == "Z Z ."
+    assert c.state_digest() == before
+    assert c.mind.spell.get(code_of("flibbertigibbet")) is None and c.mind.spell.get(code_of("quux")) is None
 
 
 def test_a_mind_loaded_holds_no_more_than_a_mind_that_lived():

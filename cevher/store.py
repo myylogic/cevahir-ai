@@ -120,7 +120,7 @@ class Exact:
 class Slots:
     """The bounded form: checked slots (docs/architecture/FINAL_FORM.md, 3.3).
 
-    The table is ``buckets`` x ``WAYS`` slots; a slot holds a key, a value, a count and the tie's last moment (20
+    The table is ``buckets`` x ``WAYS`` slots; a slot holds a key, a value, a count and the tie's last moment (24
     bytes). All the ties of one key sit in the bucket its code names, with its total (the tie whose value is 0), so
     reading a key gives its values without asking about every unit. Two keys never add into one count.
 
@@ -142,7 +142,7 @@ class Slots:
     invented.
     """
     WAYS = 8
-    SLOT = 20                                                # bytes a slot
+    SLOT = 24                                                # bytes a slot: 8 + 8 + 4 + 4
     LOAD = 3                                                 # the table doubles when a third of it is used
     SPILL = 32                                               # the overflow holds one tie for every 32 slots
 
@@ -163,6 +163,8 @@ class Slots:
         self.spilled = 0
         self.filter = bytearray(1)
         self._refilter()
+        self.rewound = None                                  # with a ledger: see ``sub_many``
+        self.rewound_held = self.rewound_lost = 0
 
     def _alloc(self, nb: int) -> None:
         n = nb * self.WAYS
@@ -508,7 +510,13 @@ class Slots:
                  moment: int = 0) -> None:
         """W(key, value) -= w for arrays of distinct pairs; a tie whose count returns to zero is removed. With
         ``before`` (what ``add_many`` gave when the same ties were written at ``moment``), a tie that was last
-        written by that breath has the moment it had before it again."""
+        written by that breath has the moment it had before it again.
+
+        A breath forgotten before the breaths lived after it (``rewound`` is a dictionary then): a later breath
+        that wrote one of its ties remembers this breath's moment as the one before its own. Those ties are kept
+        with the moments they had before this breath (moment -> the ties' codes, sorted, and those moments), and
+        a moment brought back that names a forgotten breath is led on through them. At most ``REWOUND`` such ties
+        are kept; ``rewound_lost`` counts the ties beyond that, whose moment may then name a forgotten breath."""
         if not len(keys):
             return
         base, found, slot = self._find(keys, values)
@@ -517,8 +525,22 @@ class Slots:
         self.cnt[slot] -= w[found].astype(np.int32)
         alive = self.cnt[slot] > 0
         if before is not None:
-            back = alive & (self.tim[slot] == moment) & (before[at] > 0)
-            self.tim[slot[back]] = before[at[back]]
+            mine = self.tim[slot] == moment
+            to = before[at]
+            if self.rewound:
+                to = self._earlier(mix_np(keys[at], values[at]), to)
+            back = alive & mine & (to > 0)
+            self.tim[slot[back]] = to[back]
+            if self.rewound is not None:
+                later = alive & ~mine
+                n = int(later.sum())
+                if n and self.rewound_held + n <= self.REWOUND:
+                    codes = mix_np(keys[at[later]], values[at[later]])
+                    order = np.argsort(codes)
+                    self.rewound[int(moment)] = (codes[order], to[later][order])
+                    self.rewound_held += n
+                else:
+                    self.rewound_lost += n
         dead = slot[~alive]
         self.key[dead], self.val[dead], self.cnt[dead], self.tim[dead] = 0, 0, 0, 0
         self.used -= len(dead)
@@ -529,6 +551,33 @@ class Slots:
                 self.add(k, v, -int(w[i]), 0)
                 if before is not None and last == moment and int(before[i]) > 0:
                     self.set_moment(k, v, int(before[i]))
+
+    REWOUND = 2_000_000
+
+    def _earlier(self, codes: np.ndarray, to: np.ndarray) -> np.ndarray:
+        """Moments that name forgotten breaths, led on to the moments the ties had before those breaths."""
+        to = to.copy()
+        for _ in range(len(self.rewound) + 1):
+            moved = False
+            for m in np.unique(to).tolist():
+                held = self.rewound.get(m)
+                if held is None:
+                    continue
+                sel = np.flatnonzero(to == m)
+                j = np.minimum(np.searchsorted(held[0], codes[sel]), len(held[0]) - 1)
+                ok = held[0][j] == codes[sel]
+                if ok.any():
+                    to[sel[ok]] = held[1][j[ok]]
+                    moved = True
+            if not moved:
+                break
+        return to
+
+    def forget_rewound(self, after: int) -> None:
+        """The clock goes back to ``after``: nothing is kept of breaths whose moments will be used again."""
+        if self.rewound:
+            for m in [m for m in self.rewound if m > after]:
+                self.rewound_held -= len(self.rewound.pop(m)[0])
 
     def put_back_many(self, gone) -> None:
         for k, v, c, t in zip(gone[0].tolist(), gone[1].tolist(), gone[2].tolist(), gone[3].tolist()):
@@ -611,6 +660,7 @@ class Slots:
         self.filter = bytearray(1)
         self._refilter()
         self.let_go, self.not_kept = let_go, not_kept
+        self.rewound, self.rewound_held, self.rewound_lost = None, 0, 0
         return self
 
 

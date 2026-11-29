@@ -46,15 +46,27 @@ class Mind:
         self.keep = ledger
         self.frames_tried = 0
         self.widen = True                                    # a constant the store can explain is opened
+        self.reading = False                                 # while something is only read, nothing is written
+        self.rewound: Optional[dict] = None                  # with a ledger: (key, value, the moment of a forgotten
+        #                                                      write) -> the moment the tie had before that write
+        self._spelt: set = set()                             # the codes known to be spelled (a cache)
+        self._lent: Dict[int, str] = {}                      # the words of what is being read: said back, not kept
 
     # ------------------------------------------------------------------------------------------------ units -----
     def code(self, token: str) -> int:
+        """The code of a token. What is lived is spelled (so that a code the store brings back can be said); what
+        is only read is not: its words are lent for the answer and kept nowhere."""
         c = self._codes.get(token)
         if c is None:
             if len(self._codes) > 50000:                     # a cache of codes, not a store: emptied when large
                 self._codes.clear()
+                self._spelt.clear()
             c = self._codes[token] = code_of(token)
+        if self.reading:
+            self._lent[c] = token
+        elif c not in self._spelt:
             self.spell.setdefault(c, token)
+            self._spelt.add(c)
         return c
 
     def codes(self, toks) -> tuple:
@@ -62,7 +74,7 @@ class Mind:
 
     def words(self, cs) -> list:
         """The spellings of codes (None for a word the mind can no longer spell)."""
-        return [self.spell.get(c) for c in cs]
+        return [self.spell.get(c) or self._lent.get(c) for c in cs]
 
     # ----------------------------------------------------------------------------------------------- writing ----
     def _add(self, key: int, value: int, w: int = 1) -> None:
@@ -90,6 +102,14 @@ class Mind:
                 continue
             key, value, w, last, moment = record             # a write, the moment before it, and its own
             mine = S.moment(key, value) == moment
+            if self.rewound is not None:
+                # an entry forgotten before the ones lived after it: a later write of the same tie remembers this
+                # write's moment as the one before its own. It is led on to the moment before this write, so that
+                # forgetting in any order brings back the moment of a write that is still lived.
+                while (key, value, last) in self.rewound:
+                    last = self.rewound[(key, value, last)]
+                if not mine and last != moment:
+                    self.rewound[(key, value, moment)] = last
             if value:
                 S.add(key, value, -w, 0)
             else:

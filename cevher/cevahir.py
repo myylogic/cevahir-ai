@@ -26,10 +26,10 @@ from typing import List, Optional
 import numpy as np
 
 from cevher.letters import Counts, Letters
-from cevher.mind import O_ASKED, Mind
+from cevher.mind import O_ANSWER, O_ASKED, O_TOLD, R_SEQ, Mind
 from cevher.store import Slots, Two
 from cevher.telling import Telling
-from cevher.units import LINE, TOKEN, Spellings, body, code_of, lower_tr, mix, rule, tokens
+from cevher.units import LINE, TOKEN, Spellings, body, code_of, fold, lower_tr, mix, rule, tokens
 
 SEPARATOR = re.compile(r"(?<=[.!?…])\s+|\n+")              # Zihin's sentence split (zihin.__main__.sentences)
 R_FORM, R_GLUE = code_of("\0role written form"), code_of("\0role gap")
@@ -41,6 +41,7 @@ FLOOR_MB = 32                                                # ... and what they
 BULK = 4096                                                  # a text longer than this is read many ties at once
 GROUP = 1 << 15                                              # ... so many of its words at a time, about
 VERSION = 5                                                  # of the file a mind is kept in
+APART_FROM = b"\n"                                           # what stands before an entry's first byte: a line's end
 
 
 def _spans(text: str, lines: bool):
@@ -97,6 +98,7 @@ class Cevahir:
         self.mind.spell.most = max(100000, budget_mb * 2000) # the words it can spell are bounded with the budget
         self.telling = Telling(self.mind)                    # what was told, kept to be told again at length
         self.letters = Letters(Counts(max_bytes=rest // 4), depth=depth)
+        self.letters.tail = APART_FROM
         self.entries: Optional[List[dict]] = None
         self._ledger = None
         self.pending = None                                  # the last turn of a conversation, not yet judged
@@ -112,16 +114,22 @@ class Cevahir:
             folder = self._tmp.name
         os.makedirs(folder, exist_ok=True)
         path = os.path.join(folder, "ledger.bin")
-        self._ledger = open(path, "a+b")
+        open(path, "ab").close()
+        self._ledger = open(path, "r+b")                     # (not an appending file: a forgotten entry is erased in it)
         self.entries = []
+        self._orphans: dict = {}                             # a code a forgotten entry was the first to spell and
+        #                                                      something lived since still holds -> that entry
+        self.mind.rewound, self.store.read.rewound = {}, {}  # (see Mind.take_back and Slots.sub_many)
         return path
 
     def _begin(self) -> Optional[dict]:
         if self.entries is None:
             return None
         self.mind.entry = []
-        return {"tail": self.letters.tail, "lgone": [], "sgone": [], "sprev": [], "smoment": [],
-                "told": len(self.telling)}
+        self.mind.spell.journal = []
+        return {"tail": APART_FROM, "lgone": [], "sgone": [], "sprev": [], "smoment": [],
+                "told": len(self.telling), "sit": self.letters.sit.copy(), "asked": False,
+                "was": (self.mind.clock, self.telling.texts, self.telling.not_kept)}
 
     def _end(self, open_entry: Optional[dict], kind: str, text: str, stream: str, bulk: int = 0) -> None:
         """An entry of the history is closed and written to the ledger: what was lived (``stream``, as the letters
@@ -148,6 +156,11 @@ class Cevahir:
         arrays["sp_n"] = np.array([len(x) for x in sp], dtype=np.int64)
         arrays["sp"] = np.concatenate(sp) if sp else np.zeros(0, dtype=np.uint32)
         arrays["sm"] = np.array(open_entry["smoment"], dtype=np.int64)
+        # what the letters' situations recorded while the entry was lived, and the codes it was the first to spell:
+        # neither is a function of the text alone
+        arrays["sit"] = self.letters.sit - open_entry["sit"]
+        arrays["spelt"] = np.array(self.mind.spell.journal, dtype=np.uint64)
+        self.mind.spell.journal = None
         buf = io.BytesIO()
         np.savez(buf, **arrays)
         blob = zlib.compress(buf.getbuffer(), 1)
@@ -155,7 +168,8 @@ class Cevahir:
         at = self._ledger.tell()
         self._ledger.write(blob)
         self.entries.append({"kind": kind, "text": text[:80], "at": at, "size": len(blob), "forgotten": False,
-                             "told": (open_entry["told"], len(self.telling))})
+                             "told": (open_entry["told"], len(self.telling)), "asked": open_entry["asked"],
+                             "was": open_entry["was"]})
 
     def ledger_bytes(self) -> int:
         if self._ledger is None:
@@ -167,12 +181,19 @@ class Cevahir:
     def _letters(self, stream: str, open_entry: Optional[dict]) -> float:
         """The letters live a stream. Before it, the tables that texts write are told how far they may grow: so
         many bytes for every character lived (this stream counted), a floor, and never more than the budget
-        leaves. (The table of what is lived a dialogue at a time grows as it fills, to its share of the budget.)"""
+        leaves. (The table of what is lived a dialogue at a time grows as it fills, to its share of the budget.)
+
+        An entry's letters begin after a line's end, whatever was lived before it: no context reaches from one
+        entry into another, so what an entry's letters write is a function of its text alone, and forgetting an
+        entry leaves nothing of its last bytes in the contexts of the entry lived after it."""
         lived = self.letters.lived + len(stream)
         allowed = min(self.rest, max(FLOOR_MB << 20, self.per_character * lived))
         self.store.read.allow(allowed * 3 // 4)
         self.letters.T.allow(allowed // 4)
-        return self.letters.live(stream, gone=None if open_entry is None else open_entry["lgone"])
+        self.letters.tail = APART_FROM
+        bits = self.letters.live(stream, gone=None if open_entry is None else open_entry["lgone"])
+        self.letters.tail = APART_FROM
+        return bits
 
     def tell(self, sentence: str) -> float:
         """A sentence told."""
@@ -198,6 +219,8 @@ class Cevahir:
         self.mind.watch(q, a, mark)
         self._forms(answer)
         self.telling.watch(q, answer)
+        if e is not None:
+            e["asked"] = True
         self._end(e, "watch", first + " | " + answer, stream)
         return bits
 
@@ -271,16 +294,22 @@ class Cevahir:
         return vs[0][0] if vs and rule(vs[0][1], self.store.tot(key)) >= LINE else None
 
     def reply(self, said: str) -> str:
-        """What Cevahir answers, as it stands; nothing is lived."""
-        q, _ = body(tokens(said))
-        got = self.mind.answer(q) if q else None
-        if got is None or None in got[0]:                    # nothing believed, or a word it can no longer spell:
-            return self.telling.say(self.telling.answer(q)[1]) if q else ""      # what was told of it, at length
-        if self.mind.quoted:                                 # an answer that reads what followed a word wherever it
-            way, told = self.telling.answer(q)               # was told gives way to what the thing's own text says,
-            if told and "its text" in way:                   # by a way of telling confirmed for this form of request
-                return self.telling.say(told)
-        return self._say(got[0], got[2])
+        """What Cevahir answers, as it stands; nothing is lived and nothing is written (the words of what is said
+        to it are lent for the answer and kept nowhere until the turn is lived)."""
+        m = self.mind
+        m.reading, m._lent = True, {}
+        try:
+            q, _ = body(tokens(said))
+            got = m.answer(q) if q else None
+            if got is None or None in got[0]:                # nothing believed, or a word it can no longer spell:
+                return self.telling.say(self.telling.answer(q)[1]) if q else ""  # what was told of it, at length
+            if m.quoted:                                     # an answer that reads what followed a word wherever it
+                way, told = self.telling.answer(q)           # was told gives way to what the thing's own text says,
+                if told and "its text" in way:               # by a way of telling confirmed for this form of request
+                    return self.telling.say(told)
+            return self._say(got[0], got[2])
+        finally:
+            m.reading = False
 
     def answers(self, questions: List[str], limit: int = 400, workers: int = 0) -> List[str]:
         """What Cevahir answers to each question as it stands now; nothing of the answers is lived."""
@@ -304,7 +333,7 @@ class Cevahir:
         said, answer = self.pending
         self.pending = None
         q = body(tokens(said))[0]
-        if not answer and not self.mind.asks(q):
+        if not answer and not self._asks(q):
             self.tell(said)                                  # nothing in it is a question to this mind: it was told
             return
         e = self._begin()
@@ -312,6 +341,13 @@ class Cevahir:
         self._letters(stream, e)
         self.mind.heard(q, body(tokens(answer))[0])
         self._end(e, "converse", said + " | " + (answer or "(sessiz)"), stream)
+
+    def _asks(self, q: List[str]) -> bool:
+        self.mind.reading = True
+        try:
+            return self.mind.asks(q)
+        finally:
+            self.mind.reading = False
 
     def feedback(self, good: bool) -> None:
         """How Cevahir's last answer was received. A right answer is lived as a dialogue (evidence for the way
@@ -335,9 +371,12 @@ class Cevahir:
         self._end(e, "converse, judged wrong", said + " | " + answer, stream)
 
     def forget(self, k: int) -> dict:
-        """Forget entry ``k`` of the history: everything it wrote is taken back, the last write first, and every tie
-        that gave way to it is put back. Forgetting the latest entry leaves the substance as if the entry had
-        never been lived (its digest is equal); so does forgetting an earlier one unless ties gave way since."""
+        """Forget entry ``k`` of the history. Everything it wrote is taken back, the last write first, and every tie
+        that gave way to it is put back; and its text is destroyed wherever Cevahir keeps text: in the library of
+        told sentences, in the ledger, in the history, and in the spellings (a word only this entry spelled is no
+        longer spelled). Forgetting the entry lived last leaves Cevahir as it was before the entry
+        (``state_digest`` is equal). Forgetting an earlier one takes back what that entry wrote; what later
+        entries wrote because of it is theirs and stays."""
         if self.entries is None:
             raise ValueError("Cevahir keeps no ledger (Cevahir(ledger=True))")
         self.flush()
@@ -369,9 +408,49 @@ class Cevahir:
             gone.append((start, end, (a["lg_k"][at:at + n], a["lg_c"][at:at + n])))
             at += n
         self.letters.forget(stream, a["tail"].tobytes(), gone)
+        self.letters.sit -= a["sit"]
+        if e.get("asked"):
+            self.telling.unhear(body(tokens(stream.split("\t", 1)[0]))[0])
         self.telling.kill(*e.get("told", (0, 0)))
-        e["forgotten"] = True
-        return {"forgotten": True, "writes": len(log), "characters": len(stream)}
+        e["forgotten"], e["text"] = True, ""
+        self._ledger.seek(e["at"])                           # the entry's text is erased where it was kept
+        self._ledger.write(bytes(e["size"]))
+        self._ledger.flush()
+        # the spellings. What this entry was the first to spell goes, unless something lived since still holds it;
+        # such a word waits (``_orphans``) and goes when the last entry that holds it is forgotten.
+        for c in a["spelt"].tolist():
+            self._orphans[c] = k
+        later = any(not x["forgotten"] for x in self.entries[k + 1:])
+        first = k
+        if not later:                                        # nothing lived after it is left: the clock and the
+            while first and self.entries[first - 1]["forgotten"]:        # library's counts are where they were
+                first -= 1
+            self.mind.clock, self.telling.texts, self.telling.not_kept = self.entries[first]["was"]
+            for c in [c for c in self.mind.rewound if c[2] > self.mind.clock]:
+                del self.mind.rewound[c]
+            self.store.read.forget_rewound(self.mind.clock)
+        here = set(a["spelt"].tolist()) | {code_of(t) for t in set(tokens(stream))}
+        gone = [c for c, owner in self._orphans.items()
+                if (not later and owner >= first) or (c in here and self._only_here(c))]
+        for c in gone:
+            del self._orphans[c]
+        self.mind.spell.discard(gone)
+        self.mind._spelt.clear()                             # and the caches that hold words as they were typed
+        self.mind._codes.clear()
+        self.mind._lent = {}
+        out = {"forgotten": True, "writes": len(log), "characters": len(stream)}
+        if self.store.read.rewound_lost:
+            out["moments_not_led_back"] = self.store.read.rewound_lost
+        return out
+
+    def _only_here(self, c: int) -> bool:
+        """Whether nothing but a forgotten entry holds a word it spelled: no context of what was told, asked or
+        answered begins with it any more. (A mark, a skeleton or a written form holds nothing of what was said:
+        it stays.)"""
+        s = self.mind.spell.get(c)
+        if s is None or not s[:1].isalnum() or s != lower_tr(s):
+            return False
+        return not any(self.store.tot(fold((o, 1, c), R_SEQ)) for o in (O_TOLD, O_ASKED, O_ANSWER))
 
     def sleep(self, keep_min: int = 2) -> dict:
         """A night: the letters let go of the contexts met fewer than ``keep_min`` times (what recurred stays
@@ -390,6 +469,19 @@ class Cevahir:
     def digest(self) -> str:
         """A digest of the substance: every tie of both tables with its count, wherever it sits."""
         return "%016x%016x" % (self.store.digest(), self.letters.T.digest())
+
+    def state_digest(self) -> str:
+        """A digest of everything Cevahir holds, not of the ties alone: the ties and their moments, the letters
+        (their table, what was met at all, the situations' records, the last bytes lived), the library of told
+        sentences with the words told and heard, the spellings, and the clock. Equal before an entry is lived and
+        after it is forgotten, if nothing was lived since."""
+        h = hashlib.sha256()
+        L = self.letters
+        for part in (self.digest(), self.moments(), np.ascontiguousarray(L.zero).tobytes(),
+                     np.ascontiguousarray(L.sit).tobytes(), L.tail, repr((L.lived, self.mind.clock)),
+                     self.telling.digest(), self.mind.spell.digest()):
+            h.update(part if isinstance(part, bytes) else part.encode("utf-8"))
+        return h.hexdigest()
 
     def moments(self) -> str:
         """A digest of when each tie of words was last written: what was told last is read from it, so forgetting
@@ -466,7 +558,7 @@ class Cevahir:
                                                most=self.mind.spell.most)
         self.telling = Telling.from_state(self.mind, {k[2:]: v for k, v in a.items() if k.startswith("t_")})
         self.letters.zero, self.letters.sit = a["zero"], a["sit"]
-        self.letters.tail, self.letters.lived = a["tail"].tobytes(), lived
+        self.letters.tail, self.letters.lived = APART_FROM, lived
         self.mind.clock, self.nights = clock, nights
         if ledger:
             self.keep_ledger(ledger if isinstance(ledger, str) else None)

@@ -88,6 +88,7 @@ class Spellings:
         self.blob = b""
         self.new: dict = {}
         self.most = most
+        self.journal = None                                  # a list, while an entry is lived: the codes it spelled
 
     def __len__(self) -> int:
         return len(self.codes) + len(self.new)
@@ -107,15 +108,59 @@ class Spellings:
             raise KeyError(code)
         return s
 
-    def setdefault(self, code: int, spelling: str) -> None:
+    def setdefault(self, code: int, spelling: str) -> bool:
+        """A spelling is kept unless the code has one. True where it was new (the ledger of the entry being lived
+        takes the code: forgetting the entry takes the spelling away again)."""
         if code in self.new or len(self) >= self.most:
-            return
+            return False
         i = int(np.searchsorted(self.codes, np.uint64(code)))
         if i < len(self.codes) and int(self.codes[i]) == code:
-            return
+            return False
         self.new[code] = spelling
+        if self.journal is not None:
+            self.journal.append(code)
         if len(self.new) >= self.PENDING:
             self.pack()
+        return True
+
+    def discard(self, codes) -> int:
+        """Spellings taken away (what a forgotten entry spelled and nothing else holds): from the words that wait
+        and from the packed table. Returns how many went."""
+        gone, packed = 0, []
+        for c in codes:
+            if self.new.pop(c, None) is not None:
+                gone += 1
+            else:
+                packed.append(c)
+        if packed and len(self.codes):
+            want = np.array(sorted(set(packed)), dtype=np.uint64)
+            at = np.searchsorted(self.codes, want)
+            inside = at < len(self.codes)
+            at, want = at[inside], want[inside]
+            at = at[self.codes[at] == want]
+            if len(at):
+                keep = np.ones(len(self.codes), dtype=bool)
+                keep[at] = False
+                lengths = np.diff(self.offs)
+                old, parts, start = memoryview(self.blob), [], 0
+                for i in at.tolist():
+                    parts.append(old[start:int(self.offs[i])])
+                    start = int(self.offs[i + 1])
+                parts.append(old[start:])
+                self.blob = b"".join(parts)
+                self.codes = self.codes[keep]
+                self.offs = np.concatenate([[0], np.cumsum(lengths[keep])]).astype(np.int64)
+                gone += len(at)
+        return gone
+
+    def digest(self) -> bytes:
+        """A digest of every spelling held (packed first, so that it does not depend on when words were met)."""
+        self.pack()
+        h = hashlib.sha256()
+        h.update(np.ascontiguousarray(self.codes).tobytes())
+        h.update(np.ascontiguousarray(self.offs).tobytes())
+        h.update(self.blob)
+        return h.digest()
 
     def pack(self) -> None:
         """The words met since the last packing go into the packed table, each where its code belongs. The old

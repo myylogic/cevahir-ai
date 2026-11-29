@@ -70,7 +70,7 @@ def exact(args):
             ("source code read by lines, tables full (2 MB for both)", FULL, english[:400000], source, True)):
         c = Cevahir(budget_mb=budget, ledger=True)
         c.read(first)
-        before, moments = c.digest(), c.moments()
+        before, moments, state = c.digest(), c.moments(), c.state_digest()
         size_before = c.size()
         c.read(then, code=lines)
         lived = c.digest()
@@ -80,6 +80,7 @@ def exact(args):
         put(args, {"gate": "G4", "case": name, "chars_lived_before": len(first), "chars_lived_and_forgotten": len(then),
                    "digest_before": before, "digest_after_living": lived, "digest_after_forgetting": c.digest(),
                    "equal": c.digest() == before, "moments_equal": c.moments() == moments,
+                   "everything_equal": c.state_digest() == state,
                    "changed_by_living": lived != before,
                    "ties_given_way_while_living": [size_lived["ties"]["let_go"] - size_before["ties"]["let_go"],
                                                    size_lived["letters"]["let_go"] - size_before["letters"]["let_go"]],
@@ -93,7 +94,7 @@ def exact(args):
         marks = []
         for path in paths[:12]:
             taught, _, _ = Y.lesson_lines(path)
-            marks.append((c.digest() + c.moments(), len(c.entries)))
+            marks.append((c.state_digest(), len(c.entries)))
             for line in taught:
                 if "\t" in line:
                     c.watch(*[x.strip() for x in line.split("\t", 1)])
@@ -103,11 +104,11 @@ def exact(args):
         for digest, n in reversed(marks):                    # the lessons forgotten again, the last first
             for k in range(len(c.entries) - 1, n - 1, -1):
                 c.forget(k)
-            ok.append(c.digest() + c.moments() == digest)
+            ok.append(c.state_digest() == digest)
         put(args, {"gate": "G4", "case": "12 lessons lived one by one and forgotten again, the last first; tables "
                    + ("with room" if budget == 512 else "full (2 MB for both)"),
                    "entries": len(c.entries), "equal_after_each_lesson_forgotten": ok, "equal": all(ok),
-                   "note": "the digest of the counts and the digest of the moments, both"})
+                   "note": "the digest of everything Cevahir holds (Cevahir.state_digest)"})
     # what was told last: said, said otherwise, said as at first; the last telling forgotten
     c = Cevahir(ledger=True)
     with open(os.path.join(REPO, "cevher", "dersler", "konusma.txt"), encoding="utf-8") as f:
@@ -121,14 +122,26 @@ def exact(args):
                 c.tell(row.strip())
     c.tell("halının rengi mavi .")
     c.tell("halının rengi sarı .")
-    never, before, moments = c.reply("halının rengi ne ?"), c.digest(), c.moments()
+    never, before, moments, state = c.reply("halının rengi ne ?"), c.digest(), c.moments(), c.state_digest()
     c.tell("halının rengi mavi .")
     lived = c.reply("halının rengi ne ?")
     c.forget(len(c.entries) - 1)
     put(args, {"gate": "G4", "case": "told one thing, then another, then the first again; the last telling forgotten",
                "answer_before_the_last_telling": never, "answer_after_it": lived,
                "answer_after_forgetting_it": c.reply("halının rengi ne ?"),
-               "equal": c.digest() == before, "moments_equal": c.moments() == moments})
+               "equal": c.digest() == before, "moments_equal": c.moments() == moments,
+               "everything_equal": c.state_digest() == state})
+    # the same telling lived twice more and the two forgotten, the earlier first: what was told last is still
+    # what was told last of what is lived
+    n = len(c.entries)
+    c.tell("halının rengi mavi .")
+    c.tell("halının rengi mavi .")
+    c.forget(n)
+    c.forget(n + 1)
+    put(args, {"gate": "G4", "case": "the first telling lived twice more; the two forgotten, the earlier first",
+               "answer_after_forgetting_both": c.reply("halının rengi ne ?"), "answer_expected": never,
+               "equal": c.digest() == before, "moments_equal": c.moments() == moments,
+               "everything_equal": c.state_digest() == state})
     # not in the order lived: an early entry forgotten after later ones were lived
     c = Cevahir(ledger=True)
     c.watch("gizli söz nedir ?", "mavi fil .")
@@ -139,8 +152,12 @@ def exact(args):
     put(args, {"gate": "G4", "case": "an earlier entry forgotten after a later one was lived (tables with room)",
                "words_equal_to_a_mind_that_never_lived_it": c.store.digest() == never.store.digest(),
                "letters_equal": c.letters.T.digest() == never.letters.T.digest(),
-               "note": "the letters of the later entry were written after the forgotten entry's last bytes, and "
-                       "keep those contexts: the two minds differ by them"})
+               "library_holds_its_text": b"mavi fil" in bytes(c.telling.blob),
+               "note": "an entry's letters begin after a line's end, so no context of the later entry holds the "
+                       "forgotten entry's last bytes. The two minds still differ in what is not content: the "
+                       "moments (the clock went on), the number the later sentence has in the library, and the "
+                       "situations' records of the later entry (they were taken with the forgotten one in the "
+                       "table)"})
 
 
 def start(args):

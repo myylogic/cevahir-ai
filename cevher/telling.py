@@ -19,6 +19,7 @@ a sentence at a time); long texts are lived as before and are not told from yet.
 """
 from __future__ import annotations
 
+import hashlib
 import re
 from array import array
 from typing import Dict, List, Tuple
@@ -54,8 +55,10 @@ class Telling:
         self.texts = 0
         self.dead = set()                                    # sentences forgotten
         self.not_kept = 0
-        self.words = set()                                   # the words told (their forms are found among them)
-        self.heard = set()                                   # the words of requests watched: they attest endings too
+        self.words: Dict[str, int] = {}                      # the words told, each with the told sentences that
+        #                                                      hold it (their forms are found among them)
+        self.heard: Dict[str, int] = {}                      # the words of requests watched (they attest endings
+        #                                                      too), each with the requests that held it
         self._memo = None                                    # while one request is read: the sentences that name a word
         self._like: Dict[tuple, bool] = {}                   # ... and the pairs of words heard as forms of one word
         self._said: Dict[int, list] = {}                     # the words of a told sentence
@@ -94,15 +97,51 @@ class Telling:
             base = mix(R_HOLDS, c)
             m._add(mix(base, self.lived.tot(base) // PAGE + 1), n + 1)
             m._bump(base)
-        if len(self.words) < self.most_words:
-            fresh = [w for w in words if w not in self.words]
-            if fresh:
-                self.words.update(fresh)
-                self._stem = None
+        self._count(self.words, words, 1)
+
+    def _count(self, held: Dict[str, int], words: List[str], sign: int) -> None:
+        """A sentence told, or a request watched, counts each of its words once (taken back with ``sign=-1``). A
+        word new to the mind, or one that leaves it, changes what the forms of words are found among."""
+        for w in dict.fromkeys(words):
+            n = held.get(w)
+            if sign > 0:
+                if n is None:
+                    if len(held) >= self.most_words:
+                        continue
+                    if held is self.words or w not in self.words:
+                        self._stem = None
+                held[w] = (n or 0) + 1
+            elif n is not None:
+                if n > 1:
+                    held[w] = n - 1
+                else:
+                    del held[w]
+                    self._stem = None
 
     def kill(self, a: int, b: int) -> None:
-        """Sentences a to b are forgotten (their ties are taken back by the ledger; they are never said again)."""
-        self.dead.update(range(a, b))
+        """Sentences a to b are forgotten: their text is destroyed here (their ties are taken back by the ledger).
+        Where they are the last told, the library is as if they had never been told; a sentence told before others
+        keeps its number, holds nothing, and is never said again."""
+        for n in range(a, min(b, len(self.text))):
+            if n in self.dead:
+                continue
+            self._count(self.words, self.said_in(n), -1)
+            self.blob[self.offs[n]:self.offs[n + 1]] = bytes(self.offs[n + 1] - self.offs[n])
+            self.dead.add(n)
+        while len(self.text) and len(self.text) - 1 in self.dead:
+            n = len(self.text) - 1
+            self.dead.discard(n)
+            del self.blob[self.offs[n]:]
+            self.offs.pop()
+            self.text.pop()
+        self._said, self._like, self._memo = {}, {}, None
+        if self._stem is None:                               # (a word left: the forms found among the words go too)
+            self._forms = {}
+
+    def unhear(self, q: List[str]) -> None:
+        """A watched request is forgotten: its words are no longer among the words heard."""
+        self._count(self.heard, _words(q), -1)
+        self._like = {}
 
     def sentence(self, n: int) -> str:
         return bytes(self.blob[self.offs[n]:self.offs[n + 1]]).decode("utf-8", "surrogatepass")
@@ -110,7 +149,7 @@ class Telling:
     # ---------------------------------------------------------------------------------- the forms of a word -----
     def _learn_forms(self) -> None:
         V = self.words
-        met = V | self.heard
+        met = set(V) | set(self.heard)
         takes: Dict[str, set] = {}
         for w in met:
             for k in range(3, len(w)):
@@ -361,10 +400,7 @@ class Telling:
 
     def _watch(self, q: List[str], answer: str) -> None:
         S, m, want, answered = self.mind.S, self.mind, set(), set()
-        fresh = [w for w in _words(q) if w not in self.heard and w not in self.words]
-        if fresh and len(self.heard) < self.most_words:
-            self.heard.update(fresh)
-            self._stem = None
+        self._count(self.heard, _words(q), 1)
         for piece in CLOSE.split(answer.strip()):
             words = _words(body(tokens(piece))[0])
             if words:
@@ -482,8 +518,18 @@ class Telling:
         return {"sentences": len(self.text) - len(self.dead), "bytes": len(self.blob), "texts": self.texts,
                 "not_kept": self.not_kept}
 
+    def digest(self) -> bytes:
+        """A digest of everything the library holds: the sentences as told, the texts they stood in, which were
+        forgotten, and the words told and heard with their counts."""
+        h = hashlib.sha256()
+        h.update(bytes(self.blob))
+        for part in (self.offs.tobytes(), self.text.tobytes(), repr(sorted(self.dead)), repr((self.texts, self.not_kept)),
+                     repr(sorted(self.words.items())), repr(sorted(self.heard.items()))):
+            h.update(part if isinstance(part, bytes) else part.encode("utf-8", "surrogatepass"))
+        return h.digest()
+
     def state(self) -> dict:
-        heard = "\n".join(sorted(self.heard)).encode("utf-8", "surrogatepass")
+        heard = "\n".join("%s\t%d" % wn for wn in sorted(self.heard.items())).encode("utf-8", "surrogatepass")
         return {"blob": np.frombuffer(bytes(self.blob), dtype=np.uint8), "offs": np.array(self.offs, dtype=np.uint64),
                 "heard": np.frombuffer(heard, dtype=np.uint8),
                 "text": np.array(self.text, dtype=np.uint32), "dead": np.array(sorted(self.dead), dtype=np.int64),
@@ -497,8 +543,12 @@ class Telling:
         self.text = array("I", st["text"].tolist())
         self.dead = set(st["dead"].tolist())
         self.texts, self.not_kept = (int(x) for x in st["misc"])
-        self.heard = set(st["heard"].tobytes().decode("utf-8", "surrogatepass").split("\n")) - {""}
+        for line in st["heard"].tobytes().decode("utf-8", "surrogatepass").split("\n"):
+            if line:                                         # (a mind kept before the counts: each word once)
+                w, _, n = line.partition("\t")
+                self.heard[w] = int(n or 1)
         for n in range(len(self.text)):
-            if len(self.words) < self.most_words:
-                self.words.update(_words(body(tokens(self.sentence(n)))[0]))
+            if n not in self.dead:
+                self._count(self.words, _words(body(tokens(self.sentence(n)))[0]), 1)
+        self._stem = None
         return self
