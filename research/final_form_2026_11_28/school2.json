@@ -1,0 +1,10916 @@
+{
+"seeds": [
+{
+"course": [
+[
+"watch",
+"500 ve 100 topla",
+"600 ."
+],
+[
+"watch",
+"br i neleri içerir ?",
+"brom iyot ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"aslan nasıl beslenir ?",
+"aslan avlanır ."
+],
+[
+"watch",
+"sütun üstüne kademe kur",
+"dik dik dik eğik dik ."
+],
+[
+"watch",
+"segah perdesinden üçlü çal",
+"segah çargah neva ."
+],
+[
+"watch",
+"500 ve 300 topla",
+"800 ."
+],
+[
+"tell",
+"mukavva bir kağıttır ."
+],
+[
+"tell",
+"çakal bir yırtıcıdır ."
+],
+[
+"watch",
+"al li neleri içerir ?",
+"alüminyum lityum ."
+],
+[
+"watch",
+"li mg neleri içerir ?",
+"lityum magnezyum ."
+],
+[
+"watch",
+"1100 ve 100 topla",
+"1200 ."
+],
+[
+"tell",
+"sincap bir kemirgendir ."
+],
+[
+"watch",
+"600 ve 600 topla",
+"1200 ."
+],
+[
+"watch",
+"400 ve 100 topla",
+"500 ."
+],
+[
+"tell",
+"sülük bir asalaktır ."
+],
+[
+"tell",
+"vaşak bir yırtıcıdır ."
+],
+[
+"watch",
+"200 ve 500 topla",
+"700 ."
+],
+[
+"watch",
+"dirsek kur",
+"dik yatık ."
+],
+[
+"watch",
+"yumurta fiyatı",
+"price [ yumurta ] ."
+],
+[
+"watch",
+"1700 ve 100 topla",
+"1800 ."
+],
+[
+"watch",
+"ekmek fiyatı",
+"price [ ekmek ] ."
+],
+[
+"watch",
+"f p neleri içerir ?",
+"flor fosfor ."
+],
+[
+"watch",
+"sirke fiyatı",
+"price [ sirke ] ."
+],
+[
+"watch",
+"kademe kur",
+"dik eğik dik ."
+],
+[
+"tell",
+"hamster bir kemirgendir ."
+],
+[
+"tell",
+"aydınger bir kağıttır ."
+],
+[
+"watch",
+"500 ve 500 topla",
+"1000 ."
+],
+[
+"watch",
+"un fiyatı",
+"price [ un ] ."
+],
+[
+"watch",
+"kiriş üstüne dirsek kur",
+"yatık yatık dik yatık ."
+],
+[
+"watch",
+"kiriş kur",
+"yatık yatık ."
+],
+[
+"watch",
+"br al neleri içerir ?",
+"brom alüminyum ."
+],
+[
+"watch",
+"sirke adedi",
+"count [ sirke ] ."
+],
+[
+"watch",
+"i hangisi ?",
+"iyot ."
+],
+[
+"watch",
+"kiriş üstüne sütun kur",
+"yatık yatık dik dik ."
+],
+[
+"tell",
+"geyik bir otçuldur ."
+],
+[
+"watch",
+"br p neleri içerir ?",
+"brom fosfor ."
+],
+[
+"tell",
+"kunduz bir kemirgendir ."
+],
+[
+"watch",
+"200 ve 200 topla",
+"400 ."
+],
+[
+"watch",
+"i br neleri içerir ?",
+"iyot brom ."
+],
+[
+"watch",
+"300 ve 200 topla",
+"500 ."
+],
+[
+"watch",
+"tuz adedi",
+"count [ tuz ] ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"watch",
+"1800 ve 100 topla",
+"1900 ."
+],
+[
+"watch",
+"300 ardılı hangisi ?",
+"400 ."
+],
+[
+"watch",
+"p br neleri içerir ?",
+"fosfor brom ."
+],
+[
+"watch",
+"çengel kur",
+"dik eğik ."
+],
+[
+"watch",
+"karton ıslanınca nasıl değişir ?",
+"karton buruşur ."
+],
+[
+"watch",
+"al p neleri içerir ?",
+"alüminyum fosfor ."
+],
+[
+"tell",
+"kene bir asalaktır ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"kadife ıslanınca nasıl değişir ?",
+"kadife çeker ."
+],
+[
+"watch",
+"f br neleri içerir ?",
+"flor brom ."
+],
+[
+"watch",
+"mg al neleri içerir ?",
+"magnezyum alüminyum ."
+],
+[
+"watch",
+"yumurta eksi tuz hesapla",
+"yumurta - tuz ."
+],
+[
+"watch",
+"1400 ve 100 topla",
+"1500 ."
+],
+[
+"tell",
+"nohut bir baklagildir ."
+],
+[
+"watch",
+"300 ve 700 topla",
+"1000 ."
+],
+[
+"watch",
+"ikiz kademe kur",
+"dik eğik dik dik eğik dik ."
+],
+[
+"watch",
+"hg hangisi ?",
+"cıva ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"watch",
+"ekmek eksi bal hesapla",
+"ekmek - bal ."
+],
+[
+"watch",
+"sütun üstüne kiriş kur",
+"dik dik yatık yatık ."
+],
+[
+"watch",
+"400 ve 400 topla",
+"800 ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"tell",
+"bezelye bir baklagildir ."
+],
+[
+"watch",
+"sütun kur",
+"dik dik ."
+],
+[
+"watch",
+"200 ve 700 topla",
+"900 ."
+],
+[
+"watch",
+"600 ve 300 topla",
+"900 ."
+],
+[
+"watch",
+"br f neleri içerir ?",
+"brom flor ."
+],
+[
+"watch",
+"400 ve 500 topla",
+"900 ."
+],
+[
+"watch",
+"al br neleri içerir ?",
+"alüminyum brom ."
+],
+[
+"watch",
+"1200 ardılı hangisi ?",
+"1300 ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"tell",
+"keçi bir otçuldur ."
+],
+[
+"watch",
+"bal fiyatı",
+"price [ bal ] ."
+],
+[
+"watch",
+"pire nasıl beslenir ?",
+"pire emer ."
+],
+[
+"watch",
+"p al neleri içerir ?",
+"fosfor alüminyum ."
+],
+[
+"watch",
+"li p neleri içerir ?",
+"lityum fosfor ."
+],
+[
+"watch",
+"100 ve 100 topla",
+"200 ."
+],
+[
+"watch",
+"ikiz kiriş kur",
+"yatık yatık yatık yatık ."
+],
+[
+"watch",
+"f al neleri içerir ?",
+"flor alüminyum ."
+],
+[
+"watch",
+"i f neleri içerir ?",
+"iyot flor ."
+],
+[
+"watch",
+"1100 ardılı hangisi ?",
+"1200 ."
+],
+[
+"watch",
+"al hangisi ?",
+"alüminyum ."
+],
+[
+"watch",
+"un adedi",
+"count [ un ] ."
+],
+[
+"watch",
+"li br neleri içerir ?",
+"lityum brom ."
+],
+[
+"watch",
+"i p neleri içerir ?",
+"iyot fosfor ."
+],
+[
+"watch",
+"1800 ardılı hangisi ?",
+"1900 ."
+],
+[
+"tell",
+"parşömen bir kağıttır ."
+],
+[
+"watch",
+"peynir adedi",
+"count [ peynir ] ."
+],
+[
+"tell",
+"pire bir asalaktır ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"tell",
+"bit bir asalaktır ."
+],
+[
+"watch",
+"1300 ve 100 topla",
+"1400 ."
+],
+[
+"watch",
+"kiriş üstüne kademe kur",
+"yatık yatık dik eğik dik ."
+],
+[
+"watch",
+"kene nasıl beslenir ?",
+"kene emer ."
+],
+[
+"tell",
+"kobay bir kemirgendir ."
+],
+[
+"watch",
+"700 ve 500 topla",
+"1200 ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"watch",
+"p i neleri içerir ?",
+"fosfor iyot ."
+],
+[
+"watch",
+"kaplan nasıl beslenir ?",
+"kaplan avlanır ."
+],
+[
+"watch",
+"bal eksi un hesapla",
+"bal - un ."
+],
+[
+"watch",
+"300 ve 600 topla",
+"900 ."
+],
+[
+"watch",
+"600 ve 700 topla",
+"1300 ."
+],
+[
+"watch",
+"fasulye ıslanınca nasıl değişir ?",
+"fasulye şişer ."
+],
+[
+"tell",
+"fasulye bir baklagildir ."
+],
+[
+"tell",
+"aslan bir yırtıcıdır ."
+],
+[
+"watch",
+"au hangisi ?",
+"altın ."
+],
+[
+"tell",
+"saten bir kumaştır ."
+],
+[
+"watch",
+"p mg neleri içerir ?",
+"fosfor magnezyum ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"peynir eksi bal hesapla",
+"peynir - bal ."
+],
+[
+"watch",
+"kademe üstüne dirsek kur",
+"dik eğik dik dik yatık ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"tell",
+"mercimek bir baklagildir ."
+],
+[
+"watch",
+"i al neleri içerir ?",
+"iyot alüminyum ."
+],
+[
+"watch",
+"li hangisi ?",
+"lityum ."
+],
+[
+"watch",
+"f i neleri içerir ?",
+"flor iyot ."
+],
+[
+"tell",
+"ipek bir kumaştır ."
+],
+[
+"watch",
+"600 ve 200 topla",
+"800 ."
+],
+[
+"watch",
+"br mg neleri içerir ?",
+"brom magnezyum ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"br hangisi ?",
+"brom ."
+],
+[
+"watch",
+"sütun üstüne dirsek kur",
+"dik dik dik yatık ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"watch",
+"nohut ıslanınca nasıl değişir ?",
+"nohut şişer ."
+],
+[
+"watch",
+"kademe üstüne sütun kur",
+"dik eğik dik dik dik ."
+],
+[
+"watch",
+"p li neleri içerir ?",
+"fosfor lityum ."
+],
+[
+"watch",
+"yumurta adedi",
+"count [ yumurta ] ."
+],
+[
+"watch",
+"peynir fiyatı",
+"price [ peynir ] ."
+],
+[
+"watch",
+"mg f neleri içerir ?",
+"magnezyum flor ."
+],
+[
+"tell",
+"fare bir kemirgendir ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"al f neleri içerir ?",
+"alüminyum flor ."
+],
+[
+"watch",
+"ikiz sütun kur",
+"dik dik dik dik ."
+],
+[
+"watch",
+"rast perdesinden üçlü çal",
+"rast dügah segah ."
+],
+[
+"tell",
+"zürafa bir otçuldur ."
+],
+[
+"tell",
+"yün bir kumaştır ."
+],
+[
+"tell",
+"keten bir kumaştır ."
+],
+[
+"watch",
+"300 ve 100 topla",
+"400 ."
+],
+[
+"watch",
+"mg hangisi ?",
+"magnezyum ."
+],
+[
+"watch",
+"sirke eksi bal hesapla",
+"sirke - bal ."
+],
+[
+"watch",
+"tuz fiyatı",
+"price [ tuz ] ."
+],
+[
+"watch",
+"sirke eksi yumurta hesapla",
+"sirke - yumurta ."
+],
+[
+"watch",
+"mg li neleri içerir ?",
+"magnezyum lityum ."
+],
+[
+"watch",
+"un eksi yumurta hesapla",
+"un - yumurta ."
+],
+[
+"watch",
+"sincap nasıl beslenir ?",
+"sincap kemirir ."
+],
+[
+"watch",
+"i li neleri içerir ?",
+"iyot lityum ."
+],
+[
+"watch",
+"mg p neleri içerir ?",
+"magnezyum fosfor ."
+],
+[
+"tell",
+"kaplan bir yırtıcıdır ."
+],
+[
+"watch",
+"1300 ardılı hangisi ?",
+"1400 ."
+],
+[
+"watch",
+"300 ve 500 topla",
+"800 ."
+],
+[
+"watch",
+"bal eksi yumurta hesapla",
+"bal - yumurta ."
+],
+[
+"watch",
+"keten ıslanınca nasıl değişir ?",
+"keten çeker ."
+],
+[
+"tell",
+"karton bir kağıttır ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"neva perdesinden üçlü çal",
+"neva hüseyni eviç ."
+],
+[
+"tell",
+"koyun bir otçuldur ."
+],
+[
+"watch",
+"mg i neleri içerir ?",
+"magnezyum iyot ."
+],
+[
+"watch",
+"yumurta eksi ekmek hesapla",
+"yumurta - ekmek ."
+],
+[
+"tell",
+"zebra bir otçuldur ."
+],
+[
+"watch",
+"300 ve 300 topla",
+"600 ."
+],
+[
+"watch",
+"f hangisi ?",
+"flor ."
+],
+[
+"watch",
+"f mg neleri içerir ?",
+"flor magnezyum ."
+],
+[
+"watch",
+"mukavva ıslanınca nasıl değişir ?",
+"mukavva buruşur ."
+],
+[
+"watch",
+"1500 ardılı hangisi ?",
+"1600 ."
+],
+[
+"tell",
+"kadife bir kumaştır ."
+],
+[
+"watch",
+"bal eksi sirke hesapla",
+"bal - sirke ."
+],
+[
+"watch",
+"yumurta eksi bal hesapla",
+"yumurta - bal ."
+],
+[
+"watch",
+"li i neleri içerir ?",
+"lityum iyot ."
+],
+[
+"watch",
+"fare nasıl beslenir ?",
+"fare kemirir ."
+],
+[
+"watch",
+"700 ardılı hangisi ?",
+"800 ."
+],
+[
+"watch",
+"geyik nasıl beslenir ?",
+"geyik otlar ."
+],
+[
+"watch",
+"1700 ardılı hangisi ?",
+"1800 ."
+],
+[
+"watch",
+"dirsek üstüne kiriş kur",
+"dik yatık yatık yatık ."
+],
+[
+"tell",
+"börülce bir baklagildir ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"al mg neleri içerir ?",
+"alüminyum magnezyum ."
+],
+[
+"tell",
+"tenya bir asalaktır ."
+],
+[
+"watch",
+"dirsek üstüne kademe kur",
+"dik yatık dik eğik dik ."
+],
+[
+"tell",
+"peçete bir kağıttır ."
+],
+[
+"watch",
+"koyun nasıl beslenir ?",
+"koyun otlar ."
+],
+[
+"watch",
+"ag hangisi ?",
+"gümüş ."
+],
+[
+"tell",
+"leopar bir yırtıcıdır ."
+],
+[
+"watch",
+"li al neleri içerir ?",
+"lityum alüminyum ."
+],
+[
+"watch",
+"un eksi sirke hesapla",
+"un - sirke ."
+],
+[
+"watch",
+"bal adedi",
+"count [ bal ] ."
+],
+[
+"watch",
+"400 ve 700 topla",
+"1100 ."
+],
+[
+"watch",
+"1400 ardılı hangisi ?",
+"1500 ."
+],
+[
+"watch",
+"dirsek üstüne sütun kur",
+"dik yatık dik dik ."
+],
+[
+"watch",
+"f li neleri içerir ?",
+"flor lityum ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"p hangisi ?",
+"fosfor ."
+],
+[
+"watch",
+"ekmek adedi",
+"count [ ekmek ] ."
+],
+[
+"watch",
+"200 ve 700 topla",
+"900 ."
+],
+[
+"watch",
+"fare nasıl beslenir ?",
+"fare kemirir ."
+],
+[
+"watch",
+"bal eksi sirke hesapla",
+"bal - sirke ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"p mg neleri içerir ?",
+"fosfor magnezyum ."
+],
+[
+"watch",
+"li p neleri içerir ?",
+"lityum fosfor ."
+],
+[
+"watch",
+"600 ve 700 topla",
+"1300 ."
+],
+[
+"tell",
+"sülük bir asalaktır ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"kademe üstüne dirsek kur",
+"dik eğik dik dik yatık ."
+],
+[
+"watch",
+"p i neleri içerir ?",
+"fosfor iyot ."
+],
+[
+"tell",
+"kunduz bir kemirgendir ."
+],
+[
+"watch",
+"yumurta eksi tuz hesapla",
+"yumurta - tuz ."
+],
+[
+"watch",
+"p al neleri içerir ?",
+"fosfor alüminyum ."
+],
+[
+"watch",
+"mg p neleri içerir ?",
+"magnezyum fosfor ."
+],
+[
+"watch",
+"sirke fiyatı",
+"price [ sirke ] ."
+],
+[
+"watch",
+"sütun üstüne kademe kur",
+"dik dik dik eğik dik ."
+],
+[
+"watch",
+"400 ve 400 topla",
+"800 ."
+],
+[
+"tell",
+"börülce bir baklagildir ."
+],
+[
+"tell",
+"bezelye bir baklagildir ."
+],
+[
+"watch",
+"i br neleri içerir ?",
+"iyot brom ."
+],
+[
+"watch",
+"pire nasıl beslenir ?",
+"pire emer ."
+],
+[
+"watch",
+"300 ve 200 topla",
+"500 ."
+],
+[
+"watch",
+"mg f neleri içerir ?",
+"magnezyum flor ."
+],
+[
+"watch",
+"500 ve 500 topla",
+"1000 ."
+],
+[
+"tell",
+"tenya bir asalaktır ."
+],
+[
+"watch",
+"li i neleri içerir ?",
+"lityum iyot ."
+],
+[
+"watch",
+"yumurta eksi bal hesapla",
+"yumurta - bal ."
+],
+[
+"tell",
+"karton bir kağıttır ."
+],
+[
+"watch",
+"ikiz sütun kur",
+"dik dik dik dik ."
+],
+[
+"watch",
+"kademe kur",
+"dik eğik dik ."
+],
+[
+"watch",
+"aslan nasıl beslenir ?",
+"aslan avlanır ."
+],
+[
+"watch",
+"un adedi",
+"count [ un ] ."
+],
+[
+"watch",
+"p li neleri içerir ?",
+"fosfor lityum ."
+],
+[
+"watch",
+"ekmek eksi bal hesapla",
+"ekmek - bal ."
+],
+[
+"watch",
+"1300 ve 100 topla",
+"1400 ."
+],
+[
+"watch",
+"bal eksi yumurta hesapla",
+"bal - yumurta ."
+],
+[
+"watch",
+"au hangisi ?",
+"altın ."
+],
+[
+"watch",
+"f li neleri içerir ?",
+"flor lityum ."
+],
+[
+"tell",
+"pire bir asalaktır ."
+],
+[
+"tell",
+"sincap bir kemirgendir ."
+],
+[
+"watch",
+"ikiz kademe kur",
+"dik eğik dik dik eğik dik ."
+],
+[
+"watch",
+"kadife ıslanınca nasıl değişir ?",
+"kadife çeker ."
+],
+[
+"watch",
+"neva perdesinden üçlü çal",
+"neva hüseyni eviç ."
+],
+[
+"tell",
+"zürafa bir otçuldur ."
+],
+[
+"watch",
+"sirke eksi yumurta hesapla",
+"sirke - yumurta ."
+],
+[
+"watch",
+"kademe üstüne sütun kur",
+"dik eğik dik dik dik ."
+],
+[
+"tell",
+"kene bir asalaktır ."
+],
+[
+"watch",
+"300 ve 700 topla",
+"1000 ."
+],
+[
+"watch",
+"1300 ardılı hangisi ?",
+"1400 ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"watch",
+"200 ve 200 topla",
+"400 ."
+],
+[
+"watch",
+"kiriş üstüne sütun kur",
+"yatık yatık dik dik ."
+],
+[
+"tell",
+"keçi bir otçuldur ."
+],
+[
+"tell",
+"yün bir kumaştır ."
+],
+[
+"watch",
+"dirsek üstüne kademe kur",
+"dik yatık dik eğik dik ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"watch",
+"700 ardılı hangisi ?",
+"800 ."
+],
+[
+"watch",
+"1400 ardılı hangisi ?",
+"1500 ."
+],
+[
+"watch",
+"li hangisi ?",
+"lityum ."
+],
+[
+"tell",
+"ipek bir kumaştır ."
+],
+[
+"watch",
+"br hangisi ?",
+"brom ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"tuz fiyatı",
+"price [ tuz ] ."
+],
+[
+"watch",
+"li al neleri içerir ?",
+"lityum alüminyum ."
+],
+[
+"watch",
+"1200 ardılı hangisi ?",
+"1300 ."
+],
+[
+"watch",
+"1400 ve 100 topla",
+"1500 ."
+],
+[
+"watch",
+"fasulye ıslanınca nasıl değişir ?",
+"fasulye şişer ."
+],
+[
+"watch",
+"700 ve 500 topla",
+"1200 ."
+],
+[
+"watch",
+"600 ve 300 topla",
+"900 ."
+],
+[
+"watch",
+"al p neleri içerir ?",
+"alüminyum fosfor ."
+],
+[
+"watch",
+"keten ıslanınca nasıl değişir ?",
+"keten çeker ."
+],
+[
+"watch",
+"sirke eksi bal hesapla",
+"sirke - bal ."
+],
+[
+"watch",
+"300 ve 100 topla",
+"400 ."
+],
+[
+"tell",
+"zebra bir otçuldur ."
+],
+[
+"watch",
+"f hangisi ?",
+"flor ."
+],
+[
+"tell",
+"koyun bir otçuldur ."
+],
+[
+"watch",
+"mukavva ıslanınca nasıl değişir ?",
+"mukavva buruşur ."
+],
+[
+"watch",
+"400 ve 500 topla",
+"900 ."
+],
+[
+"watch",
+"300 ardılı hangisi ?",
+"400 ."
+],
+[
+"watch",
+"kene nasıl beslenir ?",
+"kene emer ."
+],
+[
+"watch",
+"f p neleri içerir ?",
+"flor fosfor ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"tell",
+"mercimek bir baklagildir ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"tell",
+"kobay bir kemirgendir ."
+],
+[
+"watch",
+"sütun üstüne dirsek kur",
+"dik dik dik yatık ."
+],
+[
+"watch",
+"un eksi yumurta hesapla",
+"un - yumurta ."
+],
+[
+"tell",
+"aslan bir yırtıcıdır ."
+],
+[
+"watch",
+"kaplan nasıl beslenir ?",
+"kaplan avlanır ."
+],
+[
+"watch",
+"al hangisi ?",
+"alüminyum ."
+],
+[
+"watch",
+"1500 ardılı hangisi ?",
+"1600 ."
+],
+[
+"tell",
+"bit bir asalaktır ."
+],
+[
+"watch",
+"i f neleri içerir ?",
+"iyot flor ."
+],
+[
+"tell",
+"çakal bir yırtıcıdır ."
+],
+[
+"tell",
+"kadife bir kumaştır ."
+],
+[
+"tell",
+"fasulye bir baklagildir ."
+],
+[
+"watch",
+"sincap nasıl beslenir ?",
+"sincap kemirir ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"i li neleri içerir ?",
+"iyot lityum ."
+],
+[
+"watch",
+"peynir fiyatı",
+"price [ peynir ] ."
+],
+[
+"tell",
+"parşömen bir kağıttır ."
+],
+[
+"watch",
+"kiriş üstüne kademe kur",
+"yatık yatık dik eğik dik ."
+],
+[
+"tell",
+"vaşak bir yırtıcıdır ."
+],
+[
+"watch",
+"al br neleri içerir ?",
+"alüminyum brom ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"watch",
+"f mg neleri içerir ?",
+"flor magnezyum ."
+],
+[
+"watch",
+"yumurta fiyatı",
+"price [ yumurta ] ."
+],
+[
+"watch",
+"yumurta eksi ekmek hesapla",
+"yumurta - ekmek ."
+],
+[
+"watch",
+"400 ve 100 topla",
+"500 ."
+],
+[
+"watch",
+"br f neleri içerir ?",
+"brom flor ."
+],
+[
+"watch",
+"f i neleri içerir ?",
+"flor iyot ."
+],
+[
+"watch",
+"p br neleri içerir ?",
+"fosfor brom ."
+],
+[
+"watch",
+"mg i neleri içerir ?",
+"magnezyum iyot ."
+],
+[
+"tell",
+"peçete bir kağıttır ."
+],
+[
+"watch",
+"li br neleri içerir ?",
+"lityum brom ."
+],
+[
+"watch",
+"ekmek fiyatı",
+"price [ ekmek ] ."
+],
+[
+"watch",
+"600 ve 200 topla",
+"800 ."
+],
+[
+"watch",
+"400 ve 700 topla",
+"1100 ."
+],
+[
+"tell",
+"leopar bir yırtıcıdır ."
+],
+[
+"watch",
+"sütun üstüne kiriş kur",
+"dik dik yatık yatık ."
+],
+[
+"watch",
+"dirsek üstüne sütun kur",
+"dik yatık dik dik ."
+],
+[
+"watch",
+"1700 ve 100 topla",
+"1800 ."
+],
+[
+"tell",
+"fare bir kemirgendir ."
+],
+[
+"watch",
+"al mg neleri içerir ?",
+"alüminyum magnezyum ."
+],
+[
+"watch",
+"ag hangisi ?",
+"gümüş ."
+],
+[
+"watch",
+"ikiz kiriş kur",
+"yatık yatık yatık yatık ."
+],
+[
+"watch",
+"sütun kur",
+"dik dik ."
+],
+[
+"watch",
+"sirke adedi",
+"count [ sirke ] ."
+],
+[
+"watch",
+"bal adedi",
+"count [ bal ] ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"watch",
+"segah perdesinden üçlü çal",
+"segah çargah neva ."
+],
+[
+"watch",
+"mg al neleri içerir ?",
+"magnezyum alüminyum ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"peynir eksi bal hesapla",
+"peynir - bal ."
+],
+[
+"watch",
+"tuz adedi",
+"count [ tuz ] ."
+],
+[
+"watch",
+"300 ve 500 topla",
+"800 ."
+],
+[
+"watch",
+"ekmek adedi",
+"count [ ekmek ] ."
+],
+[
+"watch",
+"dirsek üstüne kiriş kur",
+"dik yatık yatık yatık ."
+],
+[
+"watch",
+"300 ve 300 topla",
+"600 ."
+],
+[
+"watch",
+"br al neleri içerir ?",
+"brom alüminyum ."
+],
+[
+"watch",
+"kiriş üstüne dirsek kur",
+"yatık yatık dik yatık ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"watch",
+"mg hangisi ?",
+"magnezyum ."
+],
+[
+"watch",
+"i p neleri içerir ?",
+"iyot fosfor ."
+],
+[
+"watch",
+"100 ve 100 topla",
+"200 ."
+],
+[
+"tell",
+"hamster bir kemirgendir ."
+],
+[
+"watch",
+"mg li neleri içerir ?",
+"magnezyum lityum ."
+],
+[
+"watch",
+"bal fiyatı",
+"price [ bal ] ."
+],
+[
+"watch",
+"500 ve 100 topla",
+"600 ."
+],
+[
+"tell",
+"mukavva bir kağıttır ."
+],
+[
+"tell",
+"geyik bir otçuldur ."
+],
+[
+"watch",
+"nohut ıslanınca nasıl değişir ?",
+"nohut şişer ."
+],
+[
+"watch",
+"br p neleri içerir ?",
+"brom fosfor ."
+],
+[
+"tell",
+"keten bir kumaştır ."
+],
+[
+"watch",
+"200 ve 500 topla",
+"700 ."
+],
+[
+"watch",
+"500 ve 300 topla",
+"800 ."
+],
+[
+"watch",
+"koyun nasıl beslenir ?",
+"koyun otlar ."
+],
+[
+"tell",
+"kaplan bir yırtıcıdır ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"i hangisi ?",
+"iyot ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"tell",
+"nohut bir baklagildir ."
+],
+[
+"watch",
+"br i neleri içerir ?",
+"brom iyot ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"f al neleri içerir ?",
+"flor alüminyum ."
+],
+[
+"watch",
+"600 ve 600 topla",
+"1200 ."
+],
+[
+"watch",
+"peynir adedi",
+"count [ peynir ] ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"watch",
+"un fiyatı",
+"price [ un ] ."
+],
+[
+"watch",
+"hg hangisi ?",
+"cıva ."
+],
+[
+"watch",
+"300 ve 600 topla",
+"900 ."
+],
+[
+"watch",
+"al li neleri içerir ?",
+"alüminyum lityum ."
+],
+[
+"watch",
+"çengel kur",
+"dik eğik ."
+],
+[
+"watch",
+"1800 ardılı hangisi ?",
+"1900 ."
+],
+[
+"watch",
+"p hangisi ?",
+"fosfor ."
+],
+[
+"watch",
+"1800 ve 100 topla",
+"1900 ."
+],
+[
+"watch",
+"br mg neleri içerir ?",
+"brom magnezyum ."
+],
+[
+"watch",
+"1100 ardılı hangisi ?",
+"1200 ."
+],
+[
+"watch",
+"i al neleri içerir ?",
+"iyot alüminyum ."
+],
+[
+"watch",
+"dirsek kur",
+"dik yatık ."
+],
+[
+"watch",
+"rast perdesinden üçlü çal",
+"rast dügah segah ."
+],
+[
+"tell",
+"aydınger bir kağıttır ."
+],
+[
+"watch",
+"al f neleri içerir ?",
+"alüminyum flor ."
+],
+[
+"watch",
+"li mg neleri içerir ?",
+"lityum magnezyum ."
+],
+[
+"watch",
+"un eksi sirke hesapla",
+"un - sirke ."
+],
+[
+"watch",
+"kiriş kur",
+"yatık yatık ."
+],
+[
+"watch",
+"geyik nasıl beslenir ?",
+"geyik otlar ."
+],
+[
+"watch",
+"1100 ve 100 topla",
+"1200 ."
+],
+[
+"watch",
+"1700 ardılı hangisi ?",
+"1800 ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"f br neleri içerir ?",
+"flor brom ."
+],
+[
+"watch",
+"karton ıslanınca nasıl değişir ?",
+"karton buruşur ."
+],
+[
+"watch",
+"bal eksi un hesapla",
+"bal - un ."
+],
+[
+"tell",
+"saten bir kumaştır ."
+],
+[
+"watch",
+"yumurta adedi",
+"count [ yumurta ] ."
+],
+[
+"watch",
+"tuz fiyatı",
+"price [ tuz ] ."
+],
+[
+"watch",
+"br hangisi ?",
+"brom ."
+],
+[
+"tell",
+"ipek bir kumaştır ."
+],
+[
+"watch",
+"mg li neleri içerir ?",
+"magnezyum lityum ."
+],
+[
+"watch",
+"1300 ardılı hangisi ?",
+"1400 ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"yumurta eksi tuz hesapla",
+"yumurta - tuz ."
+],
+[
+"watch",
+"karton ıslanınca nasıl değişir ?",
+"karton buruşur ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"watch",
+"f al neleri içerir ?",
+"flor alüminyum ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"p br neleri içerir ?",
+"fosfor brom ."
+],
+[
+"watch",
+"yumurta fiyatı",
+"price [ yumurta ] ."
+],
+[
+"watch",
+"li p neleri içerir ?",
+"lityum fosfor ."
+],
+[
+"watch",
+"li br neleri içerir ?",
+"lityum brom ."
+],
+[
+"watch",
+"ekmek fiyatı",
+"price [ ekmek ] ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"yumurta adedi",
+"count [ yumurta ] ."
+],
+[
+"watch",
+"sütun üstüne kiriş kur",
+"dik dik yatık yatık ."
+],
+[
+"watch",
+"1800 ardılı hangisi ?",
+"1900 ."
+],
+[
+"watch",
+"al li neleri içerir ?",
+"alüminyum lityum ."
+],
+[
+"tell",
+"börülce bir baklagildir ."
+],
+[
+"tell",
+"kadife bir kumaştır ."
+],
+[
+"tell",
+"bezelye bir baklagildir ."
+],
+[
+"watch",
+"çengel kur",
+"dik eğik ."
+],
+[
+"watch",
+"koyun nasıl beslenir ?",
+"koyun otlar ."
+],
+[
+"watch",
+"1100 ve 100 topla",
+"1200 ."
+],
+[
+"tell",
+"geyik bir otçuldur ."
+],
+[
+"watch",
+"mg f neleri içerir ?",
+"magnezyum flor ."
+],
+[
+"watch",
+"300 ardılı hangisi ?",
+"400 ."
+],
+[
+"tell",
+"koyun bir otçuldur ."
+],
+[
+"watch",
+"kademe kur",
+"dik eğik dik ."
+],
+[
+"watch",
+"sütun üstüne dirsek kur",
+"dik dik dik yatık ."
+],
+[
+"watch",
+"f li neleri içerir ?",
+"flor lityum ."
+],
+[
+"watch",
+"br p neleri içerir ?",
+"brom fosfor ."
+],
+[
+"watch",
+"400 ve 500 topla",
+"900 ."
+],
+[
+"tell",
+"keten bir kumaştır ."
+],
+[
+"tell",
+"tenya bir asalaktır ."
+],
+[
+"watch",
+"1400 ardılı hangisi ?",
+"1500 ."
+],
+[
+"watch",
+"i al neleri içerir ?",
+"iyot alüminyum ."
+],
+[
+"watch",
+"1500 ardılı hangisi ?",
+"1600 ."
+],
+[
+"watch",
+"kiriş kur",
+"yatık yatık ."
+],
+[
+"tell",
+"kunduz bir kemirgendir ."
+],
+[
+"watch",
+"li mg neleri içerir ?",
+"lityum magnezyum ."
+],
+[
+"watch",
+"al br neleri içerir ?",
+"alüminyum brom ."
+],
+[
+"watch",
+"al hangisi ?",
+"alüminyum ."
+],
+[
+"watch",
+"200 ve 200 topla",
+"400 ."
+],
+[
+"watch",
+"p i neleri içerir ?",
+"fosfor iyot ."
+],
+[
+"watch",
+"bal eksi yumurta hesapla",
+"bal - yumurta ."
+],
+[
+"watch",
+"aslan nasıl beslenir ?",
+"aslan avlanır ."
+],
+[
+"watch",
+"p al neleri içerir ?",
+"fosfor alüminyum ."
+],
+[
+"watch",
+"yumurta eksi bal hesapla",
+"yumurta - bal ."
+],
+[
+"watch",
+"yumurta eksi ekmek hesapla",
+"yumurta - ekmek ."
+],
+[
+"watch",
+"kademe üstüne sütun kur",
+"dik eğik dik dik dik ."
+],
+[
+"watch",
+"un eksi sirke hesapla",
+"un - sirke ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"f hangisi ?",
+"flor ."
+],
+[
+"tell",
+"yün bir kumaştır ."
+],
+[
+"watch",
+"kiriş üstüne dirsek kur",
+"yatık yatık dik yatık ."
+],
+[
+"watch",
+"1700 ve 100 topla",
+"1800 ."
+],
+[
+"tell",
+"peçete bir kağıttır ."
+],
+[
+"watch",
+"nohut ıslanınca nasıl değişir ?",
+"nohut şişer ."
+],
+[
+"watch",
+"segah perdesinden üçlü çal",
+"segah çargah neva ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"tell",
+"vaşak bir yırtıcıdır ."
+],
+[
+"watch",
+"un adedi",
+"count [ un ] ."
+],
+[
+"watch",
+"fasulye ıslanınca nasıl değişir ?",
+"fasulye şişer ."
+],
+[
+"watch",
+"kadife ıslanınca nasıl değişir ?",
+"kadife çeker ."
+],
+[
+"watch",
+"300 ve 500 topla",
+"800 ."
+],
+[
+"watch",
+"mg p neleri içerir ?",
+"magnezyum fosfor ."
+],
+[
+"watch",
+"300 ve 300 topla",
+"600 ."
+],
+[
+"watch",
+"500 ve 100 topla",
+"600 ."
+],
+[
+"watch",
+"1200 ardılı hangisi ?",
+"1300 ."
+],
+[
+"watch",
+"br f neleri içerir ?",
+"brom flor ."
+],
+[
+"tell",
+"saten bir kumaştır ."
+],
+[
+"watch",
+"1700 ardılı hangisi ?",
+"1800 ."
+],
+[
+"watch",
+"300 ve 100 topla",
+"400 ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"watch",
+"pire nasıl beslenir ?",
+"pire emer ."
+],
+[
+"watch",
+"i f neleri içerir ?",
+"iyot flor ."
+],
+[
+"watch",
+"400 ve 100 topla",
+"500 ."
+],
+[
+"watch",
+"1800 ve 100 topla",
+"1900 ."
+],
+[
+"watch",
+"p hangisi ?",
+"fosfor ."
+],
+[
+"tell",
+"fare bir kemirgendir ."
+],
+[
+"watch",
+"600 ve 200 topla",
+"800 ."
+],
+[
+"tell",
+"kaplan bir yırtıcıdır ."
+],
+[
+"watch",
+"400 ve 400 topla",
+"800 ."
+],
+[
+"watch",
+"keten ıslanınca nasıl değişir ?",
+"keten çeker ."
+],
+[
+"tell",
+"hamster bir kemirgendir ."
+],
+[
+"watch",
+"kiriş üstüne kademe kur",
+"yatık yatık dik eğik dik ."
+],
+[
+"watch",
+"i br neleri içerir ?",
+"iyot brom ."
+],
+[
+"tell",
+"mukavva bir kağıttır ."
+],
+[
+"watch",
+"600 ve 600 topla",
+"1200 ."
+],
+[
+"watch",
+"bal fiyatı",
+"price [ bal ] ."
+],
+[
+"watch",
+"1400 ve 100 topla",
+"1500 ."
+],
+[
+"watch",
+"peynir adedi",
+"count [ peynir ] ."
+],
+[
+"watch",
+"300 ve 200 topla",
+"500 ."
+],
+[
+"tell",
+"kene bir asalaktır ."
+],
+[
+"tell",
+"leopar bir yırtıcıdır ."
+],
+[
+"watch",
+"dirsek üstüne kademe kur",
+"dik yatık dik eğik dik ."
+],
+[
+"watch",
+"mukavva ıslanınca nasıl değişir ?",
+"mukavva buruşur ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"watch",
+"br mg neleri içerir ?",
+"brom magnezyum ."
+],
+[
+"watch",
+"kademe üstüne dirsek kur",
+"dik eğik dik dik yatık ."
+],
+[
+"watch",
+"700 ardılı hangisi ?",
+"800 ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"mg al neleri içerir ?",
+"magnezyum alüminyum ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"600 ve 300 topla",
+"900 ."
+],
+[
+"watch",
+"bal adedi",
+"count [ bal ] ."
+],
+[
+"watch",
+"bal eksi sirke hesapla",
+"bal - sirke ."
+],
+[
+"watch",
+"sirke eksi yumurta hesapla",
+"sirke - yumurta ."
+],
+[
+"watch",
+"dirsek üstüne sütun kur",
+"dik yatık dik dik ."
+],
+[
+"watch",
+"kiriş üstüne sütun kur",
+"yatık yatık dik dik ."
+],
+[
+"watch",
+"300 ve 700 topla",
+"1000 ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"tell",
+"sincap bir kemirgendir ."
+],
+[
+"watch",
+"hg hangisi ?",
+"cıva ."
+],
+[
+"watch",
+"200 ve 700 topla",
+"900 ."
+],
+[
+"watch",
+"sütun kur",
+"dik dik ."
+],
+[
+"watch",
+"un fiyatı",
+"price [ un ] ."
+],
+[
+"watch",
+"al p neleri içerir ?",
+"alüminyum fosfor ."
+],
+[
+"watch",
+"li hangisi ?",
+"lityum ."
+],
+[
+"watch",
+"f br neleri içerir ?",
+"flor brom ."
+],
+[
+"tell",
+"kobay bir kemirgendir ."
+],
+[
+"watch",
+"un eksi yumurta hesapla",
+"un - yumurta ."
+],
+[
+"watch",
+"ikiz kiriş kur",
+"yatık yatık yatık yatık ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"tell",
+"aslan bir yırtıcıdır ."
+],
+[
+"watch",
+"200 ve 500 topla",
+"700 ."
+],
+[
+"watch",
+"sütun üstüne kademe kur",
+"dik dik dik eğik dik ."
+],
+[
+"watch",
+"tuz adedi",
+"count [ tuz ] ."
+],
+[
+"watch",
+"peynir fiyatı",
+"price [ peynir ] ."
+],
+[
+"watch",
+"sincap nasıl beslenir ?",
+"sincap kemirir ."
+],
+[
+"tell",
+"sülük bir asalaktır ."
+],
+[
+"watch",
+"f mg neleri içerir ?",
+"flor magnezyum ."
+],
+[
+"watch",
+"300 ve 600 topla",
+"900 ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"watch",
+"ikiz kademe kur",
+"dik eğik dik dik eğik dik ."
+],
+[
+"watch",
+"ag hangisi ?",
+"gümüş ."
+],
+[
+"tell",
+"zürafa bir otçuldur ."
+],
+[
+"watch",
+"au hangisi ?",
+"altın ."
+],
+[
+"watch",
+"al mg neleri içerir ?",
+"alüminyum magnezyum ."
+],
+[
+"watch",
+"p mg neleri içerir ?",
+"fosfor magnezyum ."
+],
+[
+"watch",
+"mg hangisi ?",
+"magnezyum ."
+],
+[
+"watch",
+"p li neleri içerir ?",
+"fosfor lityum ."
+],
+[
+"watch",
+"al f neleri içerir ?",
+"alüminyum flor ."
+],
+[
+"watch",
+"500 ve 500 topla",
+"1000 ."
+],
+[
+"tell",
+"aydınger bir kağıttır ."
+],
+[
+"watch",
+"geyik nasıl beslenir ?",
+"geyik otlar ."
+],
+[
+"tell",
+"pire bir asalaktır ."
+],
+[
+"watch",
+"rast perdesinden üçlü çal",
+"rast dügah segah ."
+],
+[
+"watch",
+"dirsek kur",
+"dik yatık ."
+],
+[
+"watch",
+"li al neleri içerir ?",
+"lityum alüminyum ."
+],
+[
+"watch",
+"i hangisi ?",
+"iyot ."
+],
+[
+"watch",
+"neva perdesinden üçlü çal",
+"neva hüseyni eviç ."
+],
+[
+"watch",
+"i p neleri içerir ?",
+"iyot fosfor ."
+],
+[
+"tell",
+"mercimek bir baklagildir ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"tell",
+"parşömen bir kağıttır ."
+],
+[
+"watch",
+"sirke eksi bal hesapla",
+"sirke - bal ."
+],
+[
+"tell",
+"zebra bir otçuldur ."
+],
+[
+"watch",
+"ikiz sütun kur",
+"dik dik dik dik ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"watch",
+"dirsek üstüne kiriş kur",
+"dik yatık yatık yatık ."
+],
+[
+"tell",
+"bit bir asalaktır ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"watch",
+"100 ve 100 topla",
+"200 ."
+],
+[
+"watch",
+"kene nasıl beslenir ?",
+"kene emer ."
+],
+[
+"watch",
+"kaplan nasıl beslenir ?",
+"kaplan avlanır ."
+],
+[
+"watch",
+"f i neleri içerir ?",
+"flor iyot ."
+],
+[
+"watch",
+"700 ve 500 topla",
+"1200 ."
+],
+[
+"watch",
+"i li neleri içerir ?",
+"iyot lityum ."
+],
+[
+"tell",
+"nohut bir baklagildir ."
+],
+[
+"watch",
+"1300 ve 100 topla",
+"1400 ."
+],
+[
+"tell",
+"çakal bir yırtıcıdır ."
+],
+[
+"watch",
+"ekmek eksi bal hesapla",
+"ekmek - bal ."
+],
+[
+"watch",
+"1100 ardılı hangisi ?",
+"1200 ."
+],
+[
+"watch",
+"f p neleri içerir ?",
+"flor fosfor ."
+],
+[
+"tell",
+"fasulye bir baklagildir ."
+],
+[
+"watch",
+"fare nasıl beslenir ?",
+"fare kemirir ."
+],
+[
+"watch",
+"400 ve 700 topla",
+"1100 ."
+],
+[
+"watch",
+"br al neleri içerir ?",
+"brom alüminyum ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"sirke adedi",
+"count [ sirke ] ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"br i neleri içerir ?",
+"brom iyot ."
+],
+[
+"watch",
+"500 ve 300 topla",
+"800 ."
+],
+[
+"watch",
+"li i neleri içerir ?",
+"lityum iyot ."
+],
+[
+"watch",
+"bal eksi un hesapla",
+"bal - un ."
+],
+[
+"watch",
+"sirke fiyatı",
+"price [ sirke ] ."
+],
+[
+"watch",
+"peynir eksi bal hesapla",
+"peynir - bal ."
+],
+[
+"tell",
+"keçi bir otçuldur ."
+],
+[
+"watch",
+"600 ve 700 topla",
+"1300 ."
+],
+[
+"watch",
+"mg i neleri içerir ?",
+"magnezyum iyot ."
+],
+[
+"watch",
+"ekmek adedi",
+"count [ ekmek ] ."
+],
+[
+"tell",
+"karton bir kağıttır ."
+]
+],
+"examination": [
+{
+"key": "sincap kemirir",
+"kind": "recall",
+"q": "sincap nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "fare kemirir",
+"kind": "recall",
+"q": "fare nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "kunduz kemirir",
+"kind": "deduction",
+"q": "kunduz nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "hamster kemirir",
+"kind": "deduction",
+"q": "hamster nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "kobay kemirir",
+"kind": "deduction",
+"q": "kobay nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "aslan avlanır",
+"kind": "recall",
+"q": "aslan nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "kaplan avlanır",
+"kind": "recall",
+"q": "kaplan nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "leopar avlanır",
+"kind": "deduction",
+"q": "leopar nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "çakal avlanır",
+"kind": "deduction",
+"q": "çakal nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "vaşak avlanır",
+"kind": "deduction",
+"q": "vaşak nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "geyik otlar",
+"kind": "recall",
+"q": "geyik nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "koyun otlar",
+"kind": "recall",
+"q": "koyun nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "keçi otlar",
+"kind": "deduction",
+"q": "keçi nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "zebra otlar",
+"kind": "deduction",
+"q": "zebra nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "zürafa otlar",
+"kind": "deduction",
+"q": "zürafa nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "kene emer",
+"kind": "recall",
+"q": "kene nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "pire emer",
+"kind": "recall",
+"q": "pire nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "bit emer",
+"kind": "deduction",
+"q": "bit nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "sülük emer",
+"kind": "deduction",
+"q": "sülük nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "tenya emer",
+"kind": "deduction",
+"q": "tenya nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "nohut şişer",
+"kind": "recall",
+"q": "nohut ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "fasulye şişer",
+"kind": "recall",
+"q": "fasulye ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "mercimek şişer",
+"kind": "deduction",
+"q": "mercimek ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "bezelye şişer",
+"kind": "deduction",
+"q": "bezelye ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "börülce şişer",
+"kind": "deduction",
+"q": "börülce ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "keten çeker",
+"kind": "recall",
+"q": "keten ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "kadife çeker",
+"kind": "recall",
+"q": "kadife ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "yün çeker",
+"kind": "deduction",
+"q": "yün ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "ipek çeker",
+"kind": "deduction",
+"q": "ipek ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "saten çeker",
+"kind": "deduction",
+"q": "saten ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "karton buruşur",
+"kind": "recall",
+"q": "karton ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "mukavva buruşur",
+"kind": "recall",
+"q": "mukavva ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "peçete buruşur",
+"kind": "deduction",
+"q": "peçete ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "parşömen buruşur",
+"kind": "deduction",
+"q": "parşömen ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "aydınger buruşur",
+"kind": "deduction",
+"q": "aydınger ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "lityum",
+"kind": "recall",
+"q": "li hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "magnezyum",
+"kind": "recall",
+"q": "mg hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "alüminyum",
+"kind": "recall",
+"q": "al hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "fosfor",
+"kind": "recall",
+"q": "p hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "flor",
+"kind": "recall",
+"q": "f hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "brom",
+"kind": "recall",
+"q": "br hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "iyot",
+"kind": "recall",
+"q": "i hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "gümüş",
+"kind": "recall",
+"q": "ag hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "altın",
+"kind": "recall",
+"q": "au hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "cıva",
+"kind": "recall",
+"q": "hg hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "lityum flor",
+"kind": "composition: a new pair",
+"q": "li f neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "magnezyum brom",
+"kind": "composition: a new pair",
+"q": "mg br neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "alüminyum iyot",
+"kind": "composition: a new pair",
+"q": "al i neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "fosfor flor",
+"kind": "composition: a new pair",
+"q": "p f neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "brom lityum",
+"kind": "composition: a new pair",
+"q": "br li neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "iyot magnezyum",
+"kind": "composition: a new pair",
+"q": "i mg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "gümüş lityum",
+"kind": "composition: an element seen only alone",
+"q": "ag li neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "lityum gümüş",
+"kind": "composition: an element seen only alone",
+"q": "li ag neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "gümüş brom",
+"kind": "composition: an element seen only alone",
+"q": "ag br neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "brom gümüş",
+"kind": "composition: an element seen only alone",
+"q": "br ag neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "gümüş alüminyum",
+"kind": "composition: an element seen only alone",
+"q": "ag al neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "alüminyum gümüş",
+"kind": "composition: an element seen only alone",
+"q": "al ag neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "altın magnezyum",
+"kind": "composition: an element seen only alone",
+"q": "au mg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "magnezyum altın",
+"kind": "composition: an element seen only alone",
+"q": "mg au neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "altın iyot",
+"kind": "composition: an element seen only alone",
+"q": "au i neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "iyot altın",
+"kind": "composition: an element seen only alone",
+"q": "i au neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "altın fosfor",
+"kind": "composition: an element seen only alone",
+"q": "au p neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "fosfor altın",
+"kind": "composition: an element seen only alone",
+"q": "p au neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "cıva alüminyum",
+"kind": "composition: an element seen only alone",
+"q": "hg al neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "alüminyum cıva",
+"kind": "composition: an element seen only alone",
+"q": "al hg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "cıva iyot",
+"kind": "composition: an element seen only alone",
+"q": "hg i neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "iyot cıva",
+"kind": "composition: an element seen only alone",
+"q": "i hg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "cıva magnezyum",
+"kind": "composition: an element seen only alone",
+"q": "hg mg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "magnezyum cıva",
+"kind": "composition: an element seen only alone",
+"q": "mg hg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "200",
+"kind": "relation: what follows",
+"q": "100 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "300",
+"kind": "relation: what follows",
+"q": "200 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "400",
+"kind": "recall",
+"q": "300 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "500",
+"kind": "relation: what follows",
+"q": "400 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "600",
+"kind": "relation: what follows",
+"q": "500 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "700",
+"kind": "relation: what follows",
+"q": "600 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "800",
+"kind": "recall",
+"q": "700 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "900",
+"kind": "relation: what follows",
+"q": "800 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1000",
+"kind": "relation: what follows",
+"q": "900 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1100",
+"kind": "relation: what follows",
+"q": "1000 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1200",
+"kind": "recall",
+"q": "1100 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1300",
+"kind": "recall",
+"q": "1200 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1400",
+"kind": "recall",
+"q": "1300 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1500",
+"kind": "recall",
+"q": "1400 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1600",
+"kind": "recall",
+"q": "1500 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1700",
+"kind": "relation: what follows",
+"q": "1600 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1800",
+"kind": "recall",
+"q": "1700 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1900",
+"kind": "recall",
+"q": "1800 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "2000",
+"kind": "relation: what follows",
+"q": "1900 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "300",
+"kind": "relation: plus one step",
+"q": "200 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "700",
+"kind": "relation: plus one step",
+"q": "600 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "800",
+"kind": "relation: plus one step",
+"q": "700 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "900",
+"kind": "relation: plus one step",
+"q": "800 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1000",
+"kind": "relation: plus one step",
+"q": "900 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1100",
+"kind": "relation: plus one step",
+"q": "1000 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1300",
+"kind": "relation: plus one step",
+"q": "1200 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1600",
+"kind": "relation: plus one step",
+"q": "1500 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1700",
+"kind": "relation: plus one step",
+"q": "1600 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "2000",
+"kind": "relation: plus one step",
+"q": "1900 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "600",
+"kind": "control: a sum never added",
+"q": "200 ve 400 topla",
+"subject": "matematik"
+},
+{
+"key": "1100",
+"kind": "control: a sum never added",
+"q": "500 ve 600 topla",
+"subject": "matematik"
+},
+{
+"key": "1200",
+"kind": "control: a sum never added",
+"q": "500 ve 700 topla",
+"subject": "matematik"
+},
+{
+"key": "1100",
+"kind": "control: a sum never added",
+"q": "600 ve 500 topla",
+"subject": "matematik"
+},
+{
+"key": "700",
+"kind": "control: a sum never added",
+"q": "400 ve 300 topla",
+"subject": "matematik"
+},
+{
+"key": "1400",
+"kind": "control: a sum never added",
+"q": "700 ve 700 topla",
+"subject": "matematik"
+},
+{
+"key": "1300",
+"kind": "control: a sum never added",
+"q": "700 ve 600 topla",
+"subject": "matematik"
+},
+{
+"key": "900",
+"kind": "control: a sum never added",
+"q": "500 ve 400 topla",
+"subject": "matematik"
+},
+{
+"key": "price [ ekmek ]",
+"kind": "recall",
+"q": "ekmek fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ peynir ]",
+"kind": "recall",
+"q": "peynir fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ bal ]",
+"kind": "recall",
+"q": "bal fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ tuz ]",
+"kind": "recall",
+"q": "tuz fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ un ]",
+"kind": "recall",
+"q": "un fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ yumurta ]",
+"kind": "recall",
+"q": "yumurta fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ sirke ]",
+"kind": "recall",
+"q": "sirke fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ simit ]",
+"kind": "composition: a new name",
+"q": "simit fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "count [ simit ]",
+"kind": "composition: a new name",
+"q": "simit adedi",
+"subject": "kodlama"
+},
+{
+"key": "price [ ayran ]",
+"kind": "composition: a new name",
+"q": "ayran fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "count [ ayran ]",
+"kind": "composition: a new name",
+"q": "ayran adedi",
+"subject": "kodlama"
+},
+{
+"key": "price [ lokum ]",
+"kind": "composition: a new name",
+"q": "lokum fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "count [ lokum ]",
+"kind": "composition: a new name",
+"q": "lokum adedi",
+"subject": "kodlama"
+},
+{
+"key": "ekmek - sirke",
+"kind": "composition: a new pair",
+"q": "ekmek eksi sirke hesapla",
+"subject": "kodlama"
+},
+{
+"key": "peynir - tuz",
+"kind": "composition: a new pair",
+"q": "peynir eksi tuz hesapla",
+"subject": "kodlama"
+},
+{
+"key": "tuz - sirke",
+"kind": "composition: a new pair",
+"q": "tuz eksi sirke hesapla",
+"subject": "kodlama"
+},
+{
+"key": "ekmek - peynir",
+"kind": "composition: a new pair",
+"q": "ekmek eksi peynir hesapla",
+"subject": "kodlama"
+},
+{
+"key": "sirke - un",
+"kind": "composition: a new pair",
+"q": "sirke eksi un hesapla",
+"subject": "kodlama"
+},
+{
+"key": "ekmek - un",
+"kind": "composition: a new pair",
+"q": "ekmek eksi un hesapla",
+"subject": "kodlama"
+},
+{
+"key": "rast dügah segah",
+"kind": "recall",
+"q": "rast perdesinden üçlü çal",
+"subject": "müzik"
+},
+{
+"key": "dügah segah çargah",
+"kind": "relation: three notes up",
+"q": "dügah perdesinden üçlü çal",
+"subject": "müzik"
+},
+{
+"key": "segah çargah neva",
+"kind": "recall",
+"q": "segah perdesinden üçlü çal",
+"subject": "müzik"
+},
+{
+"key": "çargah neva hüseyni",
+"kind": "relation: three notes up",
+"q": "çargah perdesinden üçlü çal",
+"subject": "müzik"
+},
+{
+"key": "neva hüseyni eviç",
+"kind": "recall",
+"q": "neva perdesinden üçlü çal",
+"subject": "müzik"
+},
+{
+"key": "dik yatık dik yatık",
+"kind": "composition: a new combination",
+"q": "ikiz dirsek kur",
+"subject": "yapı"
+},
+{
+"key": "dik eğik dik eğik",
+"kind": "composition: a shape seen only alone",
+"q": "ikiz çengel kur",
+"subject": "yapı"
+},
+{
+"key": "dik eğik dik yatık yatık",
+"kind": "composition: a new combination",
+"q": "kademe üstüne kiriş kur",
+"subject": "yapı"
+},
+{
+"key": "dik eğik dik dik",
+"kind": "composition: a shape seen only alone",
+"q": "çengel üstüne sütun kur",
+"subject": "yapı"
+},
+{
+"key": "dik eğik dik yatık",
+"kind": "composition: a shape seen only alone",
+"q": "çengel üstüne dirsek kur",
+"subject": "yapı"
+}
+],
+"seed": 0
+},
+{
+"course": [
+[
+"watch",
+"sirke adedi",
+"count [ sirke ] ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"tell",
+"zürafa bir otçuldur ."
+],
+[
+"watch",
+"f al neleri içerir ?",
+"flor alüminyum ."
+],
+[
+"watch",
+"yumurta adedi",
+"count [ yumurta ] ."
+],
+[
+"watch",
+"aslan nasıl beslenir ?",
+"aslan avlanır ."
+],
+[
+"watch",
+"kene nasıl beslenir ?",
+"kene emer ."
+],
+[
+"watch",
+"li hangisi ?",
+"lityum ."
+],
+[
+"watch",
+"400 ve 600 topla",
+"1000 ."
+],
+[
+"tell",
+"kobay bir kemirgendir ."
+],
+[
+"watch",
+"700 ardılı hangisi ?",
+"800 ."
+],
+[
+"watch",
+"koyun nasıl beslenir ?",
+"koyun otlar ."
+],
+[
+"watch",
+"400 ve 100 topla",
+"500 ."
+],
+[
+"watch",
+"li mg neleri içerir ?",
+"lityum magnezyum ."
+],
+[
+"watch",
+"kaplan nasıl beslenir ?",
+"kaplan avlanır ."
+],
+[
+"watch",
+"al f neleri içerir ?",
+"alüminyum flor ."
+],
+[
+"watch",
+"tuz fiyatı",
+"price [ tuz ] ."
+],
+[
+"tell",
+"zebra bir otçuldur ."
+],
+[
+"watch",
+"200 ve 700 topla",
+"900 ."
+],
+[
+"watch",
+"ikiz kademe kur",
+"dik eğik dik dik eğik dik ."
+],
+[
+"watch",
+"sütun üstüne kademe kur",
+"dik dik dik eğik dik ."
+],
+[
+"watch",
+"bal eksi sirke hesapla",
+"bal - sirke ."
+],
+[
+"watch",
+"300 ve 500 topla",
+"800 ."
+],
+[
+"tell",
+"fasulye bir baklagildir ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"watch",
+"li i neleri içerir ?",
+"lityum iyot ."
+],
+[
+"watch",
+"f hangisi ?",
+"flor ."
+],
+[
+"watch",
+"un adedi",
+"count [ un ] ."
+],
+[
+"watch",
+"ikiz sütun kur",
+"dik dik dik dik ."
+],
+[
+"watch",
+"yumurta eksi ekmek hesapla",
+"yumurta - ekmek ."
+],
+[
+"watch",
+"mg i neleri içerir ?",
+"magnezyum iyot ."
+],
+[
+"watch",
+"mg hangisi ?",
+"magnezyum ."
+],
+[
+"tell",
+"aydınger bir kağıttır ."
+],
+[
+"tell",
+"kaplan bir yırtıcıdır ."
+],
+[
+"watch",
+"ekmek adedi",
+"count [ ekmek ] ."
+],
+[
+"watch",
+"kiriş kur",
+"yatık yatık ."
+],
+[
+"watch",
+"un fiyatı",
+"price [ un ] ."
+],
+[
+"watch",
+"sütun kur",
+"dik dik ."
+],
+[
+"watch",
+"200 ve 100 topla",
+"300 ."
+],
+[
+"watch",
+"i f neleri içerir ?",
+"iyot flor ."
+],
+[
+"watch",
+"rast perdesinden üçlü çal",
+"rast dügah segah ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"tell",
+"aslan bir yırtıcıdır ."
+],
+[
+"watch",
+"geyik nasıl beslenir ?",
+"geyik otlar ."
+],
+[
+"watch",
+"900 ardılı hangisi ?",
+"1000 ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"watch",
+"300 ve 200 topla",
+"500 ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"watch",
+"mg f neleri içerir ?",
+"magnezyum flor ."
+],
+[
+"tell",
+"sülük bir asalaktır ."
+],
+[
+"watch",
+"500 ve 100 topla",
+"600 ."
+],
+[
+"watch",
+"peynir fiyatı",
+"price [ peynir ] ."
+],
+[
+"watch",
+"f br neleri içerir ?",
+"flor brom ."
+],
+[
+"watch",
+"segah perdesinden üçlü çal",
+"segah çargah neva ."
+],
+[
+"watch",
+"kadife ıslanınca nasıl değişir ?",
+"kadife çeker ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"çengel kur",
+"dik eğik ."
+],
+[
+"tell",
+"saten bir kumaştır ."
+],
+[
+"watch",
+"sincap nasıl beslenir ?",
+"sincap kemirir ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"watch",
+"kademe kur",
+"dik eğik dik ."
+],
+[
+"watch",
+"nohut ıslanınca nasıl değişir ?",
+"nohut şişer ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"dirsek üstüne kademe kur",
+"dik yatık dik eğik dik ."
+],
+[
+"watch",
+"300 ve 600 topla",
+"900 ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"karton ıslanınca nasıl değişir ?",
+"karton buruşur ."
+],
+[
+"watch",
+"tuz adedi",
+"count [ tuz ] ."
+],
+[
+"watch",
+"peynir adedi",
+"count [ peynir ] ."
+],
+[
+"watch",
+"p hangisi ?",
+"fosfor ."
+],
+[
+"watch",
+"al li neleri içerir ?",
+"alüminyum lityum ."
+],
+[
+"watch",
+"i br neleri içerir ?",
+"iyot brom ."
+],
+[
+"tell",
+"fare bir kemirgendir ."
+],
+[
+"watch",
+"fasulye ıslanınca nasıl değişir ?",
+"fasulye şişer ."
+],
+[
+"watch",
+"br i neleri içerir ?",
+"brom iyot ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"watch",
+"p al neleri içerir ?",
+"fosfor alüminyum ."
+],
+[
+"watch",
+"1000 ardılı hangisi ?",
+"1100 ."
+],
+[
+"watch",
+"sütun üstüne dirsek kur",
+"dik dik dik yatık ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"watch",
+"sirke eksi un hesapla",
+"sirke - un ."
+],
+[
+"watch",
+"kiriş üstüne dirsek kur",
+"yatık yatık dik yatık ."
+],
+[
+"tell",
+"koyun bir otçuldur ."
+],
+[
+"watch",
+"i li neleri içerir ?",
+"iyot lityum ."
+],
+[
+"watch",
+"200 ve 300 topla",
+"500 ."
+],
+[
+"watch",
+"kiriş üstüne kademe kur",
+"yatık yatık dik eğik dik ."
+],
+[
+"watch",
+"sütun üstüne kiriş kur",
+"dik dik yatık yatık ."
+],
+[
+"watch",
+"1100 ardılı hangisi ?",
+"1200 ."
+],
+[
+"tell",
+"parşömen bir kağıttır ."
+],
+[
+"watch",
+"mukavva ıslanınca nasıl değişir ?",
+"mukavva buruşur ."
+],
+[
+"watch",
+"sirke fiyatı",
+"price [ sirke ] ."
+],
+[
+"watch",
+"100 ve 100 topla",
+"200 ."
+],
+[
+"watch",
+"yumurta eksi sirke hesapla",
+"yumurta - sirke ."
+],
+[
+"tell",
+"çakal bir yırtıcıdır ."
+],
+[
+"tell",
+"yün bir kumaştır ."
+],
+[
+"watch",
+"mg li neleri içerir ?",
+"magnezyum lityum ."
+],
+[
+"watch",
+"li p neleri içerir ?",
+"lityum fosfor ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"tell",
+"sincap bir kemirgendir ."
+],
+[
+"watch",
+"keten ıslanınca nasıl değişir ?",
+"keten çeker ."
+],
+[
+"watch",
+"1000 ve 100 topla",
+"1100 ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"tell",
+"kunduz bir kemirgendir ."
+],
+[
+"watch",
+"200 ve 600 topla",
+"800 ."
+],
+[
+"watch",
+"p i neleri içerir ?",
+"fosfor iyot ."
+],
+[
+"watch",
+"f p neleri içerir ?",
+"flor fosfor ."
+],
+[
+"tell",
+"leopar bir yırtıcıdır ."
+],
+[
+"watch",
+"1200 ve 100 topla",
+"1300 ."
+],
+[
+"watch",
+"500 ve 500 topla",
+"1000 ."
+],
+[
+"watch",
+"br p neleri içerir ?",
+"brom fosfor ."
+],
+[
+"watch",
+"600 ve 700 topla",
+"1300 ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"ikiz kiriş kur",
+"yatık yatık yatık yatık ."
+],
+[
+"watch",
+"br mg neleri içerir ?",
+"brom magnezyum ."
+],
+[
+"watch",
+"al br neleri içerir ?",
+"alüminyum brom ."
+],
+[
+"watch",
+"1400 ardılı hangisi ?",
+"1500 ."
+],
+[
+"tell",
+"kene bir asalaktır ."
+],
+[
+"watch",
+"500 ve 600 topla",
+"1100 ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"br al neleri içerir ?",
+"brom alüminyum ."
+],
+[
+"watch",
+"ekmek eksi yumurta hesapla",
+"ekmek - yumurta ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"watch",
+"500 ve 300 topla",
+"800 ."
+],
+[
+"watch",
+"700 ve 500 topla",
+"1200 ."
+],
+[
+"watch",
+"mg p neleri içerir ?",
+"magnezyum fosfor ."
+],
+[
+"watch",
+"fare nasıl beslenir ?",
+"fare kemirir ."
+],
+[
+"watch",
+"au hangisi ?",
+"altın ."
+],
+[
+"watch",
+"i p neleri içerir ?",
+"iyot fosfor ."
+],
+[
+"tell",
+"karton bir kağıttır ."
+],
+[
+"watch",
+"bal adedi",
+"count [ bal ] ."
+],
+[
+"watch",
+"li br neleri içerir ?",
+"lityum brom ."
+],
+[
+"watch",
+"un eksi ekmek hesapla",
+"un - ekmek ."
+],
+[
+"watch",
+"al p neleri içerir ?",
+"alüminyum fosfor ."
+],
+[
+"tell",
+"keten bir kumaştır ."
+],
+[
+"watch",
+"br hangisi ?",
+"brom ."
+],
+[
+"watch",
+"p mg neleri içerir ?",
+"fosfor magnezyum ."
+],
+[
+"watch",
+"700 ve 700 topla",
+"1400 ."
+],
+[
+"watch",
+"kademe üstüne sütun kur",
+"dik eğik dik dik dik ."
+],
+[
+"watch",
+"un eksi tuz hesapla",
+"un - tuz ."
+],
+[
+"watch",
+"200 ve 500 topla",
+"700 ."
+],
+[
+"tell",
+"mercimek bir baklagildir ."
+],
+[
+"watch",
+"900 ve 100 topla",
+"1000 ."
+],
+[
+"watch",
+"600 ve 100 topla",
+"700 ."
+],
+[
+"tell",
+"pire bir asalaktır ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"600 ardılı hangisi ?",
+"700 ."
+],
+[
+"watch",
+"dirsek üstüne kiriş kur",
+"dik yatık yatık yatık ."
+],
+[
+"watch",
+"yumurta fiyatı",
+"price [ yumurta ] ."
+],
+[
+"watch",
+"400 ve 300 topla",
+"700 ."
+],
+[
+"watch",
+"f mg neleri içerir ?",
+"flor magnezyum ."
+],
+[
+"watch",
+"p br neleri içerir ?",
+"fosfor brom ."
+],
+[
+"tell",
+"ipek bir kumaştır ."
+],
+[
+"watch",
+"600 ve 200 topla",
+"800 ."
+],
+[
+"tell",
+"tenya bir asalaktır ."
+],
+[
+"tell",
+"bezelye bir baklagildir ."
+],
+[
+"tell",
+"kadife bir kumaştır ."
+],
+[
+"watch",
+"bal eksi un hesapla",
+"bal - un ."
+],
+[
+"watch",
+"400 ardılı hangisi ?",
+"500 ."
+],
+[
+"watch",
+"dirsek kur",
+"dik yatık ."
+],
+[
+"watch",
+"p li neleri içerir ?",
+"fosfor lityum ."
+],
+[
+"watch",
+"peynir eksi sirke hesapla",
+"peynir - sirke ."
+],
+[
+"tell",
+"peçete bir kağıttır ."
+],
+[
+"watch",
+"al hangisi ?",
+"alüminyum ."
+],
+[
+"watch",
+"200 ve 400 topla",
+"600 ."
+],
+[
+"tell",
+"nohut bir baklagildir ."
+],
+[
+"watch",
+"mg al neleri içerir ?",
+"magnezyum alüminyum ."
+],
+[
+"watch",
+"kademe üstüne dirsek kur",
+"dik eğik dik dik yatık ."
+],
+[
+"watch",
+"i hangisi ?",
+"iyot ."
+],
+[
+"tell",
+"vaşak bir yırtıcıdır ."
+],
+[
+"watch",
+"1300 ardılı hangisi ?",
+"1400 ."
+],
+[
+"tell",
+"bit bir asalaktır ."
+],
+[
+"watch",
+"br f neleri içerir ?",
+"brom flor ."
+],
+[
+"watch",
+"f li neleri içerir ?",
+"flor lityum ."
+],
+[
+"tell",
+"hamster bir kemirgendir ."
+],
+[
+"watch",
+"i al neleri içerir ?",
+"iyot alüminyum ."
+],
+[
+"watch",
+"400 ve 700 topla",
+"1100 ."
+],
+[
+"watch",
+"dirsek üstüne sütun kur",
+"dik yatık dik dik ."
+],
+[
+"watch",
+"hg hangisi ?",
+"cıva ."
+],
+[
+"watch",
+"ag hangisi ?",
+"gümüş ."
+],
+[
+"watch",
+"1100 ve 100 topla",
+"1200 ."
+],
+[
+"watch",
+"li al neleri içerir ?",
+"lityum alüminyum ."
+],
+[
+"watch",
+"neva perdesinden üçlü çal",
+"neva hüseyni eviç ."
+],
+[
+"watch",
+"f i neleri içerir ?",
+"flor iyot ."
+],
+[
+"tell",
+"börülce bir baklagildir ."
+],
+[
+"watch",
+"yumurta eksi un hesapla",
+"yumurta - un ."
+],
+[
+"watch",
+"kiriş üstüne sütun kur",
+"yatık yatık dik dik ."
+],
+[
+"watch",
+"al mg neleri içerir ?",
+"alüminyum magnezyum ."
+],
+[
+"tell",
+"keçi bir otçuldur ."
+],
+[
+"watch",
+"bal fiyatı",
+"price [ bal ] ."
+],
+[
+"tell",
+"geyik bir otçuldur ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"pire nasıl beslenir ?",
+"pire emer ."
+],
+[
+"watch",
+"1200 ardılı hangisi ?",
+"1300 ."
+],
+[
+"tell",
+"mukavva bir kağıttır ."
+],
+[
+"watch",
+"ekmek fiyatı",
+"price [ ekmek ] ."
+],
+[
+"watch",
+"tuz eksi ekmek hesapla",
+"tuz - ekmek ."
+],
+[
+"watch",
+"yumurta eksi bal hesapla",
+"yumurta - bal ."
+],
+[
+"watch",
+"au hangisi ?",
+"altın ."
+],
+[
+"watch",
+"400 ardılı hangisi ?",
+"500 ."
+],
+[
+"tell",
+"sülük bir asalaktır ."
+],
+[
+"tell",
+"fasulye bir baklagildir ."
+],
+[
+"watch",
+"bal fiyatı",
+"price [ bal ] ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"yumurta eksi sirke hesapla",
+"yumurta - sirke ."
+],
+[
+"watch",
+"f mg neleri içerir ?",
+"flor magnezyum ."
+],
+[
+"tell",
+"zebra bir otçuldur ."
+],
+[
+"watch",
+"peynir eksi sirke hesapla",
+"peynir - sirke ."
+],
+[
+"watch",
+"500 ve 300 topla",
+"800 ."
+],
+[
+"tell",
+"zürafa bir otçuldur ."
+],
+[
+"watch",
+"100 ve 100 topla",
+"200 ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"tell",
+"kobay bir kemirgendir ."
+],
+[
+"tell",
+"çakal bir yırtıcıdır ."
+],
+[
+"watch",
+"500 ve 100 topla",
+"600 ."
+],
+[
+"tell",
+"ipek bir kumaştır ."
+],
+[
+"watch",
+"br i neleri içerir ?",
+"brom iyot ."
+],
+[
+"watch",
+"400 ve 300 topla",
+"700 ."
+],
+[
+"watch",
+"300 ve 500 topla",
+"800 ."
+],
+[
+"watch",
+"li hangisi ?",
+"lityum ."
+],
+[
+"watch",
+"mg i neleri içerir ?",
+"magnezyum iyot ."
+],
+[
+"watch",
+"mg li neleri içerir ?",
+"magnezyum lityum ."
+],
+[
+"tell",
+"yün bir kumaştır ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"watch",
+"yumurta eksi bal hesapla",
+"yumurta - bal ."
+],
+[
+"watch",
+"ikiz kiriş kur",
+"yatık yatık yatık yatık ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"700 ve 500 topla",
+"1200 ."
+],
+[
+"watch",
+"kene nasıl beslenir ?",
+"kene emer ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"watch",
+"200 ve 400 topla",
+"600 ."
+],
+[
+"watch",
+"yumurta adedi",
+"count [ yumurta ] ."
+],
+[
+"watch",
+"segah perdesinden üçlü çal",
+"segah çargah neva ."
+],
+[
+"watch",
+"bal eksi un hesapla",
+"bal - un ."
+],
+[
+"watch",
+"kademe üstüne dirsek kur",
+"dik eğik dik dik yatık ."
+],
+[
+"watch",
+"1300 ardılı hangisi ?",
+"1400 ."
+],
+[
+"watch",
+"400 ve 600 topla",
+"1000 ."
+],
+[
+"watch",
+"li al neleri içerir ?",
+"lityum alüminyum ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"1000 ardılı hangisi ?",
+"1100 ."
+],
+[
+"watch",
+"dirsek üstüne kademe kur",
+"dik yatık dik eğik dik ."
+],
+[
+"watch",
+"mg p neleri içerir ?",
+"magnezyum fosfor ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"watch",
+"500 ve 500 topla",
+"1000 ."
+],
+[
+"watch",
+"sirke fiyatı",
+"price [ sirke ] ."
+],
+[
+"watch",
+"al p neleri içerir ?",
+"alüminyum fosfor ."
+],
+[
+"tell",
+"karton bir kağıttır ."
+],
+[
+"watch",
+"al br neleri içerir ?",
+"alüminyum brom ."
+],
+[
+"watch",
+"mukavva ıslanınca nasıl değişir ?",
+"mukavva buruşur ."
+],
+[
+"watch",
+"f li neleri içerir ?",
+"flor lityum ."
+],
+[
+"watch",
+"un eksi tuz hesapla",
+"un - tuz ."
+],
+[
+"watch",
+"p hangisi ?",
+"fosfor ."
+],
+[
+"watch",
+"al hangisi ?",
+"alüminyum ."
+],
+[
+"watch",
+"kaplan nasıl beslenir ?",
+"kaplan avlanır ."
+],
+[
+"tell",
+"keten bir kumaştır ."
+],
+[
+"watch",
+"f br neleri içerir ?",
+"flor brom ."
+],
+[
+"watch",
+"200 ve 600 topla",
+"800 ."
+],
+[
+"watch",
+"al mg neleri içerir ?",
+"alüminyum magnezyum ."
+],
+[
+"watch",
+"keten ıslanınca nasıl değişir ?",
+"keten çeker ."
+],
+[
+"watch",
+"fasulye ıslanınca nasıl değişir ?",
+"fasulye şişer ."
+],
+[
+"tell",
+"kene bir asalaktır ."
+],
+[
+"tell",
+"aydınger bir kağıttır ."
+],
+[
+"watch",
+"f i neleri içerir ?",
+"flor iyot ."
+],
+[
+"watch",
+"peynir fiyatı",
+"price [ peynir ] ."
+],
+[
+"tell",
+"mercimek bir baklagildir ."
+],
+[
+"tell",
+"sincap bir kemirgendir ."
+],
+[
+"watch",
+"600 ardılı hangisi ?",
+"700 ."
+],
+[
+"watch",
+"p i neleri içerir ?",
+"fosfor iyot ."
+],
+[
+"watch",
+"200 ve 300 topla",
+"500 ."
+],
+[
+"tell",
+"aslan bir yırtıcıdır ."
+],
+[
+"watch",
+"200 ve 100 topla",
+"300 ."
+],
+[
+"watch",
+"br hangisi ?",
+"brom ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"tuz fiyatı",
+"price [ tuz ] ."
+],
+[
+"watch",
+"sütun kur",
+"dik dik ."
+],
+[
+"watch",
+"p al neleri içerir ?",
+"fosfor alüminyum ."
+],
+[
+"watch",
+"ikiz sütun kur",
+"dik dik dik dik ."
+],
+[
+"watch",
+"1100 ve 100 topla",
+"1200 ."
+],
+[
+"watch",
+"400 ve 700 topla",
+"1100 ."
+],
+[
+"tell",
+"saten bir kumaştır ."
+],
+[
+"tell",
+"kaplan bir yırtıcıdır ."
+],
+[
+"tell",
+"kunduz bir kemirgendir ."
+],
+[
+"watch",
+"yumurta eksi ekmek hesapla",
+"yumurta - ekmek ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"watch",
+"p li neleri içerir ?",
+"fosfor lityum ."
+],
+[
+"tell",
+"pire bir asalaktır ."
+],
+[
+"watch",
+"900 ve 100 topla",
+"1000 ."
+],
+[
+"watch",
+"i f neleri içerir ?",
+"iyot flor ."
+],
+[
+"watch",
+"1200 ardılı hangisi ?",
+"1300 ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"kiriş üstüne dirsek kur",
+"yatık yatık dik yatık ."
+],
+[
+"watch",
+"sütun üstüne kiriş kur",
+"dik dik yatık yatık ."
+],
+[
+"watch",
+"900 ardılı hangisi ?",
+"1000 ."
+],
+[
+"tell",
+"bezelye bir baklagildir ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"tell",
+"mukavva bir kağıttır ."
+],
+[
+"watch",
+"600 ve 100 topla",
+"700 ."
+],
+[
+"watch",
+"sirke eksi un hesapla",
+"sirke - un ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"watch",
+"nohut ıslanınca nasıl değişir ?",
+"nohut şişer ."
+],
+[
+"watch",
+"br mg neleri içerir ?",
+"brom magnezyum ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"rast perdesinden üçlü çal",
+"rast dügah segah ."
+],
+[
+"watch",
+"fare nasıl beslenir ?",
+"fare kemirir ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"watch",
+"kademe kur",
+"dik eğik dik ."
+],
+[
+"watch",
+"500 ve 600 topla",
+"1100 ."
+],
+[
+"tell",
+"leopar bir yırtıcıdır ."
+],
+[
+"watch",
+"200 ve 700 topla",
+"900 ."
+],
+[
+"tell",
+"geyik bir otçuldur ."
+],
+[
+"tell",
+"keçi bir otçuldur ."
+],
+[
+"watch",
+"li i neleri içerir ?",
+"lityum iyot ."
+],
+[
+"tell",
+"nohut bir baklagildir ."
+],
+[
+"watch",
+"geyik nasıl beslenir ?",
+"geyik otlar ."
+],
+[
+"watch",
+"un adedi",
+"count [ un ] ."
+],
+[
+"watch",
+"kiriş kur",
+"yatık yatık ."
+],
+[
+"watch",
+"hg hangisi ?",
+"cıva ."
+],
+[
+"tell",
+"koyun bir otçuldur ."
+],
+[
+"watch",
+"1200 ve 100 topla",
+"1300 ."
+],
+[
+"watch",
+"ikiz kademe kur",
+"dik eğik dik dik eğik dik ."
+],
+[
+"watch",
+"yumurta fiyatı",
+"price [ yumurta ] ."
+],
+[
+"watch",
+"un fiyatı",
+"price [ un ] ."
+],
+[
+"watch",
+"aslan nasıl beslenir ?",
+"aslan avlanır ."
+],
+[
+"watch",
+"1000 ve 100 topla",
+"1100 ."
+],
+[
+"tell",
+"börülce bir baklagildir ."
+],
+[
+"watch",
+"karton ıslanınca nasıl değişir ?",
+"karton buruşur ."
+],
+[
+"watch",
+"dirsek üstüne sütun kur",
+"dik yatık dik dik ."
+],
+[
+"watch",
+"neva perdesinden üçlü çal",
+"neva hüseyni eviç ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"200 ve 500 topla",
+"700 ."
+],
+[
+"watch",
+"600 ve 700 topla",
+"1300 ."
+],
+[
+"watch",
+"pire nasıl beslenir ?",
+"pire emer ."
+],
+[
+"watch",
+"1400 ardılı hangisi ?",
+"1500 ."
+],
+[
+"watch",
+"tuz eksi ekmek hesapla",
+"tuz - ekmek ."
+],
+[
+"watch",
+"tuz adedi",
+"count [ tuz ] ."
+],
+[
+"tell",
+"parşömen bir kağıttır ."
+],
+[
+"watch",
+"bal eksi sirke hesapla",
+"bal - sirke ."
+],
+[
+"watch",
+"p br neleri içerir ?",
+"fosfor brom ."
+],
+[
+"watch",
+"f hangisi ?",
+"flor ."
+],
+[
+"watch",
+"dirsek üstüne kiriş kur",
+"dik yatık yatık yatık ."
+],
+[
+"watch",
+"f al neleri içerir ?",
+"flor alüminyum ."
+],
+[
+"watch",
+"sincap nasıl beslenir ?",
+"sincap kemirir ."
+],
+[
+"watch",
+"ekmek adedi",
+"count [ ekmek ] ."
+],
+[
+"tell",
+"peçete bir kağıttır ."
+],
+[
+"watch",
+"ekmek eksi yumurta hesapla",
+"ekmek - yumurta ."
+],
+[
+"watch",
+"sütun üstüne dirsek kur",
+"dik dik dik yatık ."
+],
+[
+"watch",
+"i p neleri içerir ?",
+"iyot fosfor ."
+],
+[
+"watch",
+"i li neleri içerir ?",
+"iyot lityum ."
+],
+[
+"watch",
+"700 ardılı hangisi ?",
+"800 ."
+],
+[
+"watch",
+"kiriş üstüne sütun kur",
+"yatık yatık dik dik ."
+],
+[
+"tell",
+"tenya bir asalaktır ."
+],
+[
+"watch",
+"br al neleri içerir ?",
+"brom alüminyum ."
+],
+[
+"watch",
+"kadife ıslanınca nasıl değişir ?",
+"kadife çeker ."
+],
+[
+"watch",
+"ekmek fiyatı",
+"price [ ekmek ] ."
+],
+[
+"watch",
+"ag hangisi ?",
+"gümüş ."
+],
+[
+"tell",
+"hamster bir kemirgendir ."
+],
+[
+"watch",
+"kademe üstüne sütun kur",
+"dik eğik dik dik dik ."
+],
+[
+"watch",
+"sirke adedi",
+"count [ sirke ] ."
+],
+[
+"watch",
+"f p neleri içerir ?",
+"flor fosfor ."
+],
+[
+"watch",
+"bal adedi",
+"count [ bal ] ."
+],
+[
+"watch",
+"mg al neleri içerir ?",
+"magnezyum alüminyum ."
+],
+[
+"watch",
+"koyun nasıl beslenir ?",
+"koyun otlar ."
+],
+[
+"watch",
+"li p neleri içerir ?",
+"lityum fosfor ."
+],
+[
+"tell",
+"kadife bir kumaştır ."
+],
+[
+"watch",
+"400 ve 100 topla",
+"500 ."
+],
+[
+"watch",
+"dirsek kur",
+"dik yatık ."
+],
+[
+"watch",
+"kiriş üstüne kademe kur",
+"yatık yatık dik eğik dik ."
+],
+[
+"watch",
+"li br neleri içerir ?",
+"lityum brom ."
+],
+[
+"watch",
+"300 ve 600 topla",
+"900 ."
+],
+[
+"watch",
+"i br neleri içerir ?",
+"iyot brom ."
+],
+[
+"tell",
+"fare bir kemirgendir ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"sütun üstüne kademe kur",
+"dik dik dik eğik dik ."
+],
+[
+"watch",
+"yumurta eksi un hesapla",
+"yumurta - un ."
+],
+[
+"watch",
+"i hangisi ?",
+"iyot ."
+],
+[
+"watch",
+"al f neleri içerir ?",
+"alüminyum flor ."
+],
+[
+"watch",
+"al li neleri içerir ?",
+"alüminyum lityum ."
+],
+[
+"watch",
+"i al neleri içerir ?",
+"iyot alüminyum ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"watch",
+"li mg neleri içerir ?",
+"lityum magnezyum ."
+],
+[
+"watch",
+"un eksi ekmek hesapla",
+"un - ekmek ."
+],
+[
+"watch",
+"700 ve 700 topla",
+"1400 ."
+],
+[
+"watch",
+"1100 ardılı hangisi ?",
+"1200 ."
+],
+[
+"watch",
+"p mg neleri içerir ?",
+"fosfor magnezyum ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"watch",
+"300 ve 200 topla",
+"500 ."
+],
+[
+"watch",
+"br f neleri içerir ?",
+"brom flor ."
+],
+[
+"watch",
+"peynir adedi",
+"count [ peynir ] ."
+],
+[
+"watch",
+"mg f neleri içerir ?",
+"magnezyum flor ."
+],
+[
+"tell",
+"bit bir asalaktır ."
+],
+[
+"watch",
+"br p neleri içerir ?",
+"brom fosfor ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"tell",
+"vaşak bir yırtıcıdır ."
+],
+[
+"watch",
+"600 ve 200 topla",
+"800 ."
+],
+[
+"watch",
+"çengel kur",
+"dik eğik ."
+],
+[
+"watch",
+"mg hangisi ?",
+"magnezyum ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"200 ve 500 topla",
+"700 ."
+],
+[
+"watch",
+"neva perdesinden üçlü çal",
+"neva hüseyni eviç ."
+],
+[
+"watch",
+"sütun üstüne dirsek kur",
+"dik dik dik yatık ."
+],
+[
+"watch",
+"p li neleri içerir ?",
+"fosfor lityum ."
+],
+[
+"watch",
+"fare nasıl beslenir ?",
+"fare kemirir ."
+],
+[
+"tell",
+"kunduz bir kemirgendir ."
+],
+[
+"tell",
+"saten bir kumaştır ."
+],
+[
+"watch",
+"al mg neleri içerir ?",
+"alüminyum magnezyum ."
+],
+[
+"watch",
+"1400 ardılı hangisi ?",
+"1500 ."
+],
+[
+"watch",
+"geyik nasıl beslenir ?",
+"geyik otlar ."
+],
+[
+"watch",
+"200 ve 400 topla",
+"600 ."
+],
+[
+"tell",
+"karton bir kağıttır ."
+],
+[
+"watch",
+"i li neleri içerir ?",
+"iyot lityum ."
+],
+[
+"watch",
+"1000 ve 100 topla",
+"1100 ."
+],
+[
+"watch",
+"kiriş üstüne dirsek kur",
+"yatık yatık dik yatık ."
+],
+[
+"watch",
+"yumurta adedi",
+"count [ yumurta ] ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"watch",
+"kiriş üstüne sütun kur",
+"yatık yatık dik dik ."
+],
+[
+"watch",
+"i al neleri içerir ?",
+"iyot alüminyum ."
+],
+[
+"tell",
+"koyun bir otçuldur ."
+],
+[
+"watch",
+"br p neleri içerir ?",
+"brom fosfor ."
+],
+[
+"watch",
+"sütun üstüne kiriş kur",
+"dik dik yatık yatık ."
+],
+[
+"tell",
+"mercimek bir baklagildir ."
+],
+[
+"watch",
+"nohut ıslanınca nasıl değişir ?",
+"nohut şişer ."
+],
+[
+"watch",
+"f mg neleri içerir ?",
+"flor magnezyum ."
+],
+[
+"watch",
+"700 ve 500 topla",
+"1200 ."
+],
+[
+"watch",
+"f br neleri içerir ?",
+"flor brom ."
+],
+[
+"watch",
+"200 ve 300 topla",
+"500 ."
+],
+[
+"watch",
+"karton ıslanınca nasıl değişir ?",
+"karton buruşur ."
+],
+[
+"tell",
+"kaplan bir yırtıcıdır ."
+],
+[
+"watch",
+"al hangisi ?",
+"alüminyum ."
+],
+[
+"watch",
+"dirsek üstüne kademe kur",
+"dik yatık dik eğik dik ."
+],
+[
+"tell",
+"ipek bir kumaştır ."
+],
+[
+"watch",
+"fasulye ıslanınca nasıl değişir ?",
+"fasulye şişer ."
+],
+[
+"watch",
+"600 ve 200 topla",
+"800 ."
+],
+[
+"watch",
+"ag hangisi ?",
+"gümüş ."
+],
+[
+"watch",
+"500 ve 500 topla",
+"1000 ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"ekmek eksi yumurta hesapla",
+"ekmek - yumurta ."
+],
+[
+"watch",
+"kene nasıl beslenir ?",
+"kene emer ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"bal fiyatı",
+"price [ bal ] ."
+],
+[
+"watch",
+"ikiz kiriş kur",
+"yatık yatık yatık yatık ."
+],
+[
+"tell",
+"pire bir asalaktır ."
+],
+[
+"tell",
+"tenya bir asalaktır ."
+],
+[
+"tell",
+"keçi bir otçuldur ."
+],
+[
+"watch",
+"peynir fiyatı",
+"price [ peynir ] ."
+],
+[
+"watch",
+"f hangisi ?",
+"flor ."
+],
+[
+"watch",
+"400 ve 600 topla",
+"1000 ."
+],
+[
+"tell",
+"vaşak bir yırtıcıdır ."
+],
+[
+"watch",
+"bal eksi sirke hesapla",
+"bal - sirke ."
+],
+[
+"watch",
+"kaplan nasıl beslenir ?",
+"kaplan avlanır ."
+],
+[
+"watch",
+"dirsek kur",
+"dik yatık ."
+],
+[
+"watch",
+"yumurta fiyatı",
+"price [ yumurta ] ."
+],
+[
+"watch",
+"300 ve 500 topla",
+"800 ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"watch",
+"aslan nasıl beslenir ?",
+"aslan avlanır ."
+],
+[
+"watch",
+"dirsek üstüne kiriş kur",
+"dik yatık yatık yatık ."
+],
+[
+"watch",
+"200 ve 100 topla",
+"300 ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"700 ardılı hangisi ?",
+"800 ."
+],
+[
+"watch",
+"300 ve 600 topla",
+"900 ."
+],
+[
+"watch",
+"i hangisi ?",
+"iyot ."
+],
+[
+"watch",
+"200 ve 600 topla",
+"800 ."
+],
+[
+"watch",
+"900 ve 100 topla",
+"1000 ."
+],
+[
+"watch",
+"br mg neleri içerir ?",
+"brom magnezyum ."
+],
+[
+"watch",
+"yumurta eksi bal hesapla",
+"yumurta - bal ."
+],
+[
+"watch",
+"1100 ardılı hangisi ?",
+"1200 ."
+],
+[
+"tell",
+"kadife bir kumaştır ."
+],
+[
+"watch",
+"mukavva ıslanınca nasıl değişir ?",
+"mukavva buruşur ."
+],
+[
+"watch",
+"keten ıslanınca nasıl değişir ?",
+"keten çeker ."
+],
+[
+"watch",
+"br f neleri içerir ?",
+"brom flor ."
+],
+[
+"watch",
+"mg al neleri içerir ?",
+"magnezyum alüminyum ."
+],
+[
+"watch",
+"ikiz kademe kur",
+"dik eğik dik dik eğik dik ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"kiriş üstüne kademe kur",
+"yatık yatık dik eğik dik ."
+],
+[
+"watch",
+"bal eksi un hesapla",
+"bal - un ."
+],
+[
+"tell",
+"bit bir asalaktır ."
+],
+[
+"watch",
+"ekmek fiyatı",
+"price [ ekmek ] ."
+],
+[
+"watch",
+"bal adedi",
+"count [ bal ] ."
+],
+[
+"watch",
+"500 ve 100 topla",
+"600 ."
+],
+[
+"watch",
+"f al neleri içerir ?",
+"flor alüminyum ."
+],
+[
+"watch",
+"yumurta eksi un hesapla",
+"yumurta - un ."
+],
+[
+"watch",
+"i p neleri içerir ?",
+"iyot fosfor ."
+],
+[
+"tell",
+"zürafa bir otçuldur ."
+],
+[
+"tell",
+"aslan bir yırtıcıdır ."
+],
+[
+"tell",
+"çakal bir yırtıcıdır ."
+],
+[
+"tell",
+"mukavva bir kağıttır ."
+],
+[
+"watch",
+"1200 ardılı hangisi ?",
+"1300 ."
+],
+[
+"watch",
+"peynir eksi sirke hesapla",
+"peynir - sirke ."
+],
+[
+"watch",
+"400 ve 700 topla",
+"1100 ."
+],
+[
+"tell",
+"geyik bir otçuldur ."
+],
+[
+"watch",
+"çengel kur",
+"dik eğik ."
+],
+[
+"watch",
+"700 ve 700 topla",
+"1400 ."
+],
+[
+"watch",
+"au hangisi ?",
+"altın ."
+],
+[
+"watch",
+"mg hangisi ?",
+"magnezyum ."
+],
+[
+"watch",
+"600 ardılı hangisi ?",
+"700 ."
+],
+[
+"tell",
+"fare bir kemirgendir ."
+],
+[
+"watch",
+"sirke fiyatı",
+"price [ sirke ] ."
+],
+[
+"watch",
+"br al neleri içerir ?",
+"brom alüminyum ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"tell",
+"aydınger bir kağıttır ."
+],
+[
+"watch",
+"p i neleri içerir ?",
+"fosfor iyot ."
+],
+[
+"watch",
+"i br neleri içerir ?",
+"iyot brom ."
+],
+[
+"tell",
+"kobay bir kemirgendir ."
+],
+[
+"watch",
+"kademe üstüne sütun kur",
+"dik eğik dik dik dik ."
+],
+[
+"watch",
+"yumurta eksi sirke hesapla",
+"yumurta - sirke ."
+],
+[
+"watch",
+"rast perdesinden üçlü çal",
+"rast dügah segah ."
+],
+[
+"watch",
+"900 ardılı hangisi ?",
+"1000 ."
+],
+[
+"watch",
+"f li neleri içerir ?",
+"flor lityum ."
+],
+[
+"watch",
+"sirke adedi",
+"count [ sirke ] ."
+],
+[
+"tell",
+"sülük bir asalaktır ."
+],
+[
+"watch",
+"br i neleri içerir ?",
+"brom iyot ."
+],
+[
+"watch",
+"mg p neleri içerir ?",
+"magnezyum fosfor ."
+],
+[
+"watch",
+"p br neleri içerir ?",
+"fosfor brom ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"tell",
+"fasulye bir baklagildir ."
+],
+[
+"watch",
+"400 ve 300 topla",
+"700 ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"tell",
+"peçete bir kağıttır ."
+],
+[
+"watch",
+"p mg neleri içerir ?",
+"fosfor magnezyum ."
+],
+[
+"watch",
+"500 ve 600 topla",
+"1100 ."
+],
+[
+"tell",
+"parşömen bir kağıttır ."
+],
+[
+"watch",
+"peynir adedi",
+"count [ peynir ] ."
+],
+[
+"watch",
+"500 ve 300 topla",
+"800 ."
+],
+[
+"watch",
+"1300 ardılı hangisi ?",
+"1400 ."
+],
+[
+"watch",
+"i f neleri içerir ?",
+"iyot flor ."
+],
+[
+"watch",
+"li hangisi ?",
+"lityum ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"mg i neleri içerir ?",
+"magnezyum iyot ."
+],
+[
+"watch",
+"li al neleri içerir ?",
+"lityum alüminyum ."
+],
+[
+"watch",
+"p hangisi ?",
+"fosfor ."
+],
+[
+"watch",
+"300 ve 200 topla",
+"500 ."
+],
+[
+"tell",
+"zebra bir otçuldur ."
+],
+[
+"watch",
+"al p neleri içerir ?",
+"alüminyum fosfor ."
+],
+[
+"watch",
+"ekmek adedi",
+"count [ ekmek ] ."
+],
+[
+"tell",
+"bezelye bir baklagildir ."
+],
+[
+"tell",
+"kene bir asalaktır ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"tell",
+"keten bir kumaştır ."
+],
+[
+"watch",
+"100 ve 100 topla",
+"200 ."
+],
+[
+"watch",
+"sütun kur",
+"dik dik ."
+],
+[
+"tell",
+"sincap bir kemirgendir ."
+],
+[
+"watch",
+"kiriş kur",
+"yatık yatık ."
+],
+[
+"watch",
+"sincap nasıl beslenir ?",
+"sincap kemirir ."
+],
+[
+"watch",
+"un adedi",
+"count [ un ] ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"watch",
+"un fiyatı",
+"price [ un ] ."
+],
+[
+"tell",
+"yün bir kumaştır ."
+],
+[
+"watch",
+"pire nasıl beslenir ?",
+"pire emer ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"1000 ardılı hangisi ?",
+"1100 ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"watch",
+"200 ve 700 topla",
+"900 ."
+],
+[
+"watch",
+"segah perdesinden üçlü çal",
+"segah çargah neva ."
+],
+[
+"watch",
+"kadife ıslanınca nasıl değişir ?",
+"kadife çeker ."
+],
+[
+"watch",
+"li p neleri içerir ?",
+"lityum fosfor ."
+],
+[
+"watch",
+"dirsek üstüne sütun kur",
+"dik yatık dik dik ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"watch",
+"sirke eksi un hesapla",
+"sirke - un ."
+],
+[
+"watch",
+"yumurta eksi ekmek hesapla",
+"yumurta - ekmek ."
+],
+[
+"tell",
+"börülce bir baklagildir ."
+],
+[
+"watch",
+"400 ardılı hangisi ?",
+"500 ."
+],
+[
+"watch",
+"f i neleri içerir ?",
+"flor iyot ."
+],
+[
+"tell",
+"nohut bir baklagildir ."
+],
+[
+"watch",
+"li i neleri içerir ?",
+"lityum iyot ."
+],
+[
+"watch",
+"kademe kur",
+"dik eğik dik ."
+],
+[
+"watch",
+"un eksi ekmek hesapla",
+"un - ekmek ."
+],
+[
+"watch",
+"tuz adedi",
+"count [ tuz ] ."
+],
+[
+"watch",
+"kademe üstüne dirsek kur",
+"dik eğik dik dik yatık ."
+],
+[
+"watch",
+"koyun nasıl beslenir ?",
+"koyun otlar ."
+],
+[
+"tell",
+"leopar bir yırtıcıdır ."
+],
+[
+"watch",
+"600 ve 700 topla",
+"1300 ."
+],
+[
+"watch",
+"hg hangisi ?",
+"cıva ."
+],
+[
+"watch",
+"tuz eksi ekmek hesapla",
+"tuz - ekmek ."
+],
+[
+"watch",
+"al f neleri içerir ?",
+"alüminyum flor ."
+],
+[
+"watch",
+"400 ve 100 topla",
+"500 ."
+],
+[
+"watch",
+"ikiz sütun kur",
+"dik dik dik dik ."
+],
+[
+"watch",
+"1100 ve 100 topla",
+"1200 ."
+],
+[
+"watch",
+"li mg neleri içerir ?",
+"lityum magnezyum ."
+],
+[
+"tell",
+"hamster bir kemirgendir ."
+],
+[
+"watch",
+"tuz fiyatı",
+"price [ tuz ] ."
+],
+[
+"watch",
+"1200 ve 100 topla",
+"1300 ."
+],
+[
+"watch",
+"al li neleri içerir ?",
+"alüminyum lityum ."
+],
+[
+"watch",
+"600 ve 100 topla",
+"700 ."
+],
+[
+"watch",
+"br hangisi ?",
+"brom ."
+],
+[
+"watch",
+"mg li neleri içerir ?",
+"magnezyum lityum ."
+],
+[
+"watch",
+"mg f neleri içerir ?",
+"magnezyum flor ."
+],
+[
+"watch",
+"f p neleri içerir ?",
+"flor fosfor ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"watch",
+"p al neleri içerir ?",
+"fosfor alüminyum ."
+],
+[
+"watch",
+"un eksi tuz hesapla",
+"un - tuz ."
+],
+[
+"watch",
+"li br neleri içerir ?",
+"lityum brom ."
+],
+[
+"watch",
+"al br neleri içerir ?",
+"alüminyum brom ."
+],
+[
+"watch",
+"sütun üstüne kademe kur",
+"dik dik dik eğik dik ."
+]
+],
+"examination": [
+{
+"key": "sincap kemirir",
+"kind": "recall",
+"q": "sincap nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "fare kemirir",
+"kind": "recall",
+"q": "fare nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "kunduz kemirir",
+"kind": "deduction",
+"q": "kunduz nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "hamster kemirir",
+"kind": "deduction",
+"q": "hamster nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "kobay kemirir",
+"kind": "deduction",
+"q": "kobay nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "aslan avlanır",
+"kind": "recall",
+"q": "aslan nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "kaplan avlanır",
+"kind": "recall",
+"q": "kaplan nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "leopar avlanır",
+"kind": "deduction",
+"q": "leopar nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "çakal avlanır",
+"kind": "deduction",
+"q": "çakal nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "vaşak avlanır",
+"kind": "deduction",
+"q": "vaşak nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "geyik otlar",
+"kind": "recall",
+"q": "geyik nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "koyun otlar",
+"kind": "recall",
+"q": "koyun nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "keçi otlar",
+"kind": "deduction",
+"q": "keçi nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "zebra otlar",
+"kind": "deduction",
+"q": "zebra nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "zürafa otlar",
+"kind": "deduction",
+"q": "zürafa nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "kene emer",
+"kind": "recall",
+"q": "kene nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "pire emer",
+"kind": "recall",
+"q": "pire nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "bit emer",
+"kind": "deduction",
+"q": "bit nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "sülük emer",
+"kind": "deduction",
+"q": "sülük nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "tenya emer",
+"kind": "deduction",
+"q": "tenya nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "nohut şişer",
+"kind": "recall",
+"q": "nohut ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "fasulye şişer",
+"kind": "recall",
+"q": "fasulye ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "mercimek şişer",
+"kind": "deduction",
+"q": "mercimek ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "bezelye şişer",
+"kind": "deduction",
+"q": "bezelye ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "börülce şişer",
+"kind": "deduction",
+"q": "börülce ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "keten çeker",
+"kind": "recall",
+"q": "keten ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "kadife çeker",
+"kind": "recall",
+"q": "kadife ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "yün çeker",
+"kind": "deduction",
+"q": "yün ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "ipek çeker",
+"kind": "deduction",
+"q": "ipek ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "saten çeker",
+"kind": "deduction",
+"q": "saten ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "karton buruşur",
+"kind": "recall",
+"q": "karton ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "mukavva buruşur",
+"kind": "recall",
+"q": "mukavva ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "peçete buruşur",
+"kind": "deduction",
+"q": "peçete ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "parşömen buruşur",
+"kind": "deduction",
+"q": "parşömen ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "aydınger buruşur",
+"kind": "deduction",
+"q": "aydınger ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "lityum",
+"kind": "recall",
+"q": "li hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "magnezyum",
+"kind": "recall",
+"q": "mg hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "alüminyum",
+"kind": "recall",
+"q": "al hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "fosfor",
+"kind": "recall",
+"q": "p hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "flor",
+"kind": "recall",
+"q": "f hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "brom",
+"kind": "recall",
+"q": "br hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "iyot",
+"kind": "recall",
+"q": "i hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "gümüş",
+"kind": "recall",
+"q": "ag hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "altın",
+"kind": "recall",
+"q": "au hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "cıva",
+"kind": "recall",
+"q": "hg hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "lityum flor",
+"kind": "composition: a new pair",
+"q": "li f neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "magnezyum brom",
+"kind": "composition: a new pair",
+"q": "mg br neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "alüminyum iyot",
+"kind": "composition: a new pair",
+"q": "al i neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "fosfor flor",
+"kind": "composition: a new pair",
+"q": "p f neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "brom lityum",
+"kind": "composition: a new pair",
+"q": "br li neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "iyot magnezyum",
+"kind": "composition: a new pair",
+"q": "i mg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "gümüş flor",
+"kind": "composition: an element seen only alone",
+"q": "ag f neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "flor gümüş",
+"kind": "composition: an element seen only alone",
+"q": "f ag neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "gümüş brom",
+"kind": "composition: an element seen only alone",
+"q": "ag br neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "brom gümüş",
+"kind": "composition: an element seen only alone",
+"q": "br ag neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "gümüş lityum",
+"kind": "composition: an element seen only alone",
+"q": "ag li neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "lityum gümüş",
+"kind": "composition: an element seen only alone",
+"q": "li ag neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "altın iyot",
+"kind": "composition: an element seen only alone",
+"q": "au i neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "iyot altın",
+"kind": "composition: an element seen only alone",
+"q": "i au neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "altın lityum",
+"kind": "composition: an element seen only alone",
+"q": "au li neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "lityum altın",
+"kind": "composition: an element seen only alone",
+"q": "li au neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "altın fosfor",
+"kind": "composition: an element seen only alone",
+"q": "au p neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "fosfor altın",
+"kind": "composition: an element seen only alone",
+"q": "p au neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "cıva fosfor",
+"kind": "composition: an element seen only alone",
+"q": "hg p neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "fosfor cıva",
+"kind": "composition: an element seen only alone",
+"q": "p hg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "cıva brom",
+"kind": "composition: an element seen only alone",
+"q": "hg br neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "brom cıva",
+"kind": "composition: an element seen only alone",
+"q": "br hg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "cıva magnezyum",
+"kind": "composition: an element seen only alone",
+"q": "hg mg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "magnezyum cıva",
+"kind": "composition: an element seen only alone",
+"q": "mg hg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "200",
+"kind": "relation: what follows",
+"q": "100 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "300",
+"kind": "relation: what follows",
+"q": "200 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "400",
+"kind": "relation: what follows",
+"q": "300 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "500",
+"kind": "recall",
+"q": "400 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "600",
+"kind": "relation: what follows",
+"q": "500 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "700",
+"kind": "recall",
+"q": "600 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "800",
+"kind": "recall",
+"q": "700 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "900",
+"kind": "relation: what follows",
+"q": "800 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1000",
+"kind": "recall",
+"q": "900 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1100",
+"kind": "recall",
+"q": "1000 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1200",
+"kind": "recall",
+"q": "1100 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1300",
+"kind": "recall",
+"q": "1200 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1400",
+"kind": "recall",
+"q": "1300 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1500",
+"kind": "recall",
+"q": "1400 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1600",
+"kind": "relation: what follows",
+"q": "1500 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1700",
+"kind": "relation: what follows",
+"q": "1600 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1800",
+"kind": "relation: what follows",
+"q": "1700 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1900",
+"kind": "relation: what follows",
+"q": "1800 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "2000",
+"kind": "relation: what follows",
+"q": "1900 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "400",
+"kind": "relation: plus one step",
+"q": "300 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "800",
+"kind": "relation: plus one step",
+"q": "700 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "900",
+"kind": "relation: plus one step",
+"q": "800 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1400",
+"kind": "relation: plus one step",
+"q": "1300 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1500",
+"kind": "relation: plus one step",
+"q": "1400 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1600",
+"kind": "relation: plus one step",
+"q": "1500 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1700",
+"kind": "relation: plus one step",
+"q": "1600 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1800",
+"kind": "relation: plus one step",
+"q": "1700 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1900",
+"kind": "relation: plus one step",
+"q": "1800 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "2000",
+"kind": "relation: plus one step",
+"q": "1900 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "700",
+"kind": "control: a sum never added",
+"q": "500 ve 200 topla",
+"subject": "matematik"
+},
+{
+"key": "1200",
+"kind": "control: a sum never added",
+"q": "600 ve 600 topla",
+"subject": "matematik"
+},
+{
+"key": "1000",
+"kind": "control: a sum never added",
+"q": "700 ve 300 topla",
+"subject": "matematik"
+},
+{
+"key": "1300",
+"kind": "control: a sum never added",
+"q": "700 ve 600 topla",
+"subject": "matematik"
+},
+{
+"key": "1100",
+"kind": "control: a sum never added",
+"q": "700 ve 400 topla",
+"subject": "matematik"
+},
+{
+"key": "1000",
+"kind": "control: a sum never added",
+"q": "300 ve 700 topla",
+"subject": "matematik"
+},
+{
+"key": "900",
+"kind": "control: a sum never added",
+"q": "700 ve 200 topla",
+"subject": "matematik"
+},
+{
+"key": "400",
+"kind": "control: a sum never added",
+"q": "200 ve 200 topla",
+"subject": "matematik"
+},
+{
+"key": "price [ ekmek ]",
+"kind": "recall",
+"q": "ekmek fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ peynir ]",
+"kind": "recall",
+"q": "peynir fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ bal ]",
+"kind": "recall",
+"q": "bal fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ tuz ]",
+"kind": "recall",
+"q": "tuz fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ un ]",
+"kind": "recall",
+"q": "un fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ yumurta ]",
+"kind": "recall",
+"q": "yumurta fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ sirke ]",
+"kind": "recall",
+"q": "sirke fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ simit ]",
+"kind": "composition: a new name",
+"q": "simit fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "count [ simit ]",
+"kind": "composition: a new name",
+"q": "simit adedi",
+"subject": "kodlama"
+},
+{
+"key": "price [ ayran ]",
+"kind": "composition: a new name",
+"q": "ayran fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "count [ ayran ]",
+"kind": "composition: a new name",
+"q": "ayran adedi",
+"subject": "kodlama"
+},
+{
+"key": "price [ lokum ]",
+"kind": "composition: a new name",
+"q": "lokum fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "count [ lokum ]",
+"kind": "composition: a new name",
+"q": "lokum adedi",
+"subject": "kodlama"
+},
+{
+"key": "bal - yumurta",
+"kind": "composition: a new pair",
+"q": "bal eksi yumurta hesapla",
+"subject": "kodlama"
+},
+{
+"key": "sirke - yumurta",
+"kind": "composition: a new pair",
+"q": "sirke eksi yumurta hesapla",
+"subject": "kodlama"
+},
+{
+"key": "peynir - un",
+"kind": "composition: a new pair",
+"q": "peynir eksi un hesapla",
+"subject": "kodlama"
+},
+{
+"key": "ekmek - un",
+"kind": "composition: a new pair",
+"q": "ekmek eksi un hesapla",
+"subject": "kodlama"
+},
+{
+"key": "tuz - un",
+"kind": "composition: a new pair",
+"q": "tuz eksi un hesapla",
+"subject": "kodlama"
+},
+{
+"key": "bal - ekmek",
+"kind": "composition: a new pair",
+"q": "bal eksi ekmek hesapla",
+"subject": "kodlama"
+},
+{
+"key": "rast dügah segah",
+"kind": "recall",
+"q": "rast perdesinden üçlü çal",
+"subject": "müzik"
+},
+{
+"key": "dügah segah çargah",
+"kind": "relation: three notes up",
+"q": "dügah perdesinden üçlü çal",
+"subject": "müzik"
+},
+{
+"key": "segah çargah neva",
+"kind": "recall",
+"q": "segah perdesinden üçlü çal",
+"subject": "müzik"
+},
+{
+"key": "çargah neva hüseyni",
+"kind": "relation: three notes up",
+"q": "çargah perdesinden üçlü çal",
+"subject": "müzik"
+},
+{
+"key": "neva hüseyni eviç",
+"kind": "recall",
+"q": "neva perdesinden üçlü çal",
+"subject": "müzik"
+},
+{
+"key": "dik yatık dik yatık",
+"kind": "composition: a new combination",
+"q": "ikiz dirsek kur",
+"subject": "yapı"
+},
+{
+"key": "dik eğik dik eğik",
+"kind": "composition: a shape seen only alone",
+"q": "ikiz çengel kur",
+"subject": "yapı"
+},
+{
+"key": "dik eğik dik yatık yatık",
+"kind": "composition: a new combination",
+"q": "kademe üstüne kiriş kur",
+"subject": "yapı"
+},
+{
+"key": "dik eğik dik dik",
+"kind": "composition: a shape seen only alone",
+"q": "çengel üstüne sütun kur",
+"subject": "yapı"
+},
+{
+"key": "dik eğik dik yatık",
+"kind": "composition: a shape seen only alone",
+"q": "çengel üstüne dirsek kur",
+"subject": "yapı"
+}
+],
+"seed": 1
+},
+{
+"course": [
+[
+"watch",
+"kiriş kur",
+"yatık yatık ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"watch",
+"dirsek kur",
+"dik yatık ."
+],
+[
+"watch",
+"sütun üstüne dirsek kur",
+"dik dik dik yatık ."
+],
+[
+"watch",
+"600 ve 200 topla",
+"800 ."
+],
+[
+"watch",
+"br al neleri içerir ?",
+"brom alüminyum ."
+],
+[
+"watch",
+"f hangisi ?",
+"flor ."
+],
+[
+"watch",
+"mg f neleri içerir ?",
+"magnezyum flor ."
+],
+[
+"watch",
+"li br neleri içerir ?",
+"lityum brom ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"tell",
+"hamster bir kemirgendir ."
+],
+[
+"watch",
+"p br neleri içerir ?",
+"fosfor brom ."
+],
+[
+"watch",
+"400 ve 100 topla",
+"500 ."
+],
+[
+"watch",
+"br mg neleri içerir ?",
+"brom magnezyum ."
+],
+[
+"watch",
+"f mg neleri içerir ?",
+"flor magnezyum ."
+],
+[
+"watch",
+"800 ardılı hangisi ?",
+"900 ."
+],
+[
+"tell",
+"bit bir asalaktır ."
+],
+[
+"watch",
+"f p neleri içerir ?",
+"flor fosfor ."
+],
+[
+"tell",
+"zebra bir otçuldur ."
+],
+[
+"watch",
+"400 ve 300 topla",
+"700 ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"watch",
+"kademe üstüne dirsek kur",
+"dik eğik dik dik yatık ."
+],
+[
+"watch",
+"yumurta eksi bal hesapla",
+"yumurta - bal ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"watch",
+"kademe üstüne sütun kur",
+"dik eğik dik dik dik ."
+],
+[
+"watch",
+"segah perdesinden üçlü çal",
+"segah çargah neva ."
+],
+[
+"watch",
+"li i neleri içerir ?",
+"lityum iyot ."
+],
+[
+"watch",
+"hg hangisi ?",
+"cıva ."
+],
+[
+"watch",
+"kiriş üstüne kademe kur",
+"yatık yatık dik eğik dik ."
+],
+[
+"watch",
+"br i neleri içerir ?",
+"brom iyot ."
+],
+[
+"watch",
+"br f neleri içerir ?",
+"brom flor ."
+],
+[
+"watch",
+"300 ve 300 topla",
+"600 ."
+],
+[
+"watch",
+"ekmek eksi sirke hesapla",
+"ekmek - sirke ."
+],
+[
+"watch",
+"400 ardılı hangisi ?",
+"500 ."
+],
+[
+"watch",
+"li hangisi ?",
+"lityum ."
+],
+[
+"watch",
+"sütun üstüne kademe kur",
+"dik dik dik eğik dik ."
+],
+[
+"watch",
+"kiriş üstüne sütun kur",
+"yatık yatık dik dik ."
+],
+[
+"tell",
+"ipek bir kumaştır ."
+],
+[
+"watch",
+"keten ıslanınca nasıl değişir ?",
+"keten çeker ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"watch",
+"li al neleri içerir ?",
+"lityum alüminyum ."
+],
+[
+"watch",
+"200 ve 500 topla",
+"700 ."
+],
+[
+"tell",
+"saten bir kumaştır ."
+],
+[
+"watch",
+"kademe kur",
+"dik eğik dik ."
+],
+[
+"watch",
+"p li neleri içerir ?",
+"fosfor lityum ."
+],
+[
+"watch",
+"1200 ardılı hangisi ?",
+"1300 ."
+],
+[
+"watch",
+"peynir adedi",
+"count [ peynir ] ."
+],
+[
+"watch",
+"500 ve 100 topla",
+"600 ."
+],
+[
+"watch",
+"1800 ardılı hangisi ?",
+"1900 ."
+],
+[
+"watch",
+"300 ve 700 topla",
+"1000 ."
+],
+[
+"tell",
+"leopar bir yırtıcıdır ."
+],
+[
+"tell",
+"sülük bir asalaktır ."
+],
+[
+"watch",
+"f br neleri içerir ?",
+"flor brom ."
+],
+[
+"watch",
+"dirsek üstüne sütun kur",
+"dik yatık dik dik ."
+],
+[
+"tell",
+"pire bir asalaktır ."
+],
+[
+"watch",
+"f al neleri içerir ?",
+"flor alüminyum ."
+],
+[
+"watch",
+"300 ve 400 topla",
+"700 ."
+],
+[
+"tell",
+"kene bir asalaktır ."
+],
+[
+"watch",
+"i br neleri içerir ?",
+"iyot brom ."
+],
+[
+"tell",
+"aydınger bir kağıttır ."
+],
+[
+"watch",
+"al mg neleri içerir ?",
+"alüminyum magnezyum ."
+],
+[
+"watch",
+"i p neleri içerir ?",
+"iyot fosfor ."
+],
+[
+"tell",
+"kaplan bir yırtıcıdır ."
+],
+[
+"watch",
+"sirke adedi",
+"count [ sirke ] ."
+],
+[
+"watch",
+"ikiz kiriş kur",
+"yatık yatık yatık yatık ."
+],
+[
+"watch",
+"sincap nasıl beslenir ?",
+"sincap kemirir ."
+],
+[
+"tell",
+"fare bir kemirgendir ."
+],
+[
+"watch",
+"sirke eksi peynir hesapla",
+"sirke - peynir ."
+],
+[
+"watch",
+"400 ve 200 topla",
+"600 ."
+],
+[
+"tell",
+"aslan bir yırtıcıdır ."
+],
+[
+"watch",
+"yumurta eksi un hesapla",
+"yumurta - un ."
+],
+[
+"watch",
+"100 ardılı hangisi ?",
+"200 ."
+],
+[
+"tell",
+"peçete bir kağıttır ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"tell",
+"kunduz bir kemirgendir ."
+],
+[
+"watch",
+"600 ve 600 topla",
+"1200 ."
+],
+[
+"watch",
+"400 ve 700 topla",
+"1100 ."
+],
+[
+"watch",
+"tuz fiyatı",
+"price [ tuz ] ."
+],
+[
+"watch",
+"fasulye ıslanınca nasıl değişir ?",
+"fasulye şişer ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"watch",
+"1300 ve 100 topla",
+"1400 ."
+],
+[
+"watch",
+"mg al neleri içerir ?",
+"magnezyum alüminyum ."
+],
+[
+"watch",
+"çengel kur",
+"dik eğik ."
+],
+[
+"watch",
+"un adedi",
+"count [ un ] ."
+],
+[
+"tell",
+"parşömen bir kağıttır ."
+],
+[
+"watch",
+"bal eksi sirke hesapla",
+"bal - sirke ."
+],
+[
+"watch",
+"peynir fiyatı",
+"price [ peynir ] ."
+],
+[
+"watch",
+"i hangisi ?",
+"iyot ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"watch",
+"sirke eksi ekmek hesapla",
+"sirke - ekmek ."
+],
+[
+"watch",
+"un eksi bal hesapla",
+"un - bal ."
+],
+[
+"watch",
+"yumurta fiyatı",
+"price [ yumurta ] ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"watch",
+"geyik nasıl beslenir ?",
+"geyik otlar ."
+],
+[
+"watch",
+"500 ardılı hangisi ?",
+"600 ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"watch",
+"peynir eksi tuz hesapla",
+"peynir - tuz ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"900 ve 100 topla",
+"1000 ."
+],
+[
+"tell",
+"bezelye bir baklagildir ."
+],
+[
+"watch",
+"mg i neleri içerir ?",
+"magnezyum iyot ."
+],
+[
+"tell",
+"vaşak bir yırtıcıdır ."
+],
+[
+"watch",
+"al f neleri içerir ?",
+"alüminyum flor ."
+],
+[
+"tell",
+"koyun bir otçuldur ."
+],
+[
+"watch",
+"ikiz sütun kur",
+"dik dik dik dik ."
+],
+[
+"watch",
+"mg hangisi ?",
+"magnezyum ."
+],
+[
+"watch",
+"aslan nasıl beslenir ?",
+"aslan avlanır ."
+],
+[
+"watch",
+"1200 ve 100 topla",
+"1300 ."
+],
+[
+"watch",
+"sütun üstüne kiriş kur",
+"dik dik yatık yatık ."
+],
+[
+"watch",
+"dirsek üstüne kademe kur",
+"dik yatık dik eğik dik ."
+],
+[
+"watch",
+"rast perdesinden üçlü çal",
+"rast dügah segah ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"un eksi ekmek hesapla",
+"un - ekmek ."
+],
+[
+"watch",
+"100 ve 100 topla",
+"200 ."
+],
+[
+"tell",
+"çakal bir yırtıcıdır ."
+],
+[
+"watch",
+"700 ve 300 topla",
+"1000 ."
+],
+[
+"watch",
+"al li neleri içerir ?",
+"alüminyum lityum ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"watch",
+"au hangisi ?",
+"altın ."
+],
+[
+"watch",
+"fare nasıl beslenir ?",
+"fare kemirir ."
+],
+[
+"tell",
+"sincap bir kemirgendir ."
+],
+[
+"watch",
+"ag hangisi ?",
+"gümüş ."
+],
+[
+"watch",
+"br hangisi ?",
+"brom ."
+],
+[
+"watch",
+"1500 ardılı hangisi ?",
+"1600 ."
+],
+[
+"watch",
+"600 ve 100 topla",
+"700 ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"p hangisi ?",
+"fosfor ."
+],
+[
+"watch",
+"koyun nasıl beslenir ?",
+"koyun otlar ."
+],
+[
+"tell",
+"mercimek bir baklagildir ."
+],
+[
+"tell",
+"zürafa bir otçuldur ."
+],
+[
+"watch",
+"mg li neleri içerir ?",
+"magnezyum lityum ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"sirke eksi un hesapla",
+"sirke - un ."
+],
+[
+"watch",
+"400 ve 600 topla",
+"1000 ."
+],
+[
+"watch",
+"200 ve 200 topla",
+"400 ."
+],
+[
+"watch",
+"neva perdesinden üçlü çal",
+"neva hüseyni eviç ."
+],
+[
+"watch",
+"p i neleri içerir ?",
+"fosfor iyot ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"ekmek fiyatı",
+"price [ ekmek ] ."
+],
+[
+"watch",
+"1600 ve 100 topla",
+"1700 ."
+],
+[
+"watch",
+"1700 ardılı hangisi ?",
+"1800 ."
+],
+[
+"watch",
+"nohut ıslanınca nasıl değişir ?",
+"nohut şişer ."
+],
+[
+"watch",
+"700 ve 200 topla",
+"900 ."
+],
+[
+"watch",
+"li mg neleri içerir ?",
+"lityum magnezyum ."
+],
+[
+"tell",
+"keçi bir otçuldur ."
+],
+[
+"tell",
+"börülce bir baklagildir ."
+],
+[
+"watch",
+"200 ve 400 topla",
+"600 ."
+],
+[
+"watch",
+"kaplan nasıl beslenir ?",
+"kaplan avlanır ."
+],
+[
+"watch",
+"600 ve 400 topla",
+"1000 ."
+],
+[
+"tell",
+"geyik bir otçuldur ."
+],
+[
+"watch",
+"yumurta adedi",
+"count [ yumurta ] ."
+],
+[
+"watch",
+"dirsek üstüne kiriş kur",
+"dik yatık yatık yatık ."
+],
+[
+"tell",
+"mukavva bir kağıttır ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"watch",
+"ikiz kademe kur",
+"dik eğik dik dik eğik dik ."
+],
+[
+"tell",
+"keten bir kumaştır ."
+],
+[
+"watch",
+"p al neleri içerir ?",
+"fosfor alüminyum ."
+],
+[
+"tell",
+"tenya bir asalaktır ."
+],
+[
+"tell",
+"kobay bir kemirgendir ."
+],
+[
+"watch",
+"ekmek adedi",
+"count [ ekmek ] ."
+],
+[
+"watch",
+"i li neleri içerir ?",
+"iyot lityum ."
+],
+[
+"watch",
+"200 ve 700 topla",
+"900 ."
+],
+[
+"watch",
+"sütun kur",
+"dik dik ."
+],
+[
+"watch",
+"bal eksi peynir hesapla",
+"bal - peynir ."
+],
+[
+"watch",
+"al br neleri içerir ?",
+"alüminyum brom ."
+],
+[
+"watch",
+"br p neleri içerir ?",
+"brom fosfor ."
+],
+[
+"watch",
+"li p neleri içerir ?",
+"lityum fosfor ."
+],
+[
+"watch",
+"300 ardılı hangisi ?",
+"400 ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"pire nasıl beslenir ?",
+"pire emer ."
+],
+[
+"tell",
+"nohut bir baklagildir ."
+],
+[
+"tell",
+"kadife bir kumaştır ."
+],
+[
+"watch",
+"600 ve 700 topla",
+"1300 ."
+],
+[
+"watch",
+"un fiyatı",
+"price [ un ] ."
+],
+[
+"watch",
+"mukavva ıslanınca nasıl değişir ?",
+"mukavva buruşur ."
+],
+[
+"watch",
+"kadife ıslanınca nasıl değişir ?",
+"kadife çeker ."
+],
+[
+"watch",
+"sirke fiyatı",
+"price [ sirke ] ."
+],
+[
+"watch",
+"al p neleri içerir ?",
+"alüminyum fosfor ."
+],
+[
+"watch",
+"kene nasıl beslenir ?",
+"kene emer ."
+],
+[
+"watch",
+"1700 ve 100 topla",
+"1800 ."
+],
+[
+"tell",
+"karton bir kağıttır ."
+],
+[
+"watch",
+"ekmek eksi un hesapla",
+"ekmek - un ."
+],
+[
+"tell",
+"yün bir kumaştır ."
+],
+[
+"watch",
+"p mg neleri içerir ?",
+"fosfor magnezyum ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"mg p neleri içerir ?",
+"magnezyum fosfor ."
+],
+[
+"watch",
+"f i neleri içerir ?",
+"flor iyot ."
+],
+[
+"watch",
+"kiriş üstüne dirsek kur",
+"yatık yatık dik yatık ."
+],
+[
+"watch",
+"al hangisi ?",
+"alüminyum ."
+],
+[
+"watch",
+"tuz adedi",
+"count [ tuz ] ."
+],
+[
+"watch",
+"i al neleri içerir ?",
+"iyot alüminyum ."
+],
+[
+"watch",
+"bal adedi",
+"count [ bal ] ."
+],
+[
+"tell",
+"fasulye bir baklagildir ."
+],
+[
+"watch",
+"500 ve 600 topla",
+"1100 ."
+],
+[
+"watch",
+"bal fiyatı",
+"price [ bal ] ."
+],
+[
+"watch",
+"f li neleri içerir ?",
+"flor lityum ."
+],
+[
+"watch",
+"karton ıslanınca nasıl değişir ?",
+"karton buruşur ."
+],
+[
+"watch",
+"i f neleri içerir ?",
+"iyot flor ."
+],
+[
+"watch",
+"li hangisi ?",
+"lityum ."
+],
+[
+"watch",
+"600 ve 700 topla",
+"1300 ."
+],
+[
+"tell",
+"sülük bir asalaktır ."
+],
+[
+"watch",
+"sirke adedi",
+"count [ sirke ] ."
+],
+[
+"watch",
+"sirke fiyatı",
+"price [ sirke ] ."
+],
+[
+"tell",
+"pire bir asalaktır ."
+],
+[
+"tell",
+"aslan bir yırtıcıdır ."
+],
+[
+"watch",
+"br hangisi ?",
+"brom ."
+],
+[
+"watch",
+"br p neleri içerir ?",
+"brom fosfor ."
+],
+[
+"tell",
+"tenya bir asalaktır ."
+],
+[
+"watch",
+"au hangisi ?",
+"altın ."
+],
+[
+"watch",
+"mg al neleri içerir ?",
+"magnezyum alüminyum ."
+],
+[
+"tell",
+"kaplan bir yırtıcıdır ."
+],
+[
+"watch",
+"100 ardılı hangisi ?",
+"200 ."
+],
+[
+"watch",
+"ikiz sütun kur",
+"dik dik dik dik ."
+],
+[
+"tell",
+"kobay bir kemirgendir ."
+],
+[
+"watch",
+"ag hangisi ?",
+"gümüş ."
+],
+[
+"watch",
+"f hangisi ?",
+"flor ."
+],
+[
+"watch",
+"mg i neleri içerir ?",
+"magnezyum iyot ."
+],
+[
+"watch",
+"600 ve 400 topla",
+"1000 ."
+],
+[
+"watch",
+"sincap nasıl beslenir ?",
+"sincap kemirir ."
+],
+[
+"watch",
+"mg li neleri içerir ?",
+"magnezyum lityum ."
+],
+[
+"watch",
+"900 ve 100 topla",
+"1000 ."
+],
+[
+"watch",
+"çengel kur",
+"dik eğik ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"al hangisi ?",
+"alüminyum ."
+],
+[
+"watch",
+"p br neleri içerir ?",
+"fosfor brom ."
+],
+[
+"watch",
+"kademe kur",
+"dik eğik dik ."
+],
+[
+"watch",
+"dirsek üstüne sütun kur",
+"dik yatık dik dik ."
+],
+[
+"watch",
+"kaplan nasıl beslenir ?",
+"kaplan avlanır ."
+],
+[
+"watch",
+"al mg neleri içerir ?",
+"alüminyum magnezyum ."
+],
+[
+"watch",
+"kadife ıslanınca nasıl değişir ?",
+"kadife çeker ."
+],
+[
+"watch",
+"200 ve 500 topla",
+"700 ."
+],
+[
+"watch",
+"ekmek adedi",
+"count [ ekmek ] ."
+],
+[
+"tell",
+"zürafa bir otçuldur ."
+],
+[
+"watch",
+"p mg neleri içerir ?",
+"fosfor magnezyum ."
+],
+[
+"watch",
+"mukavva ıslanınca nasıl değişir ?",
+"mukavva buruşur ."
+],
+[
+"tell",
+"koyun bir otçuldur ."
+],
+[
+"watch",
+"600 ve 100 topla",
+"700 ."
+],
+[
+"tell",
+"karton bir kağıttır ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"hg hangisi ?",
+"cıva ."
+],
+[
+"watch",
+"yumurta eksi un hesapla",
+"yumurta - un ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"yumurta adedi",
+"count [ yumurta ] ."
+],
+[
+"watch",
+"sütun üstüne dirsek kur",
+"dik dik dik yatık ."
+],
+[
+"tell",
+"kunduz bir kemirgendir ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"watch",
+"p i neleri içerir ?",
+"fosfor iyot ."
+],
+[
+"watch",
+"i f neleri içerir ?",
+"iyot flor ."
+],
+[
+"watch",
+"tuz fiyatı",
+"price [ tuz ] ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"watch",
+"1200 ve 100 topla",
+"1300 ."
+],
+[
+"watch",
+"yumurta fiyatı",
+"price [ yumurta ] ."
+],
+[
+"watch",
+"keten ıslanınca nasıl değişir ?",
+"keten çeker ."
+],
+[
+"watch",
+"ikiz kiriş kur",
+"yatık yatık yatık yatık ."
+],
+[
+"watch",
+"i br neleri içerir ?",
+"iyot brom ."
+],
+[
+"tell",
+"keten bir kumaştır ."
+],
+[
+"tell",
+"mukavva bir kağıttır ."
+],
+[
+"watch",
+"un eksi ekmek hesapla",
+"un - ekmek ."
+],
+[
+"tell",
+"kadife bir kumaştır ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"tell",
+"yün bir kumaştır ."
+],
+[
+"watch",
+"kiriş üstüne kademe kur",
+"yatık yatık dik eğik dik ."
+],
+[
+"watch",
+"mg f neleri içerir ?",
+"magnezyum flor ."
+],
+[
+"watch",
+"sirke eksi un hesapla",
+"sirke - un ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"li al neleri içerir ?",
+"lityum alüminyum ."
+],
+[
+"watch",
+"sütun üstüne kiriş kur",
+"dik dik yatık yatık ."
+],
+[
+"tell",
+"saten bir kumaştır ."
+],
+[
+"tell",
+"ipek bir kumaştır ."
+],
+[
+"watch",
+"f mg neleri içerir ?",
+"flor magnezyum ."
+],
+[
+"watch",
+"br f neleri içerir ?",
+"brom flor ."
+],
+[
+"tell",
+"bit bir asalaktır ."
+],
+[
+"watch",
+"tuz adedi",
+"count [ tuz ] ."
+],
+[
+"watch",
+"al br neleri içerir ?",
+"alüminyum brom ."
+],
+[
+"watch",
+"i p neleri içerir ?",
+"iyot fosfor ."
+],
+[
+"watch",
+"800 ardılı hangisi ?",
+"900 ."
+],
+[
+"watch",
+"li i neleri içerir ?",
+"lityum iyot ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"400 ve 700 topla",
+"1100 ."
+],
+[
+"watch",
+"700 ve 300 topla",
+"1000 ."
+],
+[
+"tell",
+"nohut bir baklagildir ."
+],
+[
+"watch",
+"f li neleri içerir ?",
+"flor lityum ."
+],
+[
+"watch",
+"nohut ıslanınca nasıl değişir ?",
+"nohut şişer ."
+],
+[
+"tell",
+"peçete bir kağıttır ."
+],
+[
+"watch",
+"1200 ardılı hangisi ?",
+"1300 ."
+],
+[
+"watch",
+"300 ve 700 topla",
+"1000 ."
+],
+[
+"watch",
+"li p neleri içerir ?",
+"lityum fosfor ."
+],
+[
+"watch",
+"1700 ve 100 topla",
+"1800 ."
+],
+[
+"watch",
+"1300 ve 100 topla",
+"1400 ."
+],
+[
+"watch",
+"300 ardılı hangisi ?",
+"400 ."
+],
+[
+"watch",
+"br i neleri içerir ?",
+"brom iyot ."
+],
+[
+"tell",
+"sincap bir kemirgendir ."
+],
+[
+"watch",
+"400 ardılı hangisi ?",
+"500 ."
+],
+[
+"watch",
+"br mg neleri içerir ?",
+"brom magnezyum ."
+],
+[
+"tell",
+"keçi bir otçuldur ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"un adedi",
+"count [ un ] ."
+],
+[
+"watch",
+"bal eksi peynir hesapla",
+"bal - peynir ."
+],
+[
+"watch",
+"200 ve 200 topla",
+"400 ."
+],
+[
+"watch",
+"kademe üstüne dirsek kur",
+"dik eğik dik dik yatık ."
+],
+[
+"watch",
+"f al neleri içerir ?",
+"flor alüminyum ."
+],
+[
+"watch",
+"karton ıslanınca nasıl değişir ?",
+"karton buruşur ."
+],
+[
+"watch",
+"400 ve 200 topla",
+"600 ."
+],
+[
+"watch",
+"200 ve 400 topla",
+"600 ."
+],
+[
+"watch",
+"fare nasıl beslenir ?",
+"fare kemirir ."
+],
+[
+"watch",
+"i hangisi ?",
+"iyot ."
+],
+[
+"watch",
+"peynir eksi tuz hesapla",
+"peynir - tuz ."
+],
+[
+"tell",
+"geyik bir otçuldur ."
+],
+[
+"watch",
+"600 ve 200 topla",
+"800 ."
+],
+[
+"watch",
+"sütun üstüne kademe kur",
+"dik dik dik eğik dik ."
+],
+[
+"watch",
+"1500 ardılı hangisi ?",
+"1600 ."
+],
+[
+"watch",
+"500 ve 100 topla",
+"600 ."
+],
+[
+"watch",
+"700 ve 200 topla",
+"900 ."
+],
+[
+"watch",
+"sütun kur",
+"dik dik ."
+],
+[
+"tell",
+"çakal bir yırtıcıdır ."
+],
+[
+"watch",
+"peynir adedi",
+"count [ peynir ] ."
+],
+[
+"watch",
+"li br neleri içerir ?",
+"lityum brom ."
+],
+[
+"tell",
+"bezelye bir baklagildir ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"tell",
+"zebra bir otçuldur ."
+],
+[
+"tell",
+"kene bir asalaktır ."
+],
+[
+"watch",
+"ekmek fiyatı",
+"price [ ekmek ] ."
+],
+[
+"watch",
+"fasulye ıslanınca nasıl değişir ?",
+"fasulye şişer ."
+],
+[
+"watch",
+"kiriş kur",
+"yatık yatık ."
+],
+[
+"watch",
+"ekmek eksi sirke hesapla",
+"ekmek - sirke ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"watch",
+"f i neleri içerir ?",
+"flor iyot ."
+],
+[
+"tell",
+"börülce bir baklagildir ."
+],
+[
+"watch",
+"pire nasıl beslenir ?",
+"pire emer ."
+],
+[
+"watch",
+"ekmek eksi un hesapla",
+"ekmek - un ."
+],
+[
+"watch",
+"koyun nasıl beslenir ?",
+"koyun otlar ."
+],
+[
+"watch",
+"geyik nasıl beslenir ?",
+"geyik otlar ."
+],
+[
+"watch",
+"ikiz kademe kur",
+"dik eğik dik dik eğik dik ."
+],
+[
+"tell",
+"hamster bir kemirgendir ."
+],
+[
+"watch",
+"dirsek üstüne kademe kur",
+"dik yatık dik eğik dik ."
+],
+[
+"tell",
+"leopar bir yırtıcıdır ."
+],
+[
+"watch",
+"segah perdesinden üçlü çal",
+"segah çargah neva ."
+],
+[
+"watch",
+"al li neleri içerir ?",
+"alüminyum lityum ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"watch",
+"p al neleri içerir ?",
+"fosfor alüminyum ."
+],
+[
+"watch",
+"kademe üstüne sütun kur",
+"dik eğik dik dik dik ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"kiriş üstüne dirsek kur",
+"yatık yatık dik yatık ."
+],
+[
+"watch",
+"400 ve 100 topla",
+"500 ."
+],
+[
+"watch",
+"dirsek üstüne kiriş kur",
+"dik yatık yatık yatık ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"watch",
+"1800 ardılı hangisi ?",
+"1900 ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"watch",
+"400 ve 300 topla",
+"700 ."
+],
+[
+"watch",
+"br al neleri içerir ?",
+"brom alüminyum ."
+],
+[
+"watch",
+"mg hangisi ?",
+"magnezyum ."
+],
+[
+"watch",
+"bal adedi",
+"count [ bal ] ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"i al neleri içerir ?",
+"iyot alüminyum ."
+],
+[
+"watch",
+"li mg neleri içerir ?",
+"lityum magnezyum ."
+],
+[
+"watch",
+"500 ardılı hangisi ?",
+"600 ."
+],
+[
+"watch",
+"f br neleri içerir ?",
+"flor brom ."
+],
+[
+"tell",
+"aydınger bir kağıttır ."
+],
+[
+"tell",
+"mercimek bir baklagildir ."
+],
+[
+"watch",
+"100 ve 100 topla",
+"200 ."
+],
+[
+"tell",
+"fasulye bir baklagildir ."
+],
+[
+"watch",
+"rast perdesinden üçlü çal",
+"rast dügah segah ."
+],
+[
+"watch",
+"un eksi bal hesapla",
+"un - bal ."
+],
+[
+"watch",
+"kiriş üstüne sütun kur",
+"yatık yatık dik dik ."
+],
+[
+"watch",
+"1700 ardılı hangisi ?",
+"1800 ."
+],
+[
+"watch",
+"al f neleri içerir ?",
+"alüminyum flor ."
+],
+[
+"tell",
+"fare bir kemirgendir ."
+],
+[
+"watch",
+"bal fiyatı",
+"price [ bal ] ."
+],
+[
+"tell",
+"parşömen bir kağıttır ."
+],
+[
+"watch",
+"al p neleri içerir ?",
+"alüminyum fosfor ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"kene nasıl beslenir ?",
+"kene emer ."
+],
+[
+"watch",
+"p li neleri içerir ?",
+"fosfor lityum ."
+],
+[
+"watch",
+"i li neleri içerir ?",
+"iyot lityum ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"watch",
+"yumurta eksi bal hesapla",
+"yumurta - bal ."
+],
+[
+"watch",
+"f p neleri içerir ?",
+"flor fosfor ."
+],
+[
+"watch",
+"p hangisi ?",
+"fosfor ."
+],
+[
+"watch",
+"1600 ve 100 topla",
+"1700 ."
+],
+[
+"watch",
+"200 ve 700 topla",
+"900 ."
+],
+[
+"watch",
+"sirke eksi peynir hesapla",
+"sirke - peynir ."
+],
+[
+"watch",
+"un fiyatı",
+"price [ un ] ."
+],
+[
+"watch",
+"sirke eksi ekmek hesapla",
+"sirke - ekmek ."
+],
+[
+"watch",
+"bal eksi sirke hesapla",
+"bal - sirke ."
+],
+[
+"watch",
+"600 ve 600 topla",
+"1200 ."
+],
+[
+"watch",
+"mg p neleri içerir ?",
+"magnezyum fosfor ."
+],
+[
+"watch",
+"300 ve 400 topla",
+"700 ."
+],
+[
+"tell",
+"vaşak bir yırtıcıdır ."
+],
+[
+"watch",
+"dirsek kur",
+"dik yatık ."
+],
+[
+"watch",
+"400 ve 600 topla",
+"1000 ."
+],
+[
+"watch",
+"neva perdesinden üçlü çal",
+"neva hüseyni eviç ."
+],
+[
+"watch",
+"aslan nasıl beslenir ?",
+"aslan avlanır ."
+],
+[
+"watch",
+"500 ve 600 topla",
+"1100 ."
+],
+[
+"watch",
+"peynir fiyatı",
+"price [ peynir ] ."
+],
+[
+"watch",
+"300 ve 300 topla",
+"600 ."
+],
+[
+"watch",
+"un eksi ekmek hesapla",
+"un - ekmek ."
+],
+[
+"watch",
+"mukavva ıslanınca nasıl değişir ?",
+"mukavva buruşur ."
+],
+[
+"watch",
+"p i neleri içerir ?",
+"fosfor iyot ."
+],
+[
+"watch",
+"ikiz sütun kur",
+"dik dik dik dik ."
+],
+[
+"tell",
+"karton bir kağıttır ."
+],
+[
+"watch",
+"200 ve 400 topla",
+"600 ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"700 ve 300 topla",
+"1000 ."
+],
+[
+"watch",
+"al hangisi ?",
+"alüminyum ."
+],
+[
+"watch",
+"1500 ardılı hangisi ?",
+"1600 ."
+],
+[
+"watch",
+"800 ardılı hangisi ?",
+"900 ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"i p neleri içerir ?",
+"iyot fosfor ."
+],
+[
+"watch",
+"i al neleri içerir ?",
+"iyot alüminyum ."
+],
+[
+"watch",
+"400 ve 700 topla",
+"1100 ."
+],
+[
+"watch",
+"f al neleri içerir ?",
+"flor alüminyum ."
+],
+[
+"watch",
+"200 ve 500 topla",
+"700 ."
+],
+[
+"watch",
+"600 ve 100 topla",
+"700 ."
+],
+[
+"watch",
+"mg li neleri içerir ?",
+"magnezyum lityum ."
+],
+[
+"watch",
+"br mg neleri içerir ?",
+"brom magnezyum ."
+],
+[
+"watch",
+"sirke adedi",
+"count [ sirke ] ."
+],
+[
+"watch",
+"mg hangisi ?",
+"magnezyum ."
+],
+[
+"watch",
+"pire nasıl beslenir ?",
+"pire emer ."
+],
+[
+"watch",
+"ag hangisi ?",
+"gümüş ."
+],
+[
+"watch",
+"i br neleri içerir ?",
+"iyot brom ."
+],
+[
+"watch",
+"900 ve 100 topla",
+"1000 ."
+],
+[
+"watch",
+"kiriş kur",
+"yatık yatık ."
+],
+[
+"watch",
+"sincap nasıl beslenir ?",
+"sincap kemirir ."
+],
+[
+"watch",
+"kademe kur",
+"dik eğik dik ."
+],
+[
+"watch",
+"li al neleri içerir ?",
+"lityum alüminyum ."
+],
+[
+"watch",
+"1600 ve 100 topla",
+"1700 ."
+],
+[
+"tell",
+"nohut bir baklagildir ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"watch",
+"dirsek kur",
+"dik yatık ."
+],
+[
+"watch",
+"300 ve 400 topla",
+"700 ."
+],
+[
+"watch",
+"mg p neleri içerir ?",
+"magnezyum fosfor ."
+],
+[
+"tell",
+"kaplan bir yırtıcıdır ."
+],
+[
+"watch",
+"mg f neleri içerir ?",
+"magnezyum flor ."
+],
+[
+"watch",
+"400 ve 200 topla",
+"600 ."
+],
+[
+"watch",
+"bal eksi sirke hesapla",
+"bal - sirke ."
+],
+[
+"tell",
+"ipek bir kumaştır ."
+],
+[
+"watch",
+"400 ve 300 topla",
+"700 ."
+],
+[
+"watch",
+"al br neleri içerir ?",
+"alüminyum brom ."
+],
+[
+"watch",
+"peynir fiyatı",
+"price [ peynir ] ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"tell",
+"bezelye bir baklagildir ."
+],
+[
+"watch",
+"mg al neleri içerir ?",
+"magnezyum alüminyum ."
+],
+[
+"watch",
+"f p neleri içerir ?",
+"flor fosfor ."
+],
+[
+"watch",
+"peynir eksi tuz hesapla",
+"peynir - tuz ."
+],
+[
+"watch",
+"f hangisi ?",
+"flor ."
+],
+[
+"tell",
+"sülük bir asalaktır ."
+],
+[
+"tell",
+"vaşak bir yırtıcıdır ."
+],
+[
+"watch",
+"neva perdesinden üçlü çal",
+"neva hüseyni eviç ."
+],
+[
+"tell",
+"keten bir kumaştır ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"watch",
+"sütun üstüne kademe kur",
+"dik dik dik eğik dik ."
+],
+[
+"tell",
+"pire bir asalaktır ."
+],
+[
+"tell",
+"sincap bir kemirgendir ."
+],
+[
+"watch",
+"fasulye ıslanınca nasıl değişir ?",
+"fasulye şişer ."
+],
+[
+"watch",
+"li br neleri içerir ?",
+"lityum brom ."
+],
+[
+"watch",
+"1700 ardılı hangisi ?",
+"1800 ."
+],
+[
+"watch",
+"p li neleri içerir ?",
+"fosfor lityum ."
+],
+[
+"watch",
+"200 ve 700 topla",
+"900 ."
+],
+[
+"watch",
+"koyun nasıl beslenir ?",
+"koyun otlar ."
+],
+[
+"watch",
+"tuz adedi",
+"count [ tuz ] ."
+],
+[
+"tell",
+"peçete bir kağıttır ."
+],
+[
+"tell",
+"bit bir asalaktır ."
+],
+[
+"watch",
+"500 ardılı hangisi ?",
+"600 ."
+],
+[
+"tell",
+"aydınger bir kağıttır ."
+],
+[
+"watch",
+"br i neleri içerir ?",
+"brom iyot ."
+],
+[
+"tell",
+"otçullar otlar ."
+],
+[
+"watch",
+"kademe üstüne dirsek kur",
+"dik eğik dik dik yatık ."
+],
+[
+"watch",
+"br hangisi ?",
+"brom ."
+],
+[
+"watch",
+"600 ve 700 topla",
+"1300 ."
+],
+[
+"tell",
+"tenya bir asalaktır ."
+],
+[
+"watch",
+"f li neleri içerir ?",
+"flor lityum ."
+],
+[
+"tell",
+"asalaklar emer ."
+],
+[
+"watch",
+"i f neleri içerir ?",
+"iyot flor ."
+],
+[
+"tell",
+"saten bir kumaştır ."
+],
+[
+"watch",
+"br p neleri içerir ?",
+"brom fosfor ."
+],
+[
+"watch",
+"sirke eksi un hesapla",
+"sirke - un ."
+],
+[
+"watch",
+"aslan nasıl beslenir ?",
+"aslan avlanır ."
+],
+[
+"watch",
+"tuz fiyatı",
+"price [ tuz ] ."
+],
+[
+"tell",
+"zürafa bir otçuldur ."
+],
+[
+"watch",
+"hg hangisi ?",
+"cıva ."
+],
+[
+"tell",
+"kunduz bir kemirgendir ."
+],
+[
+"watch",
+"al li neleri içerir ?",
+"alüminyum lityum ."
+],
+[
+"tell",
+"geyik bir otçuldur ."
+],
+[
+"watch",
+"br f neleri içerir ?",
+"brom flor ."
+],
+[
+"watch",
+"200 ve 200 topla",
+"400 ."
+],
+[
+"tell",
+"kene bir asalaktır ."
+],
+[
+"watch",
+"sirke fiyatı",
+"price [ sirke ] ."
+],
+[
+"tell",
+"koyun bir otçuldur ."
+],
+[
+"watch",
+"bal fiyatı",
+"price [ bal ] ."
+],
+[
+"watch",
+"keten ıslanınca nasıl değişir ?",
+"keten çeker ."
+],
+[
+"watch",
+"kiriş üstüne dirsek kur",
+"yatık yatık dik yatık ."
+],
+[
+"watch",
+"i li neleri içerir ?",
+"iyot lityum ."
+],
+[
+"tell",
+"leopar bir yırtıcıdır ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"watch",
+"1800 ardılı hangisi ?",
+"1900 ."
+],
+[
+"watch",
+"li p neleri içerir ?",
+"lityum fosfor ."
+],
+[
+"watch",
+"çengel kur",
+"dik eğik ."
+],
+[
+"watch",
+"al p neleri içerir ?",
+"alüminyum fosfor ."
+],
+[
+"watch",
+"i hangisi ?",
+"iyot ."
+],
+[
+"tell",
+"aslan bir yırtıcıdır ."
+],
+[
+"watch",
+"kaplan nasıl beslenir ?",
+"kaplan avlanır ."
+],
+[
+"watch",
+"100 ardılı hangisi ?",
+"200 ."
+],
+[
+"tell",
+"zebra bir otçuldur ."
+],
+[
+"watch",
+"300 ardılı hangisi ?",
+"400 ."
+],
+[
+"watch",
+"fare nasıl beslenir ?",
+"fare kemirir ."
+],
+[
+"watch",
+"f i neleri içerir ?",
+"flor iyot ."
+],
+[
+"watch",
+"ikiz kiriş kur",
+"yatık yatık yatık yatık ."
+],
+[
+"watch",
+"sütun kur",
+"dik dik ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"ikiz kademe kur",
+"dik eğik dik dik eğik dik ."
+],
+[
+"watch",
+"br al neleri içerir ?",
+"brom alüminyum ."
+],
+[
+"watch",
+"li i neleri içerir ?",
+"lityum iyot ."
+],
+[
+"watch",
+"p mg neleri içerir ?",
+"fosfor magnezyum ."
+],
+[
+"watch",
+"li mg neleri içerir ?",
+"lityum magnezyum ."
+],
+[
+"watch",
+"dirsek üstüne kademe kur",
+"dik yatık dik eğik dik ."
+],
+[
+"tell",
+"çakal bir yırtıcıdır ."
+],
+[
+"watch",
+"mg i neleri içerir ?",
+"magnezyum iyot ."
+],
+[
+"tell",
+"hamster bir kemirgendir ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"watch",
+"yumurta adedi",
+"count [ yumurta ] ."
+],
+[
+"watch",
+"300 ve 300 topla",
+"600 ."
+],
+[
+"tell",
+"100 200 300 400 500 600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 ."
+],
+[
+"watch",
+"nohut ıslanınca nasıl değişir ?",
+"nohut şişer ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"watch",
+"al f neleri içerir ?",
+"alüminyum flor ."
+],
+[
+"watch",
+"geyik nasıl beslenir ?",
+"geyik otlar ."
+],
+[
+"tell",
+"yırtıcılar avlanır ."
+],
+[
+"watch",
+"kadife ıslanınca nasıl değişir ?",
+"kadife çeker ."
+],
+[
+"tell",
+"kadife bir kumaştır ."
+],
+[
+"tell",
+"keçi bir otçuldur ."
+],
+[
+"watch",
+"un eksi bal hesapla",
+"un - bal ."
+],
+[
+"watch",
+"sirke eksi ekmek hesapla",
+"sirke - ekmek ."
+],
+[
+"watch",
+"segah perdesinden üçlü çal",
+"segah çargah neva ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"watch",
+"peynir adedi",
+"count [ peynir ] ."
+],
+[
+"watch",
+"1300 ve 100 topla",
+"1400 ."
+],
+[
+"tell",
+"baklagiller şişer ."
+],
+[
+"tell",
+"fare bir kemirgendir ."
+],
+[
+"watch",
+"karton ıslanınca nasıl değişir ?",
+"karton buruşur ."
+],
+[
+"watch",
+"yumurta eksi un hesapla",
+"yumurta - un ."
+],
+[
+"tell",
+"börülce bir baklagildir ."
+],
+[
+"watch",
+"600 ve 400 topla",
+"1000 ."
+],
+[
+"watch",
+"ekmek eksi sirke hesapla",
+"ekmek - sirke ."
+],
+[
+"watch",
+"600 ve 200 topla",
+"800 ."
+],
+[
+"tell",
+"kobay bir kemirgendir ."
+],
+[
+"tell",
+"kumaşlar çeker ."
+],
+[
+"watch",
+"ekmek adedi",
+"count [ ekmek ] ."
+],
+[
+"tell",
+"mukavva bir kağıttır ."
+],
+[
+"watch",
+"yumurta fiyatı",
+"price [ yumurta ] ."
+],
+[
+"watch",
+"300 ve 700 topla",
+"1000 ."
+],
+[
+"watch",
+"kiriş üstüne kademe kur",
+"yatık yatık dik eğik dik ."
+],
+[
+"watch",
+"li hangisi ?",
+"lityum ."
+],
+[
+"watch",
+"p br neleri içerir ?",
+"fosfor brom ."
+],
+[
+"watch",
+"dirsek üstüne kiriş kur",
+"dik yatık yatık yatık ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"600 ve 600 topla",
+"1200 ."
+],
+[
+"watch",
+"400 ve 100 topla",
+"500 ."
+],
+[
+"watch",
+"ekmek fiyatı",
+"price [ ekmek ] ."
+],
+[
+"watch",
+"sütun üstüne kiriş kur",
+"dik dik yatık yatık ."
+],
+[
+"watch",
+"bal eksi peynir hesapla",
+"bal - peynir ."
+],
+[
+"tell",
+"kağıtlar buruşur ."
+],
+[
+"watch",
+"100 ve 100 topla",
+"200 ."
+],
+[
+"watch",
+"ekmek eksi un hesapla",
+"ekmek - un ."
+],
+[
+"watch",
+"un adedi",
+"count [ un ] ."
+],
+[
+"watch",
+"1200 ardılı hangisi ?",
+"1300 ."
+],
+[
+"watch",
+"au hangisi ?",
+"altın ."
+],
+[
+"watch",
+"p al neleri içerir ?",
+"fosfor alüminyum ."
+],
+[
+"watch",
+"al mg neleri içerir ?",
+"alüminyum magnezyum ."
+],
+[
+"watch",
+"kademe üstüne sütun kur",
+"dik eğik dik dik dik ."
+],
+[
+"watch",
+"bal adedi",
+"count [ bal ] ."
+],
+[
+"tell",
+"fasulye bir baklagildir ."
+],
+[
+"watch",
+"p hangisi ?",
+"fosfor ."
+],
+[
+"watch",
+"un fiyatı",
+"price [ un ] ."
+],
+[
+"watch",
+"500 ve 600 topla",
+"1100 ."
+],
+[
+"watch",
+"kene nasıl beslenir ?",
+"kene emer ."
+],
+[
+"watch",
+"f mg neleri içerir ?",
+"flor magnezyum ."
+],
+[
+"watch",
+"rast perdesinden üçlü çal",
+"rast dügah segah ."
+],
+[
+"watch",
+"dirsek üstüne sütun kur",
+"dik yatık dik dik ."
+],
+[
+"watch",
+"1200 ve 100 topla",
+"1300 ."
+],
+[
+"watch",
+"500 ve 100 topla",
+"600 ."
+],
+[
+"watch",
+"700 ve 200 topla",
+"900 ."
+],
+[
+"watch",
+"400 ardılı hangisi ?",
+"500 ."
+],
+[
+"watch",
+"sirke eksi peynir hesapla",
+"sirke - peynir ."
+],
+[
+"watch",
+"1700 ve 100 topla",
+"1800 ."
+],
+[
+"watch",
+"sütun üstüne dirsek kur",
+"dik dik dik yatık ."
+],
+[
+"watch",
+"f br neleri içerir ?",
+"flor brom ."
+],
+[
+"tell",
+"kemirgenler kemirir ."
+],
+[
+"watch",
+"kiriş üstüne sütun kur",
+"yatık yatık dik dik ."
+],
+[
+"tell",
+"mercimek bir baklagildir ."
+],
+[
+"watch",
+"yumurta eksi bal hesapla",
+"yumurta - bal ."
+],
+[
+"tell",
+"rast dügah segah çargah neva hüseyni eviç gerdaniye ."
+],
+[
+"tell",
+"yün bir kumaştır ."
+],
+[
+"tell",
+"parşömen bir kağıttır ."
+],
+[
+"watch",
+"400 ve 600 topla",
+"1000 ."
+]
+],
+"examination": [
+{
+"key": "sincap kemirir",
+"kind": "recall",
+"q": "sincap nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "fare kemirir",
+"kind": "recall",
+"q": "fare nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "kunduz kemirir",
+"kind": "deduction",
+"q": "kunduz nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "hamster kemirir",
+"kind": "deduction",
+"q": "hamster nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "kobay kemirir",
+"kind": "deduction",
+"q": "kobay nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "aslan avlanır",
+"kind": "recall",
+"q": "aslan nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "kaplan avlanır",
+"kind": "recall",
+"q": "kaplan nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "leopar avlanır",
+"kind": "deduction",
+"q": "leopar nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "çakal avlanır",
+"kind": "deduction",
+"q": "çakal nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "vaşak avlanır",
+"kind": "deduction",
+"q": "vaşak nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "geyik otlar",
+"kind": "recall",
+"q": "geyik nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "koyun otlar",
+"kind": "recall",
+"q": "koyun nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "keçi otlar",
+"kind": "deduction",
+"q": "keçi nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "zebra otlar",
+"kind": "deduction",
+"q": "zebra nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "zürafa otlar",
+"kind": "deduction",
+"q": "zürafa nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "kene emer",
+"kind": "recall",
+"q": "kene nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "pire emer",
+"kind": "recall",
+"q": "pire nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "bit emer",
+"kind": "deduction",
+"q": "bit nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "sülük emer",
+"kind": "deduction",
+"q": "sülük nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "tenya emer",
+"kind": "deduction",
+"q": "tenya nasıl beslenir ?",
+"subject": "biyoloji"
+},
+{
+"key": "nohut şişer",
+"kind": "recall",
+"q": "nohut ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "fasulye şişer",
+"kind": "recall",
+"q": "fasulye ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "mercimek şişer",
+"kind": "deduction",
+"q": "mercimek ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "bezelye şişer",
+"kind": "deduction",
+"q": "bezelye ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "börülce şişer",
+"kind": "deduction",
+"q": "börülce ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "keten çeker",
+"kind": "recall",
+"q": "keten ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "kadife çeker",
+"kind": "recall",
+"q": "kadife ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "yün çeker",
+"kind": "deduction",
+"q": "yün ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "ipek çeker",
+"kind": "deduction",
+"q": "ipek ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "saten çeker",
+"kind": "deduction",
+"q": "saten ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "karton buruşur",
+"kind": "recall",
+"q": "karton ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "mukavva buruşur",
+"kind": "recall",
+"q": "mukavva ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "peçete buruşur",
+"kind": "deduction",
+"q": "peçete ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "parşömen buruşur",
+"kind": "deduction",
+"q": "parşömen ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "aydınger buruşur",
+"kind": "deduction",
+"q": "aydınger ıslanınca nasıl değişir ?",
+"subject": "fen"
+},
+{
+"key": "lityum",
+"kind": "recall",
+"q": "li hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "magnezyum",
+"kind": "recall",
+"q": "mg hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "alüminyum",
+"kind": "recall",
+"q": "al hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "fosfor",
+"kind": "recall",
+"q": "p hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "flor",
+"kind": "recall",
+"q": "f hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "brom",
+"kind": "recall",
+"q": "br hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "iyot",
+"kind": "recall",
+"q": "i hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "gümüş",
+"kind": "recall",
+"q": "ag hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "altın",
+"kind": "recall",
+"q": "au hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "cıva",
+"kind": "recall",
+"q": "hg hangisi ?",
+"subject": "kimya"
+},
+{
+"key": "lityum flor",
+"kind": "composition: a new pair",
+"q": "li f neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "magnezyum brom",
+"kind": "composition: a new pair",
+"q": "mg br neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "alüminyum iyot",
+"kind": "composition: a new pair",
+"q": "al i neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "fosfor flor",
+"kind": "composition: a new pair",
+"q": "p f neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "brom lityum",
+"kind": "composition: a new pair",
+"q": "br li neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "iyot magnezyum",
+"kind": "composition: a new pair",
+"q": "i mg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "gümüş iyot",
+"kind": "composition: an element seen only alone",
+"q": "ag i neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "iyot gümüş",
+"kind": "composition: an element seen only alone",
+"q": "i ag neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "gümüş magnezyum",
+"kind": "composition: an element seen only alone",
+"q": "ag mg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "magnezyum gümüş",
+"kind": "composition: an element seen only alone",
+"q": "mg ag neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "gümüş lityum",
+"kind": "composition: an element seen only alone",
+"q": "ag li neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "lityum gümüş",
+"kind": "composition: an element seen only alone",
+"q": "li ag neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "altın iyot",
+"kind": "composition: an element seen only alone",
+"q": "au i neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "iyot altın",
+"kind": "composition: an element seen only alone",
+"q": "i au neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "altın magnezyum",
+"kind": "composition: an element seen only alone",
+"q": "au mg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "magnezyum altın",
+"kind": "composition: an element seen only alone",
+"q": "mg au neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "altın brom",
+"kind": "composition: an element seen only alone",
+"q": "au br neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "brom altın",
+"kind": "composition: an element seen only alone",
+"q": "br au neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "cıva iyot",
+"kind": "composition: an element seen only alone",
+"q": "hg i neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "iyot cıva",
+"kind": "composition: an element seen only alone",
+"q": "i hg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "cıva lityum",
+"kind": "composition: an element seen only alone",
+"q": "hg li neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "lityum cıva",
+"kind": "composition: an element seen only alone",
+"q": "li hg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "cıva alüminyum",
+"kind": "composition: an element seen only alone",
+"q": "hg al neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "alüminyum cıva",
+"kind": "composition: an element seen only alone",
+"q": "al hg neleri içerir ?",
+"subject": "kimya"
+},
+{
+"key": "200",
+"kind": "recall",
+"q": "100 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "300",
+"kind": "relation: what follows",
+"q": "200 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "400",
+"kind": "recall",
+"q": "300 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "500",
+"kind": "recall",
+"q": "400 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "600",
+"kind": "recall",
+"q": "500 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "700",
+"kind": "relation: what follows",
+"q": "600 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "800",
+"kind": "relation: what follows",
+"q": "700 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "900",
+"kind": "recall",
+"q": "800 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1000",
+"kind": "relation: what follows",
+"q": "900 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1100",
+"kind": "relation: what follows",
+"q": "1000 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1200",
+"kind": "relation: what follows",
+"q": "1100 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1300",
+"kind": "recall",
+"q": "1200 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1400",
+"kind": "relation: what follows",
+"q": "1300 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1500",
+"kind": "relation: what follows",
+"q": "1400 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1600",
+"kind": "recall",
+"q": "1500 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1700",
+"kind": "relation: what follows",
+"q": "1600 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1800",
+"kind": "recall",
+"q": "1700 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "1900",
+"kind": "recall",
+"q": "1800 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "2000",
+"kind": "relation: what follows",
+"q": "1900 ardılı hangisi ?",
+"subject": "matematik"
+},
+{
+"key": "300",
+"kind": "relation: plus one step",
+"q": "200 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "400",
+"kind": "relation: plus one step",
+"q": "300 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "800",
+"kind": "relation: plus one step",
+"q": "700 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "900",
+"kind": "relation: plus one step",
+"q": "800 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1100",
+"kind": "relation: plus one step",
+"q": "1000 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1200",
+"kind": "relation: plus one step",
+"q": "1100 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1500",
+"kind": "relation: plus one step",
+"q": "1400 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1600",
+"kind": "relation: plus one step",
+"q": "1500 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "1900",
+"kind": "relation: plus one step",
+"q": "1800 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "2000",
+"kind": "relation: plus one step",
+"q": "1900 ve 100 topla",
+"subject": "matematik"
+},
+{
+"key": "900",
+"kind": "control: a sum never added",
+"q": "300 ve 600 topla",
+"subject": "matematik"
+},
+{
+"key": "800",
+"kind": "control: a sum never added",
+"q": "400 ve 400 topla",
+"subject": "matematik"
+},
+{
+"key": "1200",
+"kind": "control: a sum never added",
+"q": "700 ve 500 topla",
+"subject": "matematik"
+},
+{
+"key": "1400",
+"kind": "control: a sum never added",
+"q": "700 ve 700 topla",
+"subject": "matematik"
+},
+{
+"key": "1100",
+"kind": "control: a sum never added",
+"q": "600 ve 500 topla",
+"subject": "matematik"
+},
+{
+"key": "700",
+"kind": "control: a sum never added",
+"q": "500 ve 200 topla",
+"subject": "matematik"
+},
+{
+"key": "900",
+"kind": "control: a sum never added",
+"q": "600 ve 300 topla",
+"subject": "matematik"
+},
+{
+"key": "900",
+"kind": "control: a sum never added",
+"q": "500 ve 400 topla",
+"subject": "matematik"
+},
+{
+"key": "price [ ekmek ]",
+"kind": "recall",
+"q": "ekmek fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ peynir ]",
+"kind": "recall",
+"q": "peynir fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ bal ]",
+"kind": "recall",
+"q": "bal fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ tuz ]",
+"kind": "recall",
+"q": "tuz fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ un ]",
+"kind": "recall",
+"q": "un fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ yumurta ]",
+"kind": "recall",
+"q": "yumurta fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ sirke ]",
+"kind": "recall",
+"q": "sirke fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "price [ simit ]",
+"kind": "composition: a new name",
+"q": "simit fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "count [ simit ]",
+"kind": "composition: a new name",
+"q": "simit adedi",
+"subject": "kodlama"
+},
+{
+"key": "price [ ayran ]",
+"kind": "composition: a new name",
+"q": "ayran fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "count [ ayran ]",
+"kind": "composition: a new name",
+"q": "ayran adedi",
+"subject": "kodlama"
+},
+{
+"key": "price [ lokum ]",
+"kind": "composition: a new name",
+"q": "lokum fiyatı",
+"subject": "kodlama"
+},
+{
+"key": "count [ lokum ]",
+"kind": "composition: a new name",
+"q": "lokum adedi",
+"subject": "kodlama"
+},
+{
+"key": "sirke - bal",
+"kind": "composition: a new pair",
+"q": "sirke eksi bal hesapla",
+"subject": "kodlama"
+},
+{
+"key": "un - tuz",
+"kind": "composition: a new pair",
+"q": "un eksi tuz hesapla",
+"subject": "kodlama"
+},
+{
+"key": "peynir - yumurta",
+"kind": "composition: a new pair",
+"q": "peynir eksi yumurta hesapla",
+"subject": "kodlama"
+},
+{
+"key": "bal - tuz",
+"kind": "composition: a new pair",
+"q": "bal eksi tuz hesapla",
+"subject": "kodlama"
+},
+{
+"key": "tuz - ekmek",
+"kind": "composition: a new pair",
+"q": "tuz eksi ekmek hesapla",
+"subject": "kodlama"
+},
+{
+"key": "peynir - bal",
+"kind": "composition: a new pair",
+"q": "peynir eksi bal hesapla",
+"subject": "kodlama"
+},
+{
+"key": "rast dügah segah",
+"kind": "recall",
+"q": "rast perdesinden üçlü çal",
+"subject": "müzik"
+},
+{
+"key": "dügah segah çargah",
+"kind": "relation: three notes up",
+"q": "dügah perdesinden üçlü çal",
+"subject": "müzik"
+},
+{
+"key": "segah çargah neva",
+"kind": "recall",
+"q": "segah perdesinden üçlü çal",
+"subject": "müzik"
+},
+{
+"key": "çargah neva hüseyni",
+"kind": "relation: three notes up",
+"q": "çargah perdesinden üçlü çal",
+"subject": "müzik"
+},
+{
+"key": "neva hüseyni eviç",
+"kind": "recall",
+"q": "neva perdesinden üçlü çal",
+"subject": "müzik"
+},
+{
+"key": "dik yatık dik yatık",
+"kind": "composition: a new combination",
+"q": "ikiz dirsek kur",
+"subject": "yapı"
+},
+{
+"key": "dik eğik dik eğik",
+"kind": "composition: a shape seen only alone",
+"q": "ikiz çengel kur",
+"subject": "yapı"
+},
+{
+"key": "dik eğik dik yatık yatık",
+"kind": "composition: a new combination",
+"q": "kademe üstüne kiriş kur",
+"subject": "yapı"
+},
+{
+"key": "dik eğik dik dik",
+"kind": "composition: a shape seen only alone",
+"q": "çengel üstüne sütun kur",
+"subject": "yapı"
+},
+{
+"key": "dik eğik dik yatık",
+"kind": "composition: a shape seen only alone",
+"q": "çengel üstüne dirsek kur",
+"subject": "yapı"
+}
+],
+"seed": 2
+}
+],
+"what": "a school course on new subject tables (research/final_form_2026_11_28/school2_make.py)"
+}

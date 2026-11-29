@@ -1,0 +1,6995 @@
+{
+"seed": 20261129,
+"what": "second held-out set of research/final_form_2026_11_28 (heldout_make's generator, another seed)",
+"worlds": [
+{
+"ask": [
+{
+"keys": [
+"Z8 K1 Z8 K1 Z8 K1 Z8 K1 Z8 K1 Z8 K1"
+],
+"mode": "exact",
+"not": [],
+"q": "ser sarmal geri ikile",
+"tag": "a primitive lived only alone"
+},
+{
+"keys": [
+"K1 K1 K1"
+],
+"mode": "exact",
+"not": [],
+"q": "ser katla",
+"tag": "a primitive lived only alone"
+},
+{
+"keys": [
+"Z8 K1 Z8 K1"
+],
+"mode": "exact",
+"not": [],
+"q": "ser geri ikile",
+"tag": "a primitive lived only alone"
+},
+{
+"keys": [
+"Z8 K1 Z8 K1 Z8 K1"
+],
+"mode": "exact",
+"not": [],
+"q": "ser sarmal geri",
+"tag": "a primitive lived only alone"
+},
+{
+"keys": [
+"Z8 K1 Z8 K1 Z8 K1 Z8 K1 Z8 K1 Z8 K1 Z8 K1 Z8 K1 Z8 K1"
+],
+"mode": "exact",
+"not": [],
+"q": "ser sarmal geri katla",
+"tag": "a primitive lived only alone"
+},
+{
+"keys": [
+"K1 K1"
+],
+"mode": "exact",
+"not": [],
+"q": "ser ikile",
+"tag": "a primitive lived only alone"
+},
+{
+"keys": [
+"D9 K1"
+],
+"mode": "exact",
+"not": [],
+"q": "ser ileri",
+"tag": "a primitive lived only alone"
+},
+{
+"keys": [
+"D9 K1 D9 K1 D9 K1"
+],
+"mode": "exact",
+"not": [],
+"q": "ser ileri katla",
+"tag": "a primitive lived only alone"
+},
+{
+"keys": [
+"Z8 K1"
+],
+"mode": "exact",
+"not": [],
+"q": "ser geri",
+"tag": "a primitive lived only alone"
+},
+{
+"keys": [
+"Z8 K1 Z8 K1 Z8 K1"
+],
+"mode": "exact",
+"not": [],
+"q": "ser geri katla",
+"tag": "a primitive lived only alone"
+},
+{
+"keys": [
+"Z8 R4 Z8 R4 K1 K1 K1"
+],
+"mode": "exact",
+"not": [],
+"q": "sil geri ikile ardından ser katla",
+"tag": "a primitive lived only alone"
+},
+{
+"keys": [
+"Z8 R4 D9 K1 D9 K1 D9 K1"
+],
+"mode": "exact",
+"not": [],
+"q": "sil geri ardından ser ileri katla",
+"tag": "a primitive lived only alone"
+},
+{
+"keys": [
+"D9 V7 D9 V7 Z8 K1 Z8 K1"
+],
+"mode": "exact",
+"not": [],
+"q": "ser geri ikile önce tara ileri ikile",
+"tag": "a primitive lived only alone"
+},
+{
+"keys": [
+"R4 R4 Z8 K1 Z8 K1"
+],
+"mode": "exact",
+"not": [],
+"q": "ser geri ikile önce sil ikile",
+"tag": "a primitive lived only alone"
+},
+{
+"keys": [
+"D9 K1 D9 K1 Z8 V7 Z8 V7"
+],
+"mode": "exact",
+"not": [],
+"q": "ser ileri ikile ardından tara geri ikile",
+"tag": "a primitive lived only alone"
+},
+{
+"keys": [
+"D9 S5 D9 S5 D9 S5"
+],
+"mode": "exact",
+"not": [],
+"q": "çiz sarmal ileri",
+"tag": "a template never lived"
+},
+{
+"keys": [
+"D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 D9 V7"
+],
+"mode": "exact",
+"not": [],
+"q": "tara sarmal ileri katla",
+"tag": "a template never lived"
+},
+{
+"keys": [
+"D9 S5 D9 S5 D9 S5 D9 S5 D9 S5 D9 S5 D9 S5 D9 S5 D9 S5"
+],
+"mode": "exact",
+"not": [],
+"q": "çiz sarmal ileri katla",
+"tag": "a template never lived"
+},
+{
+"keys": [
+"D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 D9 V7"
+],
+"mode": "exact",
+"not": [],
+"q": "tara sarmal ileri ikile",
+"tag": "a template never lived"
+},
+{
+"keys": [
+"D9 S5 D9 S5 D9 S5 D9 S5 D9 S5 D9 S5"
+],
+"mode": "exact",
+"not": [],
+"q": "çiz sarmal ileri ikile",
+"tag": "a template never lived"
+},
+{
+"keys": [
+"D9 V7 D9 V7 D9 V7"
+],
+"mode": "exact",
+"not": [],
+"q": "tara sarmal ileri",
+"tag": "a template never lived"
+},
+{
+"keys": [
+"Z8 R4 Z8 R4 Z8 R4 D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 D9 V7"
+],
+"mode": "exact",
+"not": [],
+"q": "tara sarmal ileri katla önce sil sarmal geri",
+"tag": "a template never lived"
+},
+{
+"keys": [
+"D9 S5 D9 S5 D9 S5 D9 S5 D9 S5 D9 S5 D9 R4 D9 R4 D9 R4"
+],
+"mode": "exact",
+"not": [],
+"q": "çiz sarmal ileri ikile ardından sil ileri katla",
+"tag": "a template never lived"
+},
+{
+"keys": [
+"P3 P3 P3 D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 D9 V7"
+],
+"mode": "exact",
+"not": [],
+"q": "tara sarmal ileri ikile önce ölç katla",
+"tag": "a template never lived"
+},
+{
+"keys": [
+"D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 Z8 S5 Z8 S5 Z8 S5"
+],
+"mode": "exact",
+"not": [],
+"q": "tara sarmal ileri ikile ardından çiz sarmal geri",
+"tag": "a template never lived"
+},
+{
+"keys": [
+"D9 P3 Z8 P3 Z8 P3 Z8 P3"
+],
+"mode": "exact",
+"not": [],
+"q": "ölç ileri ardından ölç sarmal geri",
+"tag": "a new combination"
+},
+{
+"keys": [
+"Z8 S5 Z8 S5 Z8 S5 D9 S5 D9 S5 D9 S5"
+],
+"mode": "exact",
+"not": [],
+"q": "çiz geri katla ardından çiz ileri katla",
+"tag": "a new combination"
+},
+{
+"keys": [
+"D9 P3 Z8 V7 Z8 V7 Z8 V7"
+],
+"mode": "exact",
+"not": [],
+"q": "tara sarmal geri önce ölç ileri",
+"tag": "a new combination"
+},
+{
+"keys": [
+"R4 R4 P3 P3"
+],
+"mode": "exact",
+"not": [],
+"q": "sil ikile ardından ölç ikile",
+"tag": "a new combination"
+},
+{
+"keys": [
+"Z8 P3 Z8 P3 Z8 P3 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7"
+],
+"mode": "exact",
+"not": [],
+"q": "tara sarmal geri ikile önce ölç sarmal geri",
+"tag": "a new combination"
+},
+{
+"keys": [
+"P3 P3 Z8 V7 Z8 V7 Z8 V7"
+],
+"mode": "exact",
+"not": [],
+"q": "ölç ikile ardından tara sarmal geri",
+"tag": "a new combination"
+},
+{
+"keys": [
+"Z8 S5 Z8 S5 Z8 S5 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3"
+],
+"mode": "exact",
+"not": [],
+"q": "ölç sarmal geri katla önce çiz geri katla",
+"tag": "a new combination"
+},
+{
+"keys": [
+"D9 R4 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7"
+],
+"mode": "exact",
+"not": [],
+"q": "sil ileri ardından tara sarmal geri katla",
+"tag": "a new combination"
+},
+{
+"keys": [
+"Z8 V7 Z8 V7"
+],
+"mode": "exact",
+"not": [],
+"q": "tara geri ardından tara geri",
+"tag": "a new combination"
+},
+{
+"keys": [
+"D9 S5 D9 S5 D9 S5 Z8 P3 Z8 P3"
+],
+"mode": "exact",
+"not": [],
+"q": "ölç geri ikile önce çiz ileri katla",
+"tag": "a new combination"
+},
+{
+"keys": [
+"D9 S5 D9 S5 D9 S5 V7"
+],
+"mode": "exact",
+"not": [],
+"q": "tara önce çiz ileri katla",
+"tag": "a new combination"
+},
+{
+"keys": [
+"D9 V7 D9 V7 D9 V7 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3"
+],
+"mode": "exact",
+"not": [],
+"q": "ölç sarmal geri ikile önce tara ileri katla",
+"tag": "a new combination"
+},
+{
+"keys": [
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5"
+],
+"mode": "exact",
+"not": [],
+"q": "çiz sarmal geri katla önce çiz geri",
+"tag": "a new combination"
+},
+{
+"keys": [
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5"
+],
+"mode": "exact",
+"not": [],
+"q": "çiz sarmal geri ikile önce çiz geri ikile",
+"tag": "a new combination"
+},
+{
+"keys": [
+"D9 V7 D9 V7 D9 V7 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3"
+],
+"mode": "exact",
+"not": [],
+"q": "tara ileri katla ardından ölç sarmal geri ikile",
+"tag": "a new combination"
+},
+{
+"keys": [
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3"
+],
+"mode": "exact",
+"not": [],
+"q": "ölç sarmal geri katla ardından ölç sarmal geri katla",
+"tag": "the longest new combinations"
+},
+{
+"keys": [
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3"
+],
+"mode": "exact",
+"not": [],
+"q": "ölç sarmal geri katla önce sil sarmal geri katla",
+"tag": "the longest new combinations"
+},
+{
+"keys": [
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4"
+],
+"mode": "exact",
+"not": [],
+"q": "sil sarmal geri katla önce çiz sarmal geri katla",
+"tag": "the longest new combinations"
+},
+{
+"keys": [
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7"
+],
+"mode": "exact",
+"not": [],
+"q": "ölç sarmal geri katla ardından tara sarmal geri katla",
+"tag": "the longest new combinations"
+},
+{
+"keys": [
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5"
+],
+"mode": "exact",
+"not": [],
+"q": "çiz sarmal geri katla önce sil sarmal geri katla",
+"tag": "the longest new combinations"
+},
+{
+"keys": [
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7"
+],
+"mode": "exact",
+"not": [],
+"q": "tara sarmal geri katla önce ölç sarmal geri katla",
+"tag": "the longest new combinations"
+},
+{
+"keys": [
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5"
+],
+"mode": "exact",
+"not": [],
+"q": "çiz sarmal geri katla önce çiz sarmal geri katla",
+"tag": "the longest new combinations"
+},
+{
+"keys": [
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3"
+],
+"mode": "exact",
+"not": [],
+"q": "ölç sarmal geri katla önce tara sarmal geri katla",
+"tag": "the longest new combinations"
+},
+{
+"keys": [
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5"
+],
+"mode": "exact",
+"not": [],
+"q": "çiz sarmal geri katla ardından çiz sarmal geri katla",
+"tag": "the longest new combinations"
+},
+{
+"keys": [
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5"
+],
+"mode": "exact",
+"not": [],
+"q": "tara sarmal geri katla ardından çiz sarmal geri katla",
+"tag": "the longest new combinations"
+}
+],
+"life": [
+[
+"watch",
+"sil",
+"R4 ."
+],
+[
+"watch",
+"ser",
+"K1 ."
+],
+[
+"watch",
+"tara",
+"V7 ."
+],
+[
+"watch",
+"ölç",
+"P3 ."
+],
+[
+"watch",
+"çiz",
+"S5 ."
+],
+[
+"watch",
+"sil katla",
+"R4 R4 R4 ."
+],
+[
+"watch",
+"tara geri",
+"Z8 V7 ."
+],
+[
+"watch",
+"ölç geri",
+"Z8 P3 ."
+],
+[
+"watch",
+"çiz ileri",
+"D9 S5 ."
+],
+[
+"watch",
+"tara ileri",
+"D9 V7 ."
+],
+[
+"watch",
+"çiz geri",
+"Z8 S5 ."
+],
+[
+"watch",
+"sil ileri",
+"D9 R4 ."
+],
+[
+"watch",
+"sil ikile",
+"R4 R4 ."
+],
+[
+"watch",
+"ölç ikile",
+"P3 P3 ."
+],
+[
+"watch",
+"çiz katla",
+"S5 S5 S5 ."
+],
+[
+"watch",
+"ölç katla",
+"P3 P3 P3 ."
+],
+[
+"watch",
+"tara ikile",
+"V7 V7 ."
+],
+[
+"watch",
+"ölç ileri",
+"D9 P3 ."
+],
+[
+"watch",
+"sil geri",
+"Z8 R4 ."
+],
+[
+"watch",
+"çiz ikile",
+"S5 S5 ."
+],
+[
+"watch",
+"tara katla",
+"V7 V7 V7 ."
+],
+[
+"watch",
+"tara geri ikile",
+"Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara geri katla",
+"Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç önce tara",
+"V7 P3 ."
+],
+[
+"watch",
+"tara sarmal geri",
+"Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç ardından tara",
+"P3 V7 ."
+],
+[
+"watch",
+"çiz geri ikile",
+"Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç ileri ikile",
+"D9 P3 D9 P3 ."
+],
+[
+"watch",
+"çiz geri katla",
+"Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç geri katla",
+"Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç ileri katla",
+"D9 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"tara ileri katla",
+"D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"çiz ileri ikile",
+"D9 S5 D9 S5 ."
+],
+[
+"watch",
+"sil geri katla",
+"Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz ileri katla",
+"D9 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"sil geri ikile",
+"Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"tara ileri ikile",
+"D9 V7 D9 V7 ."
+],
+[
+"watch",
+"ölç geri ikile",
+"Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil ileri ikile",
+"D9 R4 D9 R4 ."
+],
+[
+"watch",
+"ölç sarmal geri",
+"Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil ileri katla",
+"D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"çiz sarmal geri",
+"Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil sarmal geri",
+"Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil katla ardından tara",
+"R4 R4 R4 V7 ."
+],
+[
+"watch",
+"çiz geri önce ölç",
+"P3 Z8 S5 ."
+],
+[
+"watch",
+"tara katla önce sil",
+"R4 V7 V7 V7 ."
+],
+[
+"watch",
+"tara geri önce tara",
+"V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz sarmal geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil geri önce tara",
+"V7 Z8 R4 ."
+],
+[
+"watch",
+"çiz sarmal geri ikile",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara sarmal geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara geri ardından sil",
+"Z8 V7 R4 ."
+],
+[
+"watch",
+"çiz önce çiz ileri",
+"D9 S5 S5 ."
+],
+[
+"watch",
+"sil ileri önce ölç",
+"P3 D9 R4 ."
+],
+[
+"watch",
+"sil geri önce çiz",
+"S5 Z8 R4 ."
+],
+[
+"watch",
+"sil ardından sil ikile",
+"R4 R4 R4 ."
+],
+[
+"watch",
+"sil önce çiz geri",
+"Z8 S5 R4 ."
+],
+[
+"watch",
+"sil ikile önce tara",
+"V7 R4 R4 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç sarmal geri katla",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil sarmal geri ikile",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz ikile ardından sil",
+"S5 S5 R4 ."
+],
+[
+"watch",
+"çiz geri önce çiz",
+"S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç geri önce ölç",
+"P3 Z8 P3 ."
+],
+[
+"watch",
+"çiz katla önce ölç",
+"P3 S5 S5 S5 ."
+],
+[
+"watch",
+"tara sarmal geri ikile",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"sil sarmal geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil katla ardından çiz ileri",
+"R4 R4 R4 D9 S5 ."
+],
+[
+"watch",
+"tara katla ardından çiz katla",
+"V7 V7 V7 S5 S5 S5 ."
+],
+[
+"watch",
+"ölç ikile ardından çiz ikile",
+"P3 P3 S5 S5 ."
+],
+[
+"watch",
+"tara ikile önce ölç geri",
+"Z8 P3 V7 V7 ."
+],
+[
+"watch",
+"ölç ikile ardından tara ileri",
+"P3 P3 D9 V7 ."
+],
+[
+"watch",
+"sil katla önce çiz ikile",
+"S5 S5 R4 R4 R4 ."
+],
+[
+"watch",
+"ölç sarmal geri önce çiz",
+"S5 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara geri ardından çiz katla",
+"Z8 V7 S5 S5 S5 ."
+],
+[
+"watch",
+"sil ileri ardından sil geri",
+"D9 R4 Z8 R4 ."
+],
+[
+"watch",
+"ölç ileri ardından tara ikile",
+"D9 P3 V7 V7 ."
+],
+[
+"watch",
+"ölç ileri ardından çiz katla",
+"D9 P3 S5 S5 S5 ."
+],
+[
+"watch",
+"çiz geri önce çiz ikile",
+"S5 S5 Z8 S5 ."
+],
+[
+"watch",
+"çiz ardından sil ileri katla",
+"S5 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"sil ardından çiz geri ikile",
+"R4 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç ileri ardından çiz geri",
+"D9 P3 Z8 S5 ."
+],
+[
+"watch",
+"ölç ileri katla önce tara",
+"V7 D9 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"sil ikile önce ölç ikile",
+"P3 P3 R4 R4 ."
+],
+[
+"watch",
+"tara geri ardından ölç ileri",
+"Z8 V7 D9 P3 ."
+],
+[
+"watch",
+"sil sarmal geri önce ölç",
+"P3 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz geri katla önce çiz",
+"S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara geri ardından sil katla",
+"Z8 V7 R4 R4 R4 ."
+],
+[
+"watch",
+"çiz geri ardından çiz geri",
+"Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç katla ardından çiz ileri",
+"P3 P3 P3 D9 S5 ."
+],
+[
+"watch",
+"ölç ileri önce ölç katla",
+"P3 P3 P3 D9 P3 ."
+],
+[
+"watch",
+"ölç ileri ikile ardından çiz",
+"D9 P3 D9 P3 S5 ."
+],
+[
+"watch",
+"tara geri önce ölç ileri",
+"D9 P3 Z8 V7 ."
+],
+[
+"watch",
+"çiz katla ardından çiz ileri",
+"S5 S5 S5 D9 S5 ."
+],
+[
+"watch",
+"ölç ardından çiz ileri ikile",
+"P3 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"sil ileri katla önce sil",
+"R4 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara ikile ardından ölç ikile",
+"V7 V7 P3 P3 ."
+],
+[
+"watch",
+"çiz ileri ardından çiz katla",
+"D9 S5 S5 S5 S5 ."
+],
+[
+"watch",
+"çiz katla önce sil ikile",
+"R4 R4 S5 S5 S5 ."
+],
+[
+"watch",
+"tara katla ardından ölç geri",
+"V7 V7 V7 Z8 P3 ."
+],
+[
+"watch",
+"sil katla önce çiz katla",
+"S5 S5 S5 R4 R4 R4 ."
+],
+[
+"watch",
+"ölç katla ardından ölç ileri",
+"P3 P3 P3 D9 P3 ."
+],
+[
+"watch",
+"ölç önce sil sarmal geri",
+"Z8 R4 Z8 R4 Z8 R4 P3 ."
+],
+[
+"watch",
+"tara ileri ardından sil katla",
+"D9 V7 R4 R4 R4 ."
+],
+[
+"watch",
+"çiz geri ikile önce ölç",
+"P3 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara ileri önce ölç ikile",
+"P3 P3 D9 V7 ."
+],
+[
+"watch",
+"ölç ikile önce tara ileri",
+"D9 V7 P3 P3 ."
+],
+[
+"watch",
+"tara geri katla ardından ölç",
+"Z8 V7 Z8 V7 Z8 V7 P3 ."
+],
+[
+"watch",
+"sil katla ardından tara geri",
+"R4 R4 R4 Z8 V7 ."
+],
+[
+"watch",
+"tara ileri katla ardından sil",
+"D9 V7 D9 V7 D9 V7 R4 ."
+],
+[
+"watch",
+"çiz geri önce ölç katla",
+"P3 P3 P3 Z8 S5 ."
+],
+[
+"watch",
+"çiz katla önce ölç geri",
+"Z8 P3 S5 S5 S5 ."
+],
+[
+"watch",
+"sil ileri katla ardından ölç",
+"D9 R4 D9 R4 D9 R4 P3 ."
+],
+[
+"watch",
+"tara ardından çiz geri katla",
+"V7 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara ikile önce sil ikile",
+"R4 R4 V7 V7 ."
+],
+[
+"watch",
+"çiz ileri ardından ölç geri",
+"D9 S5 Z8 P3 ."
+],
+[
+"watch",
+"ölç ileri katla ardından tara",
+"D9 P3 D9 P3 D9 P3 V7 ."
+],
+[
+"watch",
+"çiz ardından sil geri ikile",
+"S5 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"tara katla önce tara geri",
+"Z8 V7 V7 V7 V7 ."
+],
+[
+"watch",
+"çiz ileri ardından ölç ileri",
+"D9 S5 D9 P3 ."
+],
+[
+"watch",
+"çiz geri ikile önce çiz",
+"S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil ardından ölç geri ikile",
+"R4 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç katla önce ölç geri ikile",
+"Z8 P3 Z8 P3 P3 P3 P3 ."
+],
+[
+"watch",
+"çiz sarmal geri ardından sil ikile",
+"Z8 S5 Z8 S5 Z8 S5 R4 R4 ."
+],
+[
+"watch",
+"ölç geri ardından ölç geri ikile",
+"Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil sarmal geri ardından ölç ileri",
+"Z8 R4 Z8 R4 Z8 R4 D9 P3 ."
+],
+[
+"watch",
+"çiz ardından çiz sarmal geri katla",
+"S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç geri katla önce çiz katla",
+"S5 S5 S5 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara ileri ikile ardından tara katla",
+"D9 V7 D9 V7 V7 V7 V7 ."
+],
+[
+"watch",
+"sil ikile önce çiz geri ikile",
+"Z8 S5 Z8 S5 R4 R4 ."
+],
+[
+"watch",
+"tara katla ardından ölç sarmal geri",
+"V7 V7 V7 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç ileri ikile önce sil ikile",
+"R4 R4 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"ölç sarmal geri ardından sil ikile",
+"Z8 P3 Z8 P3 Z8 P3 R4 R4 ."
+],
+[
+"watch",
+"sil geri önce tara sarmal geri",
+"Z8 V7 Z8 V7 Z8 V7 Z8 R4 ."
+],
+[
+"watch",
+"tara katla ardından çiz geri katla",
+"V7 V7 V7 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç sarmal geri önce tara ileri",
+"D9 V7 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç katla ardından sil ileri ikile",
+"P3 P3 P3 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara geri ardından sil ileri ikile",
+"Z8 V7 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"sil geri katla önce tara ikile",
+"V7 V7 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil katla önce sil geri katla",
+"Z8 R4 Z8 R4 Z8 R4 R4 R4 R4 ."
+],
+[
+"watch",
+"çiz önce tara sarmal geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 S5 ."
+],
+[
+"watch",
+"tara ikile ardından çiz geri ikile",
+"V7 V7 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara ileri ikile önce ölç ikile",
+"P3 P3 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"sil sarmal geri ardından sil ileri",
+"Z8 R4 Z8 R4 Z8 R4 D9 R4 ."
+],
+[
+"watch",
+"çiz katla önce çiz geri katla",
+"Z8 S5 Z8 S5 Z8 S5 S5 S5 S5 ."
+],
+[
+"watch",
+"tara ileri ardından sil ileri ikile",
+"D9 V7 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara ileri ardından tara sarmal geri",
+"D9 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç ileri katla ardından sil ileri",
+"D9 P3 D9 P3 D9 P3 D9 R4 ."
+],
+[
+"watch",
+"tara ileri ikile ardından ölç katla",
+"D9 V7 D9 V7 P3 P3 P3 ."
+],
+[
+"watch",
+"tara sarmal geri önce tara katla",
+"V7 V7 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara sarmal geri ardından sil ileri",
+"Z8 V7 Z8 V7 Z8 V7 D9 R4 ."
+],
+[
+"watch",
+"ölç geri ikile ardından tara geri",
+"Z8 P3 Z8 P3 Z8 V7 ."
+],
+[
+"watch",
+"çiz katla ardından sil ileri ikile",
+"S5 S5 S5 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"ölç katla önce çiz sarmal geri",
+"Z8 S5 Z8 S5 Z8 S5 P3 P3 P3 ."
+],
+[
+"watch",
+"çiz ileri ikile ardından sil katla",
+"D9 S5 D9 S5 R4 R4 R4 ."
+],
+[
+"watch",
+"çiz geri önce sil geri ikile",
+"Z8 R4 Z8 R4 Z8 S5 ."
+],
+[
+"watch",
+"çiz geri katla ardından ölç geri",
+"Z8 S5 Z8 S5 Z8 S5 Z8 P3 ."
+],
+[
+"watch",
+"ölç ikile önce sil geri katla",
+"Z8 R4 Z8 R4 Z8 R4 P3 P3 ."
+],
+[
+"watch",
+"sil ikile ardından çiz geri katla",
+"R4 R4 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara sarmal geri ikile ardından ölç",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 P3 ."
+],
+[
+"watch",
+"çiz geri ardından sil ileri katla",
+"Z8 S5 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"sil geri ardından ölç geri ikile",
+"Z8 R4 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil ileri ardından sil ileri katla",
+"D9 R4 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"ölç ileri ikile önce tara geri",
+"Z8 V7 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"sil ileri önce sil ileri katla",
+"D9 R4 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"çiz ileri ikile önce çiz katla",
+"S5 S5 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"sil geri katla ardından ölç ileri",
+"Z8 R4 Z8 R4 Z8 R4 D9 P3 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile ardından çiz",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 S5 ."
+],
+[
+"watch",
+"sil ileri ikile önce çiz katla",
+"S5 S5 S5 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"çiz ileri ikile önce çiz ileri",
+"D9 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"tara geri ikile ardından tara ikile",
+"Z8 V7 Z8 V7 V7 V7 ."
+],
+[
+"watch",
+"tara ileri katla önce ölç ileri",
+"D9 P3 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"sil geri katla ardından çiz ileri",
+"Z8 R4 Z8 R4 Z8 R4 D9 S5 ."
+],
+[
+"watch",
+"çiz katla ardından ölç ileri katla",
+"S5 S5 S5 D9 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"sil katla önce ölç geri katla",
+"Z8 P3 Z8 P3 Z8 P3 R4 R4 R4 ."
+],
+[
+"watch",
+"çiz geri ardından tara ileri katla",
+"Z8 S5 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"tara katla ardından sil ileri ikile",
+"V7 V7 V7 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara önce çiz sarmal geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 V7 ."
+],
+[
+"watch",
+"tara ikile önce çiz geri ikile",
+"Z8 S5 Z8 S5 V7 V7 ."
+],
+[
+"watch",
+"sil sarmal geri ardından tara geri",
+"Z8 R4 Z8 R4 Z8 R4 Z8 V7 ."
+],
+[
+"watch",
+"tara katla önce tara geri ikile",
+"Z8 V7 Z8 V7 V7 V7 V7 ."
+],
+[
+"watch",
+"sil geri önce sil ileri katla",
+"D9 R4 D9 R4 D9 R4 Z8 R4 ."
+],
+[
+"watch",
+"ölç geri ikile ardından tara katla",
+"Z8 P3 Z8 P3 V7 V7 V7 ."
+],
+[
+"watch",
+"ölç katla ardından sil ileri katla",
+"P3 P3 P3 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"çiz sarmal geri ardından sil katla",
+"Z8 S5 Z8 S5 Z8 S5 R4 R4 R4 ."
+],
+[
+"watch",
+"sil ileri katla ardından çiz ikile",
+"D9 R4 D9 R4 D9 R4 S5 S5 ."
+],
+[
+"watch",
+"tara ileri katla ardından tara ileri",
+"D9 V7 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"tara katla önce tara geri katla",
+"Z8 V7 Z8 V7 Z8 V7 V7 V7 V7 ."
+],
+[
+"watch",
+"tara ileri katla önce çiz geri",
+"Z8 S5 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"sil ileri ikile önce ölç geri",
+"Z8 P3 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara geri ikile önce çiz geri",
+"Z8 S5 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç geri ikile önce çiz ikile",
+"S5 S5 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara sarmal geri ikile ardından sil",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 R4 ."
+],
+[
+"watch",
+"çiz katla ardından çiz ileri ikile",
+"S5 S5 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"tara ileri ikile ardından ölç geri",
+"D9 V7 D9 V7 Z8 P3 ."
+],
+[
+"watch",
+"tara ikile ardından ölç ileri katla",
+"V7 V7 D9 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"tara ikile ardından tara geri ikile",
+"V7 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç geri ikile önce tara ikile",
+"V7 V7 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara ileri önce tara sarmal geri",
+"Z8 V7 Z8 V7 Z8 V7 D9 V7 ."
+],
+[
+"watch",
+"sil geri katla ardından ölç katla",
+"Z8 R4 Z8 R4 Z8 R4 P3 P3 P3 ."
+],
+[
+"watch",
+"çiz sarmal geri önce tara ikile",
+"V7 V7 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil ileri ardından çiz ileri ikile",
+"D9 R4 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"sil ileri ikile önce çiz geri",
+"Z8 S5 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara ikile ardından tara ileri ikile",
+"V7 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"ölç ileri ardından tara sarmal geri",
+"D9 P3 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz önce çiz sarmal geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 S5 ."
+],
+[
+"watch",
+"çiz geri katla ardından tara ikile",
+"Z8 S5 Z8 S5 Z8 S5 V7 V7 ."
+],
+[
+"watch",
+"çiz katla önce tara geri katla",
+"Z8 V7 Z8 V7 Z8 V7 S5 S5 S5 ."
+],
+[
+"watch",
+"tara ileri ikile ardından ölç geri ikile",
+"D9 V7 D9 V7 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil ileri ikile ardından çiz ileri katla",
+"D9 R4 D9 R4 D9 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"ölç sarmal geri ardından ölç geri ikile",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil geri ikile önce sil sarmal geri",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz geri ikile ardından ölç geri ikile",
+"Z8 S5 Z8 S5 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"çiz geri önce sil sarmal geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 S5 ."
+],
+[
+"watch",
+"sil geri katla ardından sil ileri ikile",
+"Z8 R4 Z8 R4 Z8 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"ölç geri katla ardından tara geri katla",
+"Z8 P3 Z8 P3 Z8 P3 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz ileri katla ardından çiz geri katla",
+"D9 S5 D9 S5 D9 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç sarmal geri ardından ölç ileri ikile",
+"Z8 P3 Z8 P3 Z8 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"sil katla önce tara sarmal geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 R4 R4 R4 ."
+],
+[
+"watch",
+"ölç ileri ikile önce ölç sarmal geri",
+"Z8 P3 Z8 P3 Z8 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"çiz ikile önce tara sarmal geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 S5 S5 ."
+],
+[
+"watch",
+"sil geri katla ardından tara geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"sil sarmal geri önce çiz ileri katla",
+"D9 S5 D9 S5 D9 S5 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"tara sarmal geri ikile ardından tara ikile",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 V7 V7 ."
+],
+[
+"watch",
+"çiz ileri ardından çiz sarmal geri katla",
+"D9 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"çiz sarmal geri katla önce tara ileri",
+"D9 V7 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara katla önce sil sarmal geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 V7 V7 V7 ."
+],
+[
+"watch",
+"çiz sarmal geri ardından çiz ileri ikile",
+"Z8 S5 Z8 S5 Z8 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"tara ileri katla ardından tara ileri katla",
+"D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"çiz ileri katla önce çiz geri ikile",
+"Z8 S5 Z8 S5 D9 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"tara geri ardından tara sarmal geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç ileri ikile ardından çiz geri ikile",
+"D9 P3 D9 P3 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"çiz geri katla ardından çiz geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara sarmal geri ardından sil ileri ikile",
+"Z8 V7 Z8 V7 Z8 V7 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"çiz ileri katla ardından sil geri katla",
+"D9 S5 D9 S5 D9 S5 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz ileri ikile önce ölç geri katla",
+"Z8 P3 Z8 P3 Z8 P3 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"ölç ileri ikile önce sil geri ikile",
+"Z8 R4 Z8 R4 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"tara geri katla önce ölç ileri katla",
+"D9 P3 D9 P3 D9 P3 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"sil geri ikile ardından tara ileri katla",
+"Z8 R4 Z8 R4 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"tara katla önce çiz sarmal geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 V7 V7 V7 ."
+],
+[
+"watch",
+"çiz sarmal geri katla ardından ölç ileri",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 D9 P3 ."
+],
+[
+"watch",
+"çiz sarmal geri ardından sil ileri katla",
+"Z8 S5 Z8 S5 Z8 S5 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"ölç sarmal geri katla ardından ölç geri",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil sarmal geri önce çiz geri ikile",
+"Z8 S5 Z8 S5 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"tara ileri ikile ardından tara geri ikile",
+"D9 V7 D9 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara geri ardından sil sarmal geri ikile",
+"Z8 V7 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil sarmal geri ardından sil ileri katla",
+"Z8 R4 Z8 R4 Z8 R4 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"çiz geri önce çiz sarmal geri ikile",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç geri ikile önce çiz geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç sarmal geri ardından çiz geri ikile",
+"Z8 P3 Z8 P3 Z8 P3 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç sarmal geri katla ardından çiz ileri",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 D9 S5 ."
+],
+[
+"watch",
+"çiz ileri katla ardından sil ileri ikile",
+"D9 S5 D9 S5 D9 S5 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"sil sarmal geri ikile önce ölç katla",
+"P3 P3 P3 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"tara sarmal geri katla ardından tara ikile",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 V7 V7 ."
+],
+[
+"watch",
+"tara ileri katla önce çiz geri ikile",
+"Z8 S5 Z8 S5 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"sil ileri ikile önce tara geri ikile",
+"Z8 V7 Z8 V7 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara ileri ikile önce tara geri katla",
+"Z8 V7 Z8 V7 Z8 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"tara geri ikile ardından sil sarmal geri",
+"Z8 V7 Z8 V7 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil ileri katla ardından tara ileri katla",
+"D9 R4 D9 R4 D9 R4 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"sil ikile önce tara sarmal geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 R4 R4 ."
+],
+[
+"watch",
+"tara ileri katla ardından çiz geri ikile",
+"D9 V7 D9 V7 D9 V7 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç geri katla önce sil geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"çiz ileri katla ardından tara geri ikile",
+"D9 S5 D9 S5 D9 S5 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz ikile önce sil sarmal geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 S5 S5 ."
+],
+[
+"watch",
+"çiz sarmal geri katla önce çiz ileri",
+"D9 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara ileri katla ardından sil sarmal geri",
+"D9 V7 D9 V7 D9 V7 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz sarmal geri önce çiz sarmal geri",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara ileri katla ardından sil geri katla",
+"D9 V7 D9 V7 D9 V7 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil sarmal geri katla önce tara ikile",
+"V7 V7 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz sarmal geri katla ardından sil geri",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 R4 ."
+],
+[
+"watch",
+"ölç geri ikile ardından ölç ileri katla",
+"Z8 P3 Z8 P3 D9 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"tara ileri ikile ardından çiz sarmal geri",
+"D9 V7 D9 V7 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara sarmal geri ardından sil ileri katla",
+"Z8 V7 Z8 V7 Z8 V7 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"ölç ileri ikile ardından sil geri ikile",
+"D9 P3 D9 P3 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"ölç ileri ikile önce ölç ileri ikile",
+"D9 P3 D9 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"tara ileri önce çiz sarmal geri ikile",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 D9 V7 ."
+],
+[
+"watch",
+"çiz sarmal geri ardından tara sarmal geri",
+"Z8 S5 Z8 S5 Z8 S5 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara sarmal geri önce çiz ileri ikile",
+"D9 S5 D9 S5 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz ileri önce tara sarmal geri ikile",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 D9 S5 ."
+],
+[
+"watch",
+"çiz katla ardından ölç sarmal geri ikile",
+"S5 S5 S5 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil katla ardından tara sarmal geri ikile",
+"R4 R4 R4 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara sarmal geri ardından çiz geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil ikile önce sil sarmal geri ikile",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 R4 R4 ."
+],
+[
+"watch",
+"tara ikile ardından ölç sarmal geri katla",
+"V7 V7 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç geri ikile önce sil sarmal geri",
+"Z8 R4 Z8 R4 Z8 R4 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara ileri ikile önce ölç geri katla",
+"Z8 P3 Z8 P3 Z8 P3 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"sil ileri ikile önce ölç geri ikile",
+"Z8 P3 Z8 P3 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"sil sarmal geri önce sil sarmal geri",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz ileri ardından ölç sarmal geri katla",
+"D9 S5 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç sarmal geri katla ardından tara ileri",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 D9 V7 ."
+],
+[
+"watch",
+"çiz sarmal geri katla önce tara ikile",
+"V7 V7 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara geri katla ardından çiz ileri ikile",
+"Z8 V7 Z8 V7 Z8 V7 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"ölç ileri katla ardından tara geri ikile",
+"D9 P3 D9 P3 D9 P3 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz ileri ikile ardından çiz sarmal geri",
+"D9 S5 D9 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil sarmal geri ardından çiz sarmal geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara geri ikile önce tara sarmal geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile önce tara ileri ikile",
+"D9 V7 D9 V7 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil sarmal geri ikile önce ölç ileri ikile",
+"D9 P3 D9 P3 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil sarmal geri katla ardından çiz ileri ikile",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"tara sarmal geri ikile önce çiz ileri ikile",
+"D9 S5 D9 S5 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz geri katla ardından sil sarmal geri ikile",
+"Z8 S5 Z8 S5 Z8 S5 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil sarmal geri katla önce tara ileri katla",
+"D9 V7 D9 V7 D9 V7 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile ardından ölç sarmal geri",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile önce çiz geri ikile",
+"Z8 S5 Z8 S5 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"çiz geri ikile ardından ölç sarmal geri ikile",
+"Z8 S5 Z8 S5 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil sarmal geri ikile önce tara sarmal geri",
+"Z8 V7 Z8 V7 Z8 V7 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz ileri ikile önce sil sarmal geri ikile",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"tara ileri ikile ardından ölç sarmal geri ikile",
+"D9 V7 D9 V7 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil sarmal geri ikile önce sil geri ikile",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"tara sarmal geri katla önce ölç ileri ikile",
+"D9 P3 D9 P3 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"sil ileri ikile ardından sil sarmal geri katla",
+"D9 R4 D9 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"tara sarmal geri ikile önce ölç ileri katla",
+"D9 P3 D9 P3 D9 P3 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara sarmal geri ikile ardından çiz ileri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 D9 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"tara sarmal geri ikile önce çiz geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara geri ikile ardından sil sarmal geri ikile",
+"Z8 V7 Z8 V7 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"tara sarmal geri katla ardından sil sarmal geri",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile ardından çiz ileri katla",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 D9 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"çiz ileri ikile önce çiz sarmal geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"sil sarmal geri ikile önce sil geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz sarmal geri ikile ardından tara ileri ikile",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"ölç ileri ikile ardından tara sarmal geri ikile",
+"D9 P3 D9 P3 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz ileri ikile ardından ölç sarmal geri katla",
+"D9 S5 D9 S5 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara sarmal geri katla önce çiz ileri ikile",
+"D9 S5 D9 S5 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"sil ileri ikile ardından çiz sarmal geri katla",
+"D9 R4 D9 R4 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile ardından sil geri katla",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil sarmal geri ikile önce tara ileri katla",
+"D9 V7 D9 V7 D9 V7 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil sarmal geri katla önce çiz sarmal geri",
+"Z8 S5 Z8 S5 Z8 S5 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz ileri katla önce çiz sarmal geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 D9 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"ölç sarmal geri katla ardından ölç ileri ikile",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"sil ileri ikile önce tara sarmal geri ikile",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"ölç ileri katla önce tara sarmal geri ikile",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 D9 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"tara geri ikile önce sil sarmal geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç ileri ikile ardından ölç sarmal geri ikile",
+"D9 P3 D9 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç geri katla önce çiz sarmal geri ikile",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara ileri ikile ardından çiz sarmal geri ikile",
+"D9 V7 D9 V7 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara geri katla ardından tara sarmal geri ikile",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"sil sarmal geri ikile önce tara geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz ileri katla ardından tara sarmal geri katla",
+"D9 S5 D9 S5 D9 S5 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara sarmal geri ikile ardından ölç geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"çiz geri katla ardından tara sarmal geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç geri ikile ardından tara sarmal geri katla",
+"Z8 P3 Z8 P3 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile önce sil sarmal geri ikile",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile önce ölç sarmal geri ikile",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil sarmal geri katla önce sil sarmal geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz sarmal geri katla ardından ölç sarmal geri ikile",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç sarmal geri katla ardından çiz sarmal geri katla",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç sarmal geri katla ardından çiz sarmal geri ikile",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç sarmal geri katla önce sil sarmal geri ikile",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç sarmal geri katla önce ölç sarmal geri katla",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"çiz katla önce ölç geri",
+"Z8 P3 S5 S5 S5 ."
+],
+[
+"watch",
+"sil sarmal geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"tara ileri katla",
+"D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"tara sarmal geri",
+"Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç",
+"P3 ."
+],
+[
+"watch",
+"tara ileri ikile ardından tara katla",
+"D9 V7 D9 V7 V7 V7 V7 ."
+],
+[
+"watch",
+"çiz sarmal geri katla ardından ölç ileri",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 D9 P3 ."
+],
+[
+"watch",
+"tara ikile ardından çiz geri ikile",
+"V7 V7 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara katla önce çiz sarmal geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 V7 V7 V7 ."
+],
+[
+"watch",
+"sil sarmal geri katla önce tara ikile",
+"V7 V7 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"tara sarmal geri ikile ardından ölç",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 P3 ."
+],
+[
+"watch",
+"ölç ileri ardından çiz katla",
+"D9 P3 S5 S5 S5 ."
+],
+[
+"watch",
+"ölç sarmal geri katla önce sil sarmal geri ikile",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara geri ardından sil ileri ikile",
+"Z8 V7 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"çiz ardından sil ileri katla",
+"S5 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara ileri ikile",
+"D9 V7 D9 V7 ."
+],
+[
+"watch",
+"sil ikile önce sil sarmal geri ikile",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 R4 R4 ."
+],
+[
+"watch",
+"tara ikile ardından tara ileri ikile",
+"V7 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"çiz geri ardından çiz geri",
+"Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara geri katla önce ölç ileri katla",
+"D9 P3 D9 P3 D9 P3 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç geri önce ölç",
+"P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç ileri ikile önce ölç ileri ikile",
+"D9 P3 D9 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"çiz sarmal geri önce çiz sarmal geri",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç geri",
+"Z8 P3 ."
+],
+[
+"watch",
+"tara geri ikile ardından tara ikile",
+"Z8 V7 Z8 V7 V7 V7 ."
+],
+[
+"watch",
+"sil ikile",
+"R4 R4 ."
+],
+[
+"watch",
+"çiz ileri ikile önce ölç geri katla",
+"Z8 P3 Z8 P3 Z8 P3 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"tara ileri ikile önce tara geri katla",
+"Z8 V7 Z8 V7 Z8 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"tara ikile",
+"V7 V7 ."
+],
+[
+"watch",
+"tara geri ikile",
+"Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"sil geri katla ardından ölç ileri",
+"Z8 R4 Z8 R4 Z8 R4 D9 P3 ."
+],
+[
+"watch",
+"ölç önce sil sarmal geri",
+"Z8 R4 Z8 R4 Z8 R4 P3 ."
+],
+[
+"watch",
+"çiz ileri ikile önce sil sarmal geri ikile",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"sil geri katla ardından ölç katla",
+"Z8 R4 Z8 R4 Z8 R4 P3 P3 P3 ."
+],
+[
+"watch",
+"ölç ileri",
+"D9 P3 ."
+],
+[
+"watch",
+"tara geri ardından sil katla",
+"Z8 V7 R4 R4 R4 ."
+],
+[
+"watch",
+"tara geri katla ardından ölç",
+"Z8 V7 Z8 V7 Z8 V7 P3 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile ardından ölç sarmal geri",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"çiz sarmal geri katla önce tara ikile",
+"V7 V7 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç sarmal geri ardından çiz geri ikile",
+"Z8 P3 Z8 P3 Z8 P3 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara geri önce ölç ileri",
+"D9 P3 Z8 V7 ."
+],
+[
+"watch",
+"çiz önce çiz ileri",
+"D9 S5 S5 ."
+],
+[
+"watch",
+"tara önce çiz sarmal geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 V7 ."
+],
+[
+"watch",
+"tara sarmal geri katla ardından sil sarmal geri",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"ölç ikile önce sil geri katla",
+"Z8 R4 Z8 R4 Z8 R4 P3 P3 ."
+],
+[
+"watch",
+"ölç ileri ikile önce tara geri",
+"Z8 V7 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"sil geri önce çiz",
+"S5 Z8 R4 ."
+],
+[
+"watch",
+"tara ileri ikile önce ölç geri katla",
+"Z8 P3 Z8 P3 Z8 P3 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"sil ileri ikile önce çiz geri",
+"Z8 S5 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"çiz sarmal geri",
+"Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil sarmal geri ikile önce tara geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz ileri ikile ardından sil katla",
+"D9 S5 D9 S5 R4 R4 R4 ."
+],
+[
+"watch",
+"tara katla önce sil sarmal geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 V7 V7 V7 ."
+],
+[
+"watch",
+"çiz ileri katla önce çiz sarmal geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 D9 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"tara ileri katla önce çiz geri",
+"Z8 S5 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"çiz ileri katla önce çiz geri ikile",
+"Z8 S5 Z8 S5 D9 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"ölç geri ikile ardından tara geri",
+"Z8 P3 Z8 P3 Z8 V7 ."
+],
+[
+"watch",
+"ölç katla önce ölç geri ikile",
+"Z8 P3 Z8 P3 P3 P3 P3 ."
+],
+[
+"watch",
+"sil katla önce çiz ikile",
+"S5 S5 R4 R4 R4 ."
+],
+[
+"watch",
+"tara sarmal geri katla önce ölç ileri ikile",
+"D9 P3 D9 P3 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç sarmal geri katla ardından ölç ileri ikile",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"tara ileri ikile ardından çiz sarmal geri ikile",
+"D9 V7 D9 V7 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara ileri önce ölç ikile",
+"P3 P3 D9 V7 ."
+],
+[
+"watch",
+"ölç ileri katla önce tara sarmal geri ikile",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 D9 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"ölç ikile ardından tara ileri",
+"P3 P3 D9 V7 ."
+],
+[
+"watch",
+"sil geri katla ardından tara geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara geri katla ardından çiz ileri ikile",
+"Z8 V7 Z8 V7 Z8 V7 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"sil geri katla ardından sil ileri ikile",
+"Z8 R4 Z8 R4 Z8 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"çiz ileri ardından çiz sarmal geri katla",
+"D9 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"çiz geri önce sil sarmal geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 S5 ."
+],
+[
+"watch",
+"çiz geri ardından tara ileri katla",
+"Z8 S5 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"sil sarmal geri ikile önce sil geri ikile",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"tara katla önce tara geri katla",
+"Z8 V7 Z8 V7 Z8 V7 V7 V7 V7 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile ardından çiz ileri katla",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 D9 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"sil ileri ikile önce tara sarmal geri ikile",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"ölç katla önce çiz sarmal geri",
+"Z8 S5 Z8 S5 Z8 S5 P3 P3 P3 ."
+],
+[
+"watch",
+"çiz geri önce çiz sarmal geri ikile",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"çiz ileri önce tara sarmal geri ikile",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 D9 S5 ."
+],
+[
+"watch",
+"çiz ileri ikile önce çiz ileri",
+"D9 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"sil ikile önce ölç ikile",
+"P3 P3 R4 R4 ."
+],
+[
+"watch",
+"tara ikile ardından ölç ikile",
+"V7 V7 P3 P3 ."
+],
+[
+"watch",
+"ölç ileri ikile ardından ölç sarmal geri ikile",
+"D9 P3 D9 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil ileri ikile",
+"D9 R4 D9 R4 ."
+],
+[
+"watch",
+"çiz geri önce ölç",
+"P3 Z8 S5 ."
+],
+[
+"watch",
+"tara geri katla",
+"Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara ileri katla ardından sil geri katla",
+"D9 V7 D9 V7 D9 V7 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"tara geri ardından sil sarmal geri ikile",
+"Z8 V7 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"ölç ileri ardından tara sarmal geri",
+"D9 P3 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç sarmal geri",
+"Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç sarmal geri ardından ölç geri ikile",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara katla ardından çiz katla",
+"V7 V7 V7 S5 S5 S5 ."
+],
+[
+"watch",
+"tara ileri ardından sil katla",
+"D9 V7 R4 R4 R4 ."
+],
+[
+"watch",
+"ölç ileri ikile",
+"D9 P3 D9 P3 ."
+],
+[
+"watch",
+"sil ileri",
+"D9 R4 ."
+],
+[
+"watch",
+"çiz geri ikile",
+"Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç sarmal geri ardından ölç ileri ikile",
+"Z8 P3 Z8 P3 Z8 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"tara sarmal geri önce tara katla",
+"V7 V7 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz sarmal geri katla ardından ölç sarmal geri ikile",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara ileri katla önce ölç ileri",
+"D9 P3 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"sil katla önce çiz katla",
+"S5 S5 S5 R4 R4 R4 ."
+],
+[
+"watch",
+"ölç ileri ardından çiz geri",
+"D9 P3 Z8 S5 ."
+],
+[
+"watch",
+"sil sarmal geri önce çiz ileri katla",
+"D9 S5 D9 S5 D9 S5 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz ileri katla ardından sil ileri ikile",
+"D9 S5 D9 S5 D9 S5 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara geri ardından ölç ileri",
+"Z8 V7 D9 P3 ."
+],
+[
+"watch",
+"tara ardından çiz geri katla",
+"V7 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç sarmal geri ardından sil ikile",
+"Z8 P3 Z8 P3 Z8 P3 R4 R4 ."
+],
+[
+"watch",
+"sil ileri ikile önce çiz katla",
+"S5 S5 S5 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"çiz önce tara sarmal geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 S5 ."
+],
+[
+"watch",
+"çiz ikile önce tara sarmal geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 S5 S5 ."
+],
+[
+"watch",
+"tara sarmal geri ikile",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz geri",
+"Z8 S5 ."
+],
+[
+"watch",
+"ölç geri ardından ölç geri ikile",
+"Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara ileri önce tara sarmal geri",
+"Z8 V7 Z8 V7 Z8 V7 D9 V7 ."
+],
+[
+"watch",
+"ölç sarmal geri katla ardından tara ileri",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 D9 V7 ."
+],
+[
+"watch",
+"tara sarmal geri ardından çiz geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara geri ikile ardından sil sarmal geri",
+"Z8 V7 Z8 V7 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz geri önce çiz ikile",
+"S5 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil ardından ölç geri ikile",
+"R4 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile önce çiz geri ikile",
+"Z8 S5 Z8 S5 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç ileri katla ardından tara",
+"D9 P3 D9 P3 D9 P3 V7 ."
+],
+[
+"watch",
+"sil geri önce tara sarmal geri",
+"Z8 V7 Z8 V7 Z8 V7 Z8 R4 ."
+],
+[
+"watch",
+"tara ileri ikile ardından ölç geri ikile",
+"D9 V7 D9 V7 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"çiz sarmal geri ikile ardından tara ileri ikile",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"ölç ardından tara",
+"P3 V7 ."
+],
+[
+"watch",
+"ölç ikile ardından çiz ikile",
+"P3 P3 S5 S5 ."
+],
+[
+"watch",
+"çiz katla ardından ölç ileri katla",
+"S5 S5 S5 D9 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"tara ileri katla ardından sil sarmal geri",
+"D9 V7 D9 V7 D9 V7 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil ardından çiz geri ikile",
+"R4 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç ileri ikile önce ölç sarmal geri",
+"Z8 P3 Z8 P3 Z8 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"tara geri ardından sil",
+"Z8 V7 R4 ."
+],
+[
+"watch",
+"çiz ikile",
+"S5 S5 ."
+],
+[
+"watch",
+"çiz geri ardından sil ileri katla",
+"Z8 S5 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"sil geri ardından ölç geri ikile",
+"Z8 R4 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç geri katla ardından tara geri katla",
+"Z8 P3 Z8 P3 Z8 P3 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara geri önce tara",
+"V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz geri önce sil geri ikile",
+"Z8 R4 Z8 R4 Z8 S5 ."
+],
+[
+"watch",
+"ölç ileri ikile ardından sil geri ikile",
+"D9 P3 D9 P3 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil sarmal geri önce çiz geri ikile",
+"Z8 S5 Z8 S5 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz ileri katla",
+"D9 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"tara ileri ikile ardından ölç katla",
+"D9 V7 D9 V7 P3 P3 P3 ."
+],
+[
+"watch",
+"tara ileri ikile ardından ölç geri",
+"D9 V7 D9 V7 Z8 P3 ."
+],
+[
+"watch",
+"ölç ileri ikile önce sil ikile",
+"R4 R4 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"çiz ileri ikile ardından ölç sarmal geri katla",
+"D9 S5 D9 S5 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç geri ikile önce tara ikile",
+"V7 V7 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç sarmal geri katla ardından çiz sarmal geri katla",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil ileri katla ardından çiz ikile",
+"D9 R4 D9 R4 D9 R4 S5 S5 ."
+],
+[
+"watch",
+"tara ikile ardından ölç ileri katla",
+"V7 V7 D9 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"ölç ardından çiz ileri ikile",
+"P3 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"ölç geri katla önce çiz katla",
+"S5 S5 S5 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç ileri katla",
+"D9 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"sil geri",
+"Z8 R4 ."
+],
+[
+"watch",
+"çiz geri ikile önce çiz",
+"S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç önce tara",
+"V7 P3 ."
+],
+[
+"watch",
+"sil ileri katla önce sil",
+"R4 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"ölç ileri katla ardından sil ileri",
+"D9 P3 D9 P3 D9 P3 D9 R4 ."
+],
+[
+"watch",
+"çiz ileri ikile ardından çiz sarmal geri",
+"D9 S5 D9 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil sarmal geri ikile önce tara ileri katla",
+"D9 V7 D9 V7 D9 V7 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz sarmal geri ardından çiz ileri ikile",
+"Z8 S5 Z8 S5 Z8 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"çiz ikile önce sil sarmal geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 S5 S5 ."
+],
+[
+"watch",
+"sil ileri ikile ardından çiz ileri katla",
+"D9 R4 D9 R4 D9 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"tara sarmal geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz geri katla ardından çiz geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"çiz sarmal geri önce tara ikile",
+"V7 V7 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"çiz ileri ikile önce çiz katla",
+"S5 S5 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"tara sarmal geri ikile önce çiz geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara geri ardından tara sarmal geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz geri önce çiz",
+"S5 Z8 S5 ."
+],
+[
+"watch",
+"çiz ileri ardından ölç sarmal geri katla",
+"D9 S5 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç geri ikile",
+"Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara ikile ardından tara geri ikile",
+"V7 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara ileri ikile ardından tara geri ikile",
+"D9 V7 D9 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"sil sarmal geri ardından tara geri",
+"Z8 R4 Z8 R4 Z8 R4 Z8 V7 ."
+],
+[
+"watch",
+"ölç geri ikile önce çiz geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara ileri ardından tara sarmal geri",
+"D9 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz ileri ardından ölç geri",
+"D9 S5 Z8 P3 ."
+],
+[
+"watch",
+"sil sarmal geri önce sil sarmal geri",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"ölç ileri ikile ardından tara sarmal geri ikile",
+"D9 P3 D9 P3 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"sil ileri ikile önce ölç geri",
+"Z8 P3 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara katla önce tara geri ikile",
+"Z8 V7 Z8 V7 V7 V7 V7 ."
+],
+[
+"watch",
+"ölç geri katla",
+"Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil ileri ikile önce tara geri ikile",
+"Z8 V7 Z8 V7 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara geri ikile önce çiz geri",
+"Z8 S5 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"sil geri ikile ardından tara ileri katla",
+"Z8 R4 Z8 R4 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"ölç ileri katla ardından tara geri ikile",
+"D9 P3 D9 P3 D9 P3 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara sarmal geri ardından sil ileri katla",
+"Z8 V7 Z8 V7 Z8 V7 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"sil sarmal geri katla ardından çiz ileri ikile",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"tara ileri önce çiz sarmal geri ikile",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 D9 V7 ."
+],
+[
+"watch",
+"çiz ileri ardından ölç ileri",
+"D9 S5 D9 P3 ."
+],
+[
+"watch",
+"tara sarmal geri ikile önce çiz ileri ikile",
+"D9 S5 D9 S5 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz ileri ardından çiz katla",
+"D9 S5 S5 S5 S5 ."
+],
+[
+"watch",
+"sil ikile önce tara",
+"V7 R4 R4 ."
+],
+[
+"watch",
+"sil katla önce sil geri katla",
+"Z8 R4 Z8 R4 Z8 R4 R4 R4 R4 ."
+],
+[
+"watch",
+"sil ikile önce çiz geri ikile",
+"Z8 S5 Z8 S5 R4 R4 ."
+],
+[
+"watch",
+"sil katla ardından tara sarmal geri ikile",
+"R4 R4 R4 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz sarmal geri katla önce çiz ileri",
+"D9 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil ileri ardından çiz ileri ikile",
+"D9 R4 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"tara katla ardından ölç geri",
+"V7 V7 V7 Z8 P3 ."
+],
+[
+"watch",
+"tara geri ikile önce tara sarmal geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara sarmal geri ardından sil ileri",
+"Z8 V7 Z8 V7 Z8 V7 D9 R4 ."
+],
+[
+"watch",
+"ölç katla ardından sil ileri katla",
+"P3 P3 P3 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile ardından sil geri katla",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil geri ikile önce sil sarmal geri",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil sarmal geri ikile önce ölç ileri ikile",
+"D9 P3 D9 P3 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil sarmal geri ardından çiz sarmal geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"çiz ardından çiz sarmal geri katla",
+"S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil ileri katla ardından tara ileri katla",
+"D9 R4 D9 R4 D9 R4 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"çiz katla önce sil ikile",
+"R4 R4 S5 S5 S5 ."
+],
+[
+"watch",
+"sil sarmal geri ardından sil ileri",
+"Z8 R4 Z8 R4 Z8 R4 D9 R4 ."
+],
+[
+"watch",
+"çiz katla ardından sil ileri ikile",
+"S5 S5 S5 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara katla önce tara geri",
+"Z8 V7 V7 V7 V7 ."
+],
+[
+"watch",
+"çiz sarmal geri katla önce tara ileri",
+"D9 V7 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"çiz katla ardından çiz ileri ikile",
+"S5 S5 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"sil katla ardından tara",
+"R4 R4 R4 V7 ."
+],
+[
+"watch",
+"tara geri katla ardından tara sarmal geri ikile",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"sil geri ikile",
+"Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"ölç sarmal geri katla",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara sarmal geri ikile ardından tara ikile",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 V7 V7 ."
+],
+[
+"watch",
+"sil sarmal geri önce ölç",
+"P3 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz katla ardından çiz ileri",
+"S5 S5 S5 D9 S5 ."
+],
+[
+"watch",
+"ölç geri katla önce çiz sarmal geri ikile",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil sarmal geri katla önce tara ileri katla",
+"D9 V7 D9 V7 D9 V7 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil ikile ardından çiz geri katla",
+"R4 R4 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil sarmal geri ardından ölç ileri",
+"Z8 R4 Z8 R4 Z8 R4 D9 P3 ."
+],
+[
+"watch",
+"sil ileri ikile önce ölç geri ikile",
+"Z8 P3 Z8 P3 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara ileri katla ardından tara ileri",
+"D9 V7 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"sil ileri ikile ardından sil sarmal geri katla",
+"D9 R4 D9 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"ölç katla ardından ölç ileri",
+"P3 P3 P3 D9 P3 ."
+],
+[
+"watch",
+"çiz ileri",
+"D9 S5 ."
+],
+[
+"watch",
+"tara katla önce sil",
+"R4 V7 V7 V7 ."
+],
+[
+"watch",
+"tara geri ikile önce sil sarmal geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara ikile önce çiz geri ikile",
+"Z8 S5 Z8 S5 V7 V7 ."
+],
+[
+"watch",
+"tara sarmal geri katla önce çiz ileri ikile",
+"D9 S5 D9 S5 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"çiz katla ardından ölç sarmal geri ikile",
+"S5 S5 S5 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara katla ardından ölç sarmal geri",
+"V7 V7 V7 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"çiz ileri katla ardından tara sarmal geri katla",
+"D9 S5 D9 S5 D9 S5 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ölç ileri önce ölç katla",
+"P3 P3 P3 D9 P3 ."
+],
+[
+"watch",
+"tara geri",
+"Z8 V7 ."
+],
+[
+"watch",
+"tara",
+"V7 ."
+],
+[
+"watch",
+"çiz sarmal geri ardından sil katla",
+"Z8 S5 Z8 S5 Z8 S5 R4 R4 R4 ."
+],
+[
+"watch",
+"tara ileri ardından sil ileri ikile",
+"D9 V7 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara katla ardından sil ileri ikile",
+"V7 V7 V7 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara katla",
+"V7 V7 V7 ."
+],
+[
+"watch",
+"sil sarmal geri ardından sil ileri katla",
+"Z8 R4 Z8 R4 Z8 R4 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"çiz geri katla ardından ölç geri",
+"Z8 S5 Z8 S5 Z8 S5 Z8 P3 ."
+],
+[
+"watch",
+"sil geri katla önce tara ikile",
+"V7 V7 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"tara geri ardından çiz katla",
+"Z8 V7 S5 S5 S5 ."
+],
+[
+"watch",
+"tara ileri katla ardından çiz geri ikile",
+"D9 V7 D9 V7 D9 V7 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil sarmal geri ikile önce tara sarmal geri",
+"Z8 V7 Z8 V7 Z8 V7 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"tara ileri ikile ardından çiz sarmal geri",
+"D9 V7 D9 V7 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç geri ikile ardından tara katla",
+"Z8 P3 Z8 P3 V7 V7 V7 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile önce ölç sarmal geri ikile",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"çiz ikile ardından sil",
+"S5 S5 R4 ."
+],
+[
+"watch",
+"çiz katla",
+"S5 S5 S5 ."
+],
+[
+"watch",
+"sil sarmal geri katla önce sil sarmal geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil ileri katla",
+"D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"sil ileri ikile ardından çiz sarmal geri katla",
+"D9 R4 D9 R4 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil ardından sil ikile",
+"R4 R4 R4 ."
+],
+[
+"watch",
+"ölç sarmal geri katla ardından çiz ileri",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 D9 S5 ."
+],
+[
+"watch",
+"tara sarmal geri ardından sil ileri ikile",
+"Z8 V7 Z8 V7 Z8 V7 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"çiz geri katla",
+"Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara sarmal geri katla ardından tara ikile",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 V7 V7 ."
+],
+[
+"watch",
+"çiz geri katla ardından tara ikile",
+"Z8 S5 Z8 S5 Z8 S5 V7 V7 ."
+],
+[
+"watch",
+"çiz geri katla ardından tara sarmal geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"sil ileri önce sil ileri katla",
+"D9 R4 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara katla ardından çiz geri katla",
+"V7 V7 V7 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil",
+"R4 ."
+],
+[
+"watch",
+"ölç ikile önce tara ileri",
+"D9 V7 P3 P3 ."
+],
+[
+"watch",
+"çiz ileri katla ardından sil geri katla",
+"D9 S5 D9 S5 D9 S5 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"ölç sarmal geri katla ardından çiz sarmal geri ikile",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç ileri katla önce tara",
+"V7 D9 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"ölç ileri ikile ardından çiz geri ikile",
+"D9 P3 D9 P3 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara geri ikile ardından sil sarmal geri ikile",
+"Z8 V7 Z8 V7 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil sarmal geri",
+"Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"tara ileri",
+"D9 V7 ."
+],
+[
+"watch",
+"tara sarmal geri ikile önce ölç ileri katla",
+"D9 P3 D9 P3 D9 P3 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"sil ileri katla ardından ölç",
+"D9 R4 D9 R4 D9 R4 P3 ."
+],
+[
+"watch",
+"sil katla ardından tara geri",
+"R4 R4 R4 Z8 V7 ."
+],
+[
+"watch",
+"çiz ileri katla ardından tara geri ikile",
+"D9 S5 D9 S5 D9 S5 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"tara ileri katla ardından tara ileri katla",
+"D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"çiz ardından sil geri ikile",
+"S5 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"ölç ileri ikile önce sil geri ikile",
+"Z8 R4 Z8 R4 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"sil sarmal geri katla önce çiz sarmal geri",
+"Z8 S5 Z8 S5 Z8 S5 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil ileri önce ölç",
+"P3 D9 R4 ."
+],
+[
+"watch",
+"sil sarmal geri ikile",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"ölç ileri ardından tara ikile",
+"D9 P3 V7 V7 ."
+],
+[
+"watch",
+"sil geri önce tara",
+"V7 Z8 R4 ."
+],
+[
+"watch",
+"tara sarmal geri önce çiz ileri ikile",
+"D9 S5 D9 S5 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"ser",
+"K1 ."
+],
+[
+"watch",
+"ölç sarmal geri katla önce ölç sarmal geri katla",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara ileri ikile önce ölç ikile",
+"P3 P3 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile ardından çiz",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 S5 ."
+],
+[
+"watch",
+"tara ikile önce ölç geri",
+"Z8 P3 V7 V7 ."
+],
+[
+"watch",
+"çiz sarmal geri katla ardından sil geri",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 R4 ."
+],
+[
+"watch",
+"çiz geri katla önce çiz",
+"S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"tara ikile ardından ölç sarmal geri katla",
+"V7 V7 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara ileri katla önce çiz geri ikile",
+"Z8 S5 Z8 S5 D9 V7 D9 V7 D9 V7 ."
+],
+[
+"watch",
+"tara sarmal geri ikile ardından sil",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 R4 ."
+],
+[
+"watch",
+"çiz ileri ikile",
+"D9 S5 D9 S5 ."
+],
+[
+"watch",
+"çiz ileri ikile önce çiz sarmal geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"tara sarmal geri ikile ardından ölç geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç sarmal geri önce çiz",
+"S5 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"çiz katla önce tara geri katla",
+"Z8 V7 Z8 V7 Z8 V7 S5 S5 S5 ."
+],
+[
+"watch",
+"çiz sarmal geri ardından sil ikile",
+"Z8 S5 Z8 S5 Z8 S5 R4 R4 ."
+],
+[
+"watch",
+"çiz sarmal geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"çiz geri ikile önce ölç",
+"P3 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç sarmal geri önce tara ileri",
+"D9 V7 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara ileri katla ardından sil",
+"D9 V7 D9 V7 D9 V7 R4 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile önce tara ileri ikile",
+"D9 V7 D9 V7 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil sarmal geri ikile önce ölç katla",
+"P3 P3 P3 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"ölç sarmal geri ikile önce sil sarmal geri ikile",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"çiz",
+"S5 ."
+],
+[
+"watch",
+"ölç katla ardından çiz ileri",
+"P3 P3 P3 D9 S5 ."
+],
+[
+"watch",
+"sil geri katla",
+"Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"ölç geri ikile ardından ölç ileri katla",
+"Z8 P3 Z8 P3 D9 P3 D9 P3 D9 P3 ."
+],
+[
+"watch",
+"çiz sarmal geri ikile",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"ölç geri ikile önce sil sarmal geri",
+"Z8 R4 Z8 R4 Z8 R4 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"çiz katla önce çiz geri katla",
+"Z8 S5 Z8 S5 Z8 S5 S5 S5 S5 ."
+],
+[
+"watch",
+"çiz sarmal geri ardından tara sarmal geri",
+"Z8 S5 Z8 S5 Z8 S5 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"sil geri katla ardından çiz ileri",
+"Z8 R4 Z8 R4 Z8 R4 D9 S5 ."
+],
+[
+"watch",
+"ölç katla",
+"P3 P3 P3 ."
+],
+[
+"watch",
+"çiz önce çiz sarmal geri katla",
+"Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 Z8 S5 S5 ."
+],
+[
+"watch",
+"çiz ileri katla ardından çiz geri katla",
+"D9 S5 D9 S5 D9 S5 Z8 S5 Z8 S5 Z8 S5 ."
+],
+[
+"watch",
+"sil katla önce ölç geri katla",
+"Z8 P3 Z8 P3 Z8 P3 R4 R4 R4 ."
+],
+[
+"watch",
+"çiz sarmal geri ardından sil ileri katla",
+"Z8 S5 Z8 S5 Z8 S5 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"tara ikile önce sil ikile",
+"R4 R4 V7 V7 ."
+],
+[
+"watch",
+"sil önce çiz geri",
+"Z8 S5 R4 ."
+],
+[
+"watch",
+"çiz geri ikile ardından ölç geri ikile",
+"Z8 S5 Z8 S5 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç geri katla önce sil geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"çiz geri katla ardından sil sarmal geri ikile",
+"Z8 S5 Z8 S5 Z8 S5 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"sil sarmal geri ikile önce sil geri katla",
+"Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz katla önce ölç",
+"P3 S5 S5 S5 ."
+],
+[
+"watch",
+"ölç ikile",
+"P3 P3 ."
+],
+[
+"watch",
+"sil katla",
+"R4 R4 R4 ."
+],
+[
+"watch",
+"ölç sarmal geri katla ardından ölç geri",
+"Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"tara ileri ikile ardından ölç sarmal geri ikile",
+"D9 V7 D9 V7 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"ölç katla ardından sil ileri ikile",
+"P3 P3 P3 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"ölç ileri ikile ardından çiz",
+"D9 P3 D9 P3 S5 ."
+],
+[
+"watch",
+"sil katla önce tara sarmal geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 R4 R4 R4 ."
+],
+[
+"watch",
+"çiz geri ikile ardından ölç sarmal geri ikile",
+"Z8 S5 Z8 S5 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil ileri ardından sil ileri katla",
+"D9 R4 D9 R4 D9 R4 D9 R4 ."
+],
+[
+"watch",
+"sil ikile önce tara sarmal geri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 R4 R4 ."
+],
+[
+"watch",
+"ölç geri ikile ardından tara sarmal geri katla",
+"Z8 P3 Z8 P3 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 ."
+],
+[
+"watch",
+"sil katla ardından çiz ileri",
+"R4 R4 R4 D9 S5 ."
+],
+[
+"watch",
+"ölç geri ikile önce çiz ikile",
+"S5 S5 Z8 P3 Z8 P3 ."
+],
+[
+"watch",
+"sil ileri ardından sil geri",
+"D9 R4 Z8 R4 ."
+],
+[
+"watch",
+"çiz geri önce ölç katla",
+"P3 P3 P3 Z8 S5 ."
+],
+[
+"watch",
+"tara sarmal geri ikile ardından çiz ileri katla",
+"Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 Z8 V7 D9 S5 D9 S5 D9 S5 ."
+],
+[
+"watch",
+"sil geri önce sil ileri katla",
+"D9 R4 D9 R4 D9 R4 Z8 R4 ."
+]
+],
+"mind": "fresh",
+"name": "compose",
+"switches": {
+"told_apart": true,
+"wholes": true
+},
+"variant": "speaking",
+"window": 13
+},
+{
+"ask": [
+{
+"keys": [
+"çinko paslanır"
+],
+"mode": "exact",
+"not": [],
+"q": "çinko ne yapar ?",
+"tag": "recall"
+},
+{
+"keys": [
+"bakır paslanır"
+],
+"mode": "exact",
+"not": [],
+"q": "bakır ne yapar ?",
+"tag": "recall"
+},
+{
+"keys": [
+"kalay paslanır"
+],
+"mode": "exact",
+"not": [],
+"q": "kalay ne yapar ?",
+"tag": "deduction: a member never asked"
+},
+{
+"keys": [
+"nikel paslanır"
+],
+"mode": "exact",
+"not": [],
+"q": "nikel ne yapar ?",
+"tag": "deduction: a member never asked"
+},
+{
+"keys": [
+"papatya açar"
+],
+"mode": "exact",
+"not": [],
+"q": "papatya ne yapar ?",
+"tag": "recall"
+},
+{
+"keys": [
+"lale açar"
+],
+"mode": "exact",
+"not": [],
+"q": "lale ne yapar ?",
+"tag": "recall"
+},
+{
+"keys": [
+"gül açar"
+],
+"mode": "exact",
+"not": [],
+"q": "gül ne yapar ?",
+"tag": "deduction: a member never asked"
+},
+{
+"keys": [
+"zambak açar"
+],
+"mode": "exact",
+"not": [],
+"q": "zambak ne yapar ?",
+"tag": "deduction: a member never asked"
+},
+{
+"keys": [
+"menekşe açar"
+],
+"mode": "exact",
+"not": [],
+"q": "menekşe ne yapar ?",
+"tag": "deduction: a member never asked"
+},
+{
+"keys": [
+"tramvay ilerler"
+],
+"mode": "exact",
+"not": [],
+"q": "tramvay ne yapar ?",
+"tag": "recall"
+},
+{
+"keys": [
+"vapur ilerler"
+],
+"mode": "exact",
+"not": [],
+"q": "vapur ne yapar ?",
+"tag": "recall"
+},
+{
+"keys": [
+"kamyon ilerler"
+],
+"mode": "exact",
+"not": [],
+"q": "kamyon ne yapar ?",
+"tag": "deduction: a member never asked"
+},
+{
+"keys": [
+"bisiklet ilerler"
+],
+"mode": "exact",
+"not": [],
+"q": "bisiklet ne yapar ?",
+"tag": "deduction: a member never asked"
+},
+{
+"keys": [
+"otobüs ilerler"
+],
+"mode": "exact",
+"not": [],
+"q": "otobüs ne yapar ?",
+"tag": "deduction: a member never asked"
+},
+{
+"keys": [
+"vega parlar"
+],
+"mode": "exact",
+"not": [],
+"q": "vega ne yapar ?",
+"tag": "recall"
+},
+{
+"keys": [
+"antares parlar"
+],
+"mode": "exact",
+"not": [],
+"q": "antares ne yapar ?",
+"tag": "recall"
+},
+{
+"keys": [
+"kapella parlar"
+],
+"mode": "exact",
+"not": [],
+"q": "kapella ne yapar ?",
+"tag": "deduction: a member never asked"
+},
+{
+"keys": [
+"rigel parlar"
+],
+"mode": "exact",
+"not": [],
+"q": "rigel ne yapar ?",
+"tag": "deduction: a member never asked"
+},
+{
+"keys": [
+"sirius parlar"
+],
+"mode": "exact",
+"not": [],
+"q": "sirius ne yapar ?",
+"tag": "deduction: a member never asked"
+},
+{
+"keys": [
+"elma olgunlaşır"
+],
+"mode": "exact",
+"not": [],
+"q": "elma ne yapar ?",
+"tag": "deduction: no member of its class ever asked"
+},
+{
+"keys": [
+"armut olgunlaşır"
+],
+"mode": "exact",
+"not": [],
+"q": "armut ne yapar ?",
+"tag": "deduction: no member of its class ever asked"
+},
+{
+"keys": [
+"kiraz olgunlaşır"
+],
+"mode": "exact",
+"not": [],
+"q": "kiraz ne yapar ?",
+"tag": "deduction: no member of its class ever asked"
+},
+{
+"keys": [
+"şeftali olgunlaşır"
+],
+"mode": "exact",
+"not": [],
+"q": "şeftali ne yapar ?",
+"tag": "deduction: no member of its class ever asked"
+},
+{
+"keys": [
+"incir olgunlaşır"
+],
+"mode": "exact",
+"not": [],
+"q": "incir ne yapar ?",
+"tag": "deduction: no member of its class ever asked"
+},
+{
+"keys": [
+"krom olgunlaşır"
+],
+"mode": "exact",
+"not": [
+"paslanır"
+],
+"q": "krom ne yapar ?",
+"tag": "the exception"
+},
+{
+"keys": [],
+"mode": "silent",
+"not": [],
+"q": "masa ne yapar ?",
+"tag": "control: nothing was told of it"
+},
+{
+"keys": [],
+"mode": "silent",
+"not": [],
+"q": "deniz ne yapar ?",
+"tag": "control: nothing was told of it"
+}
+],
+"life": [
+[
+"tell",
+"meyveler olgunlaşır ."
+],
+[
+"tell",
+"bakır bir metaldir ."
+],
+[
+"tell",
+"otobüs bir taşıttır ."
+],
+[
+"watch",
+"vapur ne yapar ?",
+"vapur ilerler ."
+],
+[
+"tell",
+"lale bir çiçektir ."
+],
+[
+"tell",
+"krom olgunlaşır ."
+],
+[
+"tell",
+"menekşe bir çiçektir ."
+],
+[
+"watch",
+"tramvay ne yapar ?",
+"tramvay ilerler ."
+],
+[
+"tell",
+"yıldızlar parlar ."
+],
+[
+"tell",
+"armut bir meyvedir ."
+],
+[
+"tell",
+"çinko bir metaldir ."
+],
+[
+"watch",
+"bakır ne yapar ?",
+"bakır paslanır ."
+],
+[
+"tell",
+"krom bir metaldir ."
+],
+[
+"tell",
+"elma bir meyvedir ."
+],
+[
+"tell",
+"gül bir çiçektir ."
+],
+[
+"watch",
+"vega ne yapar ?",
+"vega parlar ."
+],
+[
+"tell",
+"yıldızlar parlar ."
+],
+[
+"tell",
+"incir bir meyvedir ."
+],
+[
+"tell",
+"vapur bir taşıttır ."
+],
+[
+"watch",
+"lale ne yapar ?",
+"lale açar ."
+],
+[
+"tell",
+"çiçekler açar ."
+],
+[
+"tell",
+"papatya bir çiçektir ."
+],
+[
+"tell",
+"çiçekler açar ."
+],
+[
+"watch",
+"antares ne yapar ?",
+"antares parlar ."
+],
+[
+"tell",
+"meyveler olgunlaşır ."
+],
+[
+"tell",
+"bisiklet bir taşıttır ."
+],
+[
+"tell",
+"zambak bir çiçektir ."
+],
+[
+"watch",
+"papatya ne yapar ?",
+"papatya açar ."
+],
+[
+"tell",
+"metaller paslanır ."
+],
+[
+"tell",
+"tramvay bir taşıttır ."
+],
+[
+"tell",
+"kalay bir metaldir ."
+],
+[
+"watch",
+"çinko ne yapar ?",
+"çinko paslanır ."
+],
+[
+"tell",
+"kapella bir yıldızdır ."
+],
+[
+"tell",
+"taşıtlar ilerler ."
+],
+[
+"tell",
+"kamyon bir taşıttır ."
+],
+[
+"tell",
+"sirius bir yıldızdır ."
+],
+[
+"tell",
+"şeftali bir meyvedir ."
+],
+[
+"tell",
+"nikel bir metaldir ."
+],
+[
+"tell",
+"rigel bir yıldızdır ."
+],
+[
+"tell",
+"antares bir yıldızdır ."
+],
+[
+"tell",
+"vega bir yıldızdır ."
+],
+[
+"tell",
+"kiraz bir meyvedir ."
+],
+[
+"tell",
+"taşıtlar ilerler ."
+],
+[
+"tell",
+"metaller paslanır ."
+],
+[
+"tell",
+"taşıtlar ilerler ."
+],
+[
+"tell",
+"şeftali bir meyvedir ."
+],
+[
+"tell",
+"krom olgunlaşır ."
+],
+[
+"watch",
+"çinko ne yapar ?",
+"çinko paslanır ."
+],
+[
+"tell",
+"papatya bir çiçektir ."
+],
+[
+"tell",
+"bisiklet bir taşıttır ."
+],
+[
+"tell",
+"vapur bir taşıttır ."
+],
+[
+"watch",
+"antares ne yapar ?",
+"antares parlar ."
+],
+[
+"tell",
+"krom bir metaldir ."
+],
+[
+"tell",
+"çiçekler açar ."
+],
+[
+"tell",
+"metaller paslanır ."
+],
+[
+"watch",
+"papatya ne yapar ?",
+"papatya açar ."
+],
+[
+"tell",
+"bakır bir metaldir ."
+],
+[
+"tell",
+"kamyon bir taşıttır ."
+],
+[
+"tell",
+"armut bir meyvedir ."
+],
+[
+"watch",
+"vapur ne yapar ?",
+"vapur ilerler ."
+],
+[
+"tell",
+"kiraz bir meyvedir ."
+],
+[
+"tell",
+"yıldızlar parlar ."
+],
+[
+"tell",
+"meyveler olgunlaşır ."
+],
+[
+"watch",
+"lale ne yapar ?",
+"lale açar ."
+],
+[
+"tell",
+"sirius bir yıldızdır ."
+],
+[
+"tell",
+"rigel bir yıldızdır ."
+],
+[
+"tell",
+"gül bir çiçektir ."
+],
+[
+"watch",
+"vega ne yapar ?",
+"vega parlar ."
+],
+[
+"tell",
+"tramvay bir taşıttır ."
+],
+[
+"tell",
+"kapella bir yıldızdır ."
+],
+[
+"tell",
+"vega bir yıldızdır ."
+],
+[
+"watch",
+"tramvay ne yapar ?",
+"tramvay ilerler ."
+],
+[
+"tell",
+"elma bir meyvedir ."
+],
+[
+"tell",
+"taşıtlar ilerler ."
+],
+[
+"tell",
+"nikel bir metaldir ."
+],
+[
+"watch",
+"bakır ne yapar ?",
+"bakır paslanır ."
+],
+[
+"tell",
+"menekşe bir çiçektir ."
+],
+[
+"tell",
+"lale bir çiçektir ."
+],
+[
+"tell",
+"meyveler olgunlaşır ."
+],
+[
+"tell",
+"zambak bir çiçektir ."
+],
+[
+"tell",
+"çiçekler açar ."
+],
+[
+"tell",
+"otobüs bir taşıttır ."
+],
+[
+"tell",
+"kalay bir metaldir ."
+],
+[
+"tell",
+"incir bir meyvedir ."
+],
+[
+"tell",
+"metaller paslanır ."
+],
+[
+"tell",
+"yıldızlar parlar ."
+],
+[
+"tell",
+"antares bir yıldızdır ."
+],
+[
+"tell",
+"çinko bir metaldir ."
+]
+],
+"mind": "fresh",
+"name": "deduce",
+"variant": "full"
+},
+{
+"ask": [
+{
+"keys": [
+"terlik rafta"
+],
+"mode": "exact",
+"not": [],
+"q": "terlik nerede ?",
+"tag": "unchanged"
+},
+{
+"keys": [
+"kibrit kutuda"
+],
+"mode": "exact",
+"not": [
+"dolapta"
+],
+"q": "kibrit nerede ?",
+"tag": "changed once"
+},
+{
+"keys": [
+"kitap kutuda"
+],
+"mode": "exact",
+"not": [
+"sepette"
+],
+"q": "kitap nerede ?",
+"tag": "changed after three"
+},
+{
+"keys": [
+"cüzdan rafta"
+],
+"mode": "exact",
+"not": [
+"dolapta"
+],
+"q": "cüzdan nerede ?",
+"tag": "changed twice after three"
+},
+{
+"keys": [
+"çanta kutuda"
+],
+"mode": "exact",
+"not": [
+"masada"
+],
+"q": "çanta nerede ?",
+"tag": "changed back"
+},
+{
+"keys": [
+"kalem kutuda"
+],
+"mode": "exact",
+"not": [],
+"q": "kalem nerede ?",
+"tag": "unchanged"
+},
+{
+"keys": [
+"makas dolapta"
+],
+"mode": "exact",
+"not": [
+"sepette"
+],
+"q": "makas nerede ?",
+"tag": "changed once"
+},
+{
+"keys": [
+"oyuncak masada"
+],
+"mode": "exact",
+"not": [
+"sepette"
+],
+"q": "oyuncak nerede ?",
+"tag": "changed after three"
+},
+{
+"keys": [
+"bardak sepette"
+],
+"mode": "exact",
+"not": [
+"kutuda"
+],
+"q": "bardak nerede ?",
+"tag": "changed twice after three"
+},
+{
+"keys": [
+"bilet rafta"
+],
+"mode": "exact",
+"not": [
+"masada"
+],
+"q": "bilet nerede ?",
+"tag": "changed back"
+}
+],
+"life": [
+[
+"tell",
+"kibrit dolapta ."
+],
+[
+"tell",
+"harita çekmecede ."
+],
+[
+"tell",
+"kalem kutuda ."
+],
+[
+"tell",
+"ilaç kutuda ."
+],
+[
+"tell",
+"terlik rafta ."
+],
+[
+"tell",
+"çekiç rafta ."
+],
+[
+"tell",
+"gözlük kutuda ."
+],
+[
+"tell",
+"oyuncak sepette ."
+],
+[
+"tell",
+"kibrit kutuda ."
+],
+[
+"watch",
+"harita nerede ?",
+"harita çekmecede ."
+],
+[
+"tell",
+"bardak kutuda ."
+],
+[
+"tell",
+"bilet rafta ."
+],
+[
+"tell",
+"bilet masada ."
+],
+[
+"tell",
+"cüzdan dolapta ."
+],
+[
+"tell",
+"oyuncak sepette ."
+],
+[
+"watch",
+"gözlük nerede ?",
+"gözlük kutuda ."
+],
+[
+"tell",
+"harita kutuda ."
+],
+[
+"tell",
+"bilet rafta ."
+],
+[
+"tell",
+"cüzdan dolapta ."
+],
+[
+"watch",
+"ilaç nerede ?",
+"ilaç kutuda ."
+],
+[
+"tell",
+"saat kutuda ."
+],
+[
+"tell",
+"ilaç sepette ."
+],
+[
+"tell",
+"makas sepette ."
+],
+[
+"tell",
+"oyuncak sepette ."
+],
+[
+"tell",
+"cüzdan dolapta ."
+],
+[
+"tell",
+"kitap sepette ."
+],
+[
+"watch",
+"harita nerede ?",
+"harita kutuda ."
+],
+[
+"tell",
+"mum sepette ."
+],
+[
+"tell",
+"harita dolapta ."
+],
+[
+"tell",
+"anahtar çekmecede ."
+],
+[
+"tell",
+"gözlük rafta ."
+],
+[
+"watch",
+"gözlük nerede ?",
+"gözlük rafta ."
+],
+[
+"watch",
+"saat nerede ?",
+"saat kutuda ."
+],
+[
+"watch",
+"çekiç nerede ?",
+"çekiç rafta ."
+],
+[
+"tell",
+"cüzdan rafta ."
+],
+[
+"watch",
+"anahtar nerede ?",
+"anahtar çekmecede ."
+],
+[
+"watch",
+"ilaç nerede ?",
+"ilaç sepette ."
+],
+[
+"tell",
+"kitap sepette ."
+],
+[
+"tell",
+"cüzdan rafta ."
+],
+[
+"tell",
+"ilaç çekmecede ."
+],
+[
+"tell",
+"şemsiye kutuda ."
+],
+[
+"tell",
+"oyuncak masada ."
+],
+[
+"tell",
+"bardak kutuda ."
+],
+[
+"watch",
+"ilaç nerede ?",
+"ilaç çekmecede ."
+],
+[
+"tell",
+"saat çekmecede ."
+],
+[
+"tell",
+"makas dolapta ."
+],
+[
+"tell",
+"gözlük çekmecede ."
+],
+[
+"tell",
+"çekiç masada ."
+],
+[
+"tell",
+"kitap sepette ."
+],
+[
+"watch",
+"çekiç nerede ?",
+"çekiç masada ."
+],
+[
+"tell",
+"top çekmecede ."
+],
+[
+"tell",
+"çanta kutuda ."
+],
+[
+"tell",
+"anahtar kutuda ."
+],
+[
+"watch",
+"top nerede ?",
+"top çekmecede ."
+],
+[
+"tell",
+"top masada ."
+],
+[
+"tell",
+"mektup sepette ."
+],
+[
+"tell",
+"çekiç sepette ."
+],
+[
+"watch",
+"mektup nerede ?",
+"mektup sepette ."
+],
+[
+"watch",
+"saat nerede ?",
+"saat çekmecede ."
+],
+[
+"tell",
+"çanta masada ."
+],
+[
+"tell",
+"saat masada ."
+],
+[
+"watch",
+"saat nerede ?",
+"saat masada ."
+],
+[
+"watch",
+"gözlük nerede ?",
+"gözlük çekmecede ."
+],
+[
+"tell",
+"kitap kutuda ."
+],
+[
+"tell",
+"mektup çekmecede ."
+],
+[
+"tell",
+"çanta kutuda ."
+],
+[
+"watch",
+"çekiç nerede ?",
+"çekiç sepette ."
+],
+[
+"tell",
+"bardak kutuda ."
+],
+[
+"watch",
+"mum nerede ?",
+"mum sepette ."
+],
+[
+"watch",
+"mektup nerede ?",
+"mektup çekmecede ."
+],
+[
+"watch",
+"şemsiye nerede ?",
+"şemsiye kutuda ."
+],
+[
+"watch",
+"harita nerede ?",
+"harita dolapta ."
+],
+[
+"tell",
+"mum kutuda ."
+],
+[
+"tell",
+"mektup rafta ."
+],
+[
+"watch",
+"anahtar nerede ?",
+"anahtar kutuda ."
+],
+[
+"watch",
+"top nerede ?",
+"top masada ."
+],
+[
+"watch",
+"mektup nerede ?",
+"mektup rafta ."
+],
+[
+"tell",
+"bardak sepette ."
+],
+[
+"tell",
+"top dolapta ."
+],
+[
+"watch",
+"mum nerede ?",
+"mum kutuda ."
+],
+[
+"watch",
+"top nerede ?",
+"top dolapta ."
+],
+[
+"tell",
+"bardak sepette ."
+],
+[
+"tell",
+"mum kutuda ."
+],
+[
+"tell",
+"şemsiye rafta ."
+],
+[
+"watch",
+"şemsiye nerede ?",
+"şemsiye rafta ."
+],
+[
+"tell",
+"şemsiye kutuda ."
+],
+[
+"watch",
+"şemsiye nerede ?",
+"şemsiye kutuda ."
+],
+[
+"tell",
+"anahtar kutuda ."
+],
+[
+"watch",
+"anahtar nerede ?",
+"anahtar kutuda ."
+],
+[
+"watch",
+"mum nerede ?",
+"mum kutuda ."
+]
+],
+"mind": "fresh",
+"name": "change",
+"variant": "speaking"
+},
+{
+"ask": [
+{
+"keys": [
+"yükseklik * ısı"
+],
+"mode": "exact",
+"not": [],
+"q": "yükseklik ile ısı çarp",
+"tag": "a new pair of lived fillers"
+},
+{
+"keys": [
+"boy * süre"
+],
+"mode": "exact",
+"not": [],
+"q": "boy ile süre çarp",
+"tag": "a new pair of lived fillers"
+},
+{
+"keys": [
+"derinlik * ısı"
+],
+"mode": "exact",
+"not": [],
+"q": "derinlik ile ısı çarp",
+"tag": "a new pair of lived fillers"
+},
+{
+"keys": [
+"kütle * yükseklik"
+],
+"mode": "exact",
+"not": [],
+"q": "kütle ile yükseklik çarp",
+"tag": "a new pair of lived fillers"
+},
+{
+"keys": [
+"derinlik * hız"
+],
+"mode": "exact",
+"not": [],
+"q": "derinlik ile hız çarp",
+"tag": "a filler lived in another frame"
+},
+{
+"keys": [
+"hacim * kütle"
+],
+"mode": "exact",
+"not": [],
+"q": "hacim ile kütle çarp",
+"tag": "a filler lived in another frame"
+},
+{
+"keys": [
+"boy * hacim"
+],
+"mode": "exact",
+"not": [],
+"q": "boy ile hacim çarp",
+"tag": "a filler lived in another frame"
+},
+{
+"keys": [
+"yükseklik * sıcaklık"
+],
+"mode": "exact",
+"not": [],
+"q": "yükseklik ile sıcaklık çarp",
+"tag": "a word never lived"
+},
+{
+"keys": [
+"ağırlık * boy"
+],
+"mode": "exact",
+"not": [],
+"q": "ağırlık ile boy çarp",
+"tag": "a word never lived"
+},
+{
+"keys": [
+"enerji * kütle"
+],
+"mode": "exact",
+"not": [],
+"q": "enerji ile kütle çarp",
+"tag": "a word never lived"
+},
+{
+"keys": [
+"göster ( süre )"
+],
+"mode": "exact",
+"not": [],
+"q": "süre değerini göster",
+"tag": "a filler lived in another frame"
+},
+{
+"keys": [
+"göster ( derinlik )"
+],
+"mode": "exact",
+"not": [],
+"q": "derinlik değerini göster",
+"tag": "a filler lived in another frame"
+},
+{
+"keys": [
+"göster ( yükseklik )"
+],
+"mode": "exact",
+"not": [],
+"q": "yükseklik değerini göster",
+"tag": "a filler lived in another frame"
+},
+{
+"keys": [
+"göster ( sıcaklık )"
+],
+"mode": "exact",
+"not": [],
+"q": "sıcaklık değerini göster",
+"tag": "a word never lived"
+},
+{
+"keys": [
+"göster ( ağırlık )"
+],
+"mode": "exact",
+"not": [],
+"q": "ağırlık değerini göster",
+"tag": "a word never lived"
+},
+{
+"keys": [
+"göster ( enerji )"
+],
+"mode": "exact",
+"not": [],
+"q": "enerji değerini göster",
+"tag": "a word never lived"
+},
+{
+"keys": [
+"tekrar 12 :"
+],
+"mode": "exact",
+"not": [],
+"q": "12 kere dön",
+"tag": "a word never lived"
+},
+{
+"keys": [
+"tekrar 20 :"
+],
+"mode": "exact",
+"not": [],
+"q": "20 kere dön",
+"tag": "a word never lived"
+},
+{
+"keys": [
+"tekrar 2 :"
+],
+"mode": "exact",
+"not": [],
+"q": "2 kere dön",
+"tag": "a word never lived"
+}
+],
+"life": [
+[
+"watch",
+"4 kere dön",
+"tekrar 4 :"
+],
+[
+"watch",
+"kütle ile ısı çarp",
+"kütle * ısı ."
+],
+[
+"watch",
+"hız değerini göster",
+"göster ( hız ) ."
+],
+[
+"watch",
+"alan değerini göster",
+"göster ( alan ) ."
+],
+[
+"watch",
+"boy ile kütle çarp",
+"boy * kütle ."
+],
+[
+"watch",
+"9 kere dön",
+"tekrar 9 :"
+],
+[
+"watch",
+"yükseklik ile süre çarp",
+"yükseklik * süre ."
+],
+[
+"watch",
+"6 kere dön",
+"tekrar 6 :"
+],
+[
+"watch",
+"25 kere dön",
+"tekrar 25 :"
+],
+[
+"watch",
+"hacim değerini göster",
+"göster ( hacim ) ."
+],
+[
+"watch",
+"basınç değerini göster",
+"göster ( basınç ) ."
+],
+[
+"watch",
+"en değerini göster",
+"göster ( en ) ."
+],
+[
+"watch",
+"süre ile derinlik çarp",
+"süre * derinlik ."
+],
+[
+"watch",
+"ısı ile yükseklik çarp",
+"ısı * yükseklik ."
+],
+[
+"watch",
+"8 kere dön",
+"tekrar 8 :"
+],
+[
+"watch",
+"kütle ile boy çarp",
+"kütle * boy ."
+],
+[
+"watch",
+"derinlik ile boy çarp",
+"derinlik * boy ."
+],
+[
+"watch",
+"boy ile ısı çarp",
+"boy * ısı ."
+],
+[
+"watch",
+"boy ile ısı çarp",
+"boy * ısı ."
+],
+[
+"watch",
+"süre ile derinlik çarp",
+"süre * derinlik ."
+],
+[
+"watch",
+"8 kere dön",
+"tekrar 8 :"
+],
+[
+"watch",
+"hız değerini göster",
+"göster ( hız ) ."
+],
+[
+"watch",
+"6 kere dön",
+"tekrar 6 :"
+],
+[
+"watch",
+"derinlik ile boy çarp",
+"derinlik * boy ."
+],
+[
+"watch",
+"boy ile kütle çarp",
+"boy * kütle ."
+],
+[
+"watch",
+"yükseklik ile süre çarp",
+"yükseklik * süre ."
+],
+[
+"watch",
+"kütle ile boy çarp",
+"kütle * boy ."
+],
+[
+"watch",
+"hacim değerini göster",
+"göster ( hacim ) ."
+],
+[
+"watch",
+"9 kere dön",
+"tekrar 9 :"
+],
+[
+"watch",
+"en değerini göster",
+"göster ( en ) ."
+],
+[
+"watch",
+"alan değerini göster",
+"göster ( alan ) ."
+],
+[
+"watch",
+"25 kere dön",
+"tekrar 25 :"
+],
+[
+"watch",
+"4 kere dön",
+"tekrar 4 :"
+],
+[
+"watch",
+"ısı ile yükseklik çarp",
+"ısı * yükseklik ."
+],
+[
+"watch",
+"kütle ile ısı çarp",
+"kütle * ısı ."
+],
+[
+"watch",
+"basınç değerini göster",
+"göster ( basınç ) ."
+]
+],
+"mind": "fresh",
+"name": "substitute",
+"variant": "full"
+},
+{
+"ask": [
+{
+"keys": [
+"perşembe"
+],
+"mode": "exact",
+"not": [],
+"q": "çarşamba den sonra ne gelir ?",
+"tag": "recall"
+},
+{
+"keys": [
+"çarşamba"
+],
+"mode": "exact",
+"not": [],
+"q": "salı den sonra ne gelir ?",
+"tag": "recall"
+},
+{
+"keys": [
+"cuma"
+],
+"mode": "exact",
+"not": [],
+"q": "perşembe den sonra ne gelir ?",
+"tag": "recall"
+},
+{
+"keys": [
+"pazar"
+],
+"mode": "exact",
+"not": [],
+"q": "cumartesi den sonra ne gelir ?",
+"tag": "relation: what follows"
+},
+{
+"keys": [
+"cumartesi"
+],
+"mode": "exact",
+"not": [],
+"q": "cuma den sonra ne gelir ?",
+"tag": "relation: what follows"
+},
+{
+"keys": [
+"salı"
+],
+"mode": "exact",
+"not": [],
+"q": "pazartesi den sonra ne gelir ?",
+"tag": "relation: what follows"
+},
+{
+"keys": [
+"haziran"
+],
+"mode": "exact",
+"not": [],
+"q": "mayıs ayından sonraki ay hangisi ?",
+"tag": "recall"
+},
+{
+"keys": [
+"mayıs"
+],
+"mode": "exact",
+"not": [],
+"q": "nisan ayından sonraki ay hangisi ?",
+"tag": "recall"
+},
+{
+"keys": [
+"eylül"
+],
+"mode": "exact",
+"not": [],
+"q": "ağustos ayından sonraki ay hangisi ?",
+"tag": "recall"
+},
+{
+"keys": [
+"mart"
+],
+"mode": "exact",
+"not": [],
+"q": "şubat ayından sonraki ay hangisi ?",
+"tag": "recall"
+},
+{
+"keys": [
+"kasım"
+],
+"mode": "exact",
+"not": [],
+"q": "ekim ayından sonraki ay hangisi ?",
+"tag": "recall"
+},
+{
+"keys": [
+"nisan"
+],
+"mode": "exact",
+"not": [],
+"q": "mart ayından sonraki ay hangisi ?",
+"tag": "relation: what follows"
+},
+{
+"keys": [
+"ağustos"
+],
+"mode": "exact",
+"not": [],
+"q": "temmuz ayından sonraki ay hangisi ?",
+"tag": "relation: what follows"
+},
+{
+"keys": [
+"ekim"
+],
+"mode": "exact",
+"not": [],
+"q": "eylül ayından sonraki ay hangisi ?",
+"tag": "relation: what follows"
+},
+{
+"keys": [
+"aralık"
+],
+"mode": "exact",
+"not": [],
+"q": "kasım ayından sonraki ay hangisi ?",
+"tag": "relation: what follows"
+},
+{
+"keys": [
+"şubat"
+],
+"mode": "exact",
+"not": [],
+"q": "ocak ayından sonraki ay hangisi ?",
+"tag": "relation: what follows"
+},
+{
+"keys": [
+"temmuz"
+],
+"mode": "exact",
+"not": [],
+"q": "haziran ayından sonraki ay hangisi ?",
+"tag": "relation: what follows"
+},
+{
+"keys": [
+"pazar"
+],
+"mode": "exact",
+"not": [],
+"q": "cuma den iki gün sonrası hangi gün ?",
+"tag": "recall"
+},
+{
+"keys": [
+"perşembe"
+],
+"mode": "exact",
+"not": [],
+"q": "salı den iki gün sonrası hangi gün ?",
+"tag": "recall"
+},
+{
+"keys": [
+"cuma"
+],
+"mode": "exact",
+"not": [],
+"q": "çarşamba den iki gün sonrası hangi gün ?",
+"tag": "recall"
+},
+{
+"keys": [
+"cumartesi"
+],
+"mode": "exact",
+"not": [],
+"q": "perşembe den iki gün sonrası hangi gün ?",
+"tag": "relation: two steps on"
+},
+{
+"keys": [
+"çarşamba"
+],
+"mode": "exact",
+"not": [],
+"q": "pazartesi den iki gün sonrası hangi gün ?",
+"tag": "relation: two steps on"
+}
+],
+"life": [
+[
+"watch",
+"ağustos ayından sonraki ay hangisi ?",
+"eylül ."
+],
+[
+"watch",
+"salı den iki gün sonrası hangi gün ?",
+"perşembe ."
+],
+[
+"watch",
+"çarşamba den iki gün sonrası hangi gün ?",
+"cuma ."
+],
+[
+"watch",
+"ekim ayından sonraki ay hangisi ?",
+"kasım ."
+],
+[
+"watch",
+"mayıs ayından sonraki ay hangisi ?",
+"haziran ."
+],
+[
+"watch",
+"salı den sonra ne gelir ?",
+"çarşamba ."
+],
+[
+"watch",
+"nisan ayından sonraki ay hangisi ?",
+"mayıs ."
+],
+[
+"watch",
+"nisan ayından sonraki ay hangisi ?",
+"mayıs ."
+],
+[
+"watch",
+"çarşamba den sonra ne gelir ?",
+"perşembe ."
+],
+[
+"watch",
+"çarşamba den iki gün sonrası hangi gün ?",
+"cuma ."
+],
+[
+"tell",
+"pazartesi salı çarşamba perşembe cuma cumartesi pazar ."
+],
+[
+"watch",
+"ağustos ayından sonraki ay hangisi ?",
+"eylül ."
+],
+[
+"tell",
+"ocak şubat mart nisan mayıs haziran temmuz ağustos eylül ekim kasım aralık ."
+],
+[
+"watch",
+"cuma den iki gün sonrası hangi gün ?",
+"pazar ."
+],
+[
+"tell",
+"pazartesi salı çarşamba perşembe cuma cumartesi pazar ."
+],
+[
+"watch",
+"şubat ayından sonraki ay hangisi ?",
+"mart ."
+],
+[
+"watch",
+"mayıs ayından sonraki ay hangisi ?",
+"haziran ."
+],
+[
+"tell",
+"ocak şubat mart nisan mayıs haziran temmuz ağustos eylül ekim kasım aralık ."
+],
+[
+"watch",
+"salı den sonra ne gelir ?",
+"çarşamba ."
+],
+[
+"watch",
+"salı den iki gün sonrası hangi gün ?",
+"perşembe ."
+],
+[
+"watch",
+"çarşamba den sonra ne gelir ?",
+"perşembe ."
+],
+[
+"watch",
+"perşembe den sonra ne gelir ?",
+"cuma ."
+],
+[
+"tell",
+"pazartesi salı çarşamba perşembe cuma cumartesi pazar ."
+],
+[
+"tell",
+"ocak şubat mart nisan mayıs haziran temmuz ağustos eylül ekim kasım aralık ."
+],
+[
+"watch",
+"cuma den iki gün sonrası hangi gün ?",
+"pazar ."
+],
+[
+"watch",
+"ekim ayından sonraki ay hangisi ?",
+"kasım ."
+],
+[
+"watch",
+"şubat ayından sonraki ay hangisi ?",
+"mart ."
+],
+[
+"watch",
+"perşembe den sonra ne gelir ?",
+"cuma ."
+]
+],
+"mind": "fresh",
+"name": "sequence",
+"variant": "full"
+},
+{
+"ask": [
+{
+"keys": [
+"kova pembe"
+],
+"mode": "exact",
+"not": [],
+"q": "kova hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"sandalye turuncu"
+],
+"mode": "exact",
+"not": [],
+"q": "sandalye hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"yelken turuncu"
+],
+"mode": "exact",
+"not": [],
+"q": "yelken hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"çit beyaz"
+],
+"mode": "exact",
+"not": [],
+"q": "çit hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"halı gri"
+],
+"mode": "exact",
+"not": [],
+"q": "halı hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"süpürge pembe"
+],
+"mode": "exact",
+"not": [],
+"q": "süpürge hangi renk ?",
+"tag": "told once, never asked"
+},
+{
+"keys": [
+"havlu sarı"
+],
+"mode": "exact",
+"not": [],
+"q": "havlu hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"perde siyah"
+],
+"mode": "exact",
+"not": [],
+"q": "perde hangi renk ?",
+"tag": "told once, never asked"
+},
+{
+"keys": [
+"şapka gri"
+],
+"mode": "exact",
+"not": [],
+"q": "şapka hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"atkı kırmızı"
+],
+"mode": "exact",
+"not": [],
+"q": "atkı hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"çatal pembe"
+],
+"mode": "exact",
+"not": [],
+"q": "çatal hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"eldiven gri"
+],
+"mode": "exact",
+"not": [],
+"q": "eldiven hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"lamba siyah"
+],
+"mode": "exact",
+"not": [],
+"q": "lamba hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"tencere kırmızı"
+],
+"mode": "exact",
+"not": [],
+"q": "tencere hangi renk ?",
+"tag": "told once, never asked"
+},
+{
+"keys": [
+"battaniye gri"
+],
+"mode": "exact",
+"not": [],
+"q": "battaniye hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"duvar sarı"
+],
+"mode": "exact",
+"not": [],
+"q": "duvar hangi renk ?",
+"tag": "told once, never asked"
+},
+{
+"keys": [
+"tekne yeşil"
+],
+"mode": "exact",
+"not": [],
+"q": "tekne hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"koltuk beyaz"
+],
+"mode": "exact",
+"not": [],
+"q": "koltuk hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"fincan siyah"
+],
+"mode": "exact",
+"not": [],
+"q": "fincan hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"merdiven mavi"
+],
+"mode": "exact",
+"not": [],
+"q": "merdiven hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"kazak beyaz"
+],
+"mode": "exact",
+"not": [],
+"q": "kazak hangi renk ?",
+"tag": "told once, never asked"
+},
+{
+"keys": [
+"ayna gri"
+],
+"mode": "exact",
+"not": [],
+"q": "ayna hangi renk ?",
+"tag": "told once, never asked"
+},
+{
+"keys": [
+"kule yeşil"
+],
+"mode": "exact",
+"not": [],
+"q": "kule hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"kaşık gri"
+],
+"mode": "exact",
+"not": [],
+"q": "kaşık hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"çorap yeşil"
+],
+"mode": "exact",
+"not": [],
+"q": "çorap hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"çatı turuncu"
+],
+"mode": "exact",
+"not": [],
+"q": "çatı hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"kulübe gri"
+],
+"mode": "exact",
+"not": [],
+"q": "kulübe hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"pencere sarı"
+],
+"mode": "exact",
+"not": [],
+"q": "pencere hangi renk ?",
+"tag": "told once, never asked"
+},
+{
+"keys": [
+"köprü beyaz"
+],
+"mode": "exact",
+"not": [],
+"q": "köprü hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"sürahi yeşil"
+],
+"mode": "exact",
+"not": [],
+"q": "sürahi hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"tarak mor"
+],
+"mode": "exact",
+"not": [],
+"q": "tarak hangi renk ?",
+"tag": "told once, never asked"
+},
+{
+"keys": [
+"kapı turuncu"
+],
+"mode": "exact",
+"not": [],
+"q": "kapı hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"kemer beyaz"
+],
+"mode": "exact",
+"not": [],
+"q": "kemer hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"bahçe kırmızı"
+],
+"mode": "exact",
+"not": [],
+"q": "bahçe hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"vazo kırmızı"
+],
+"mode": "exact",
+"not": [],
+"q": "vazo hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"tabak sarı"
+],
+"mode": "exact",
+"not": [],
+"q": "tabak hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"yastık gri"
+],
+"mode": "exact",
+"not": [],
+"q": "yastık hangi renk ?",
+"tag": "told once, never asked"
+},
+{
+"keys": [
+"fırça beyaz"
+],
+"mode": "exact",
+"not": [],
+"q": "fırça hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"sabun sarı"
+],
+"mode": "exact",
+"not": [],
+"q": "sabun hangi renk ?",
+"tag": "watched once"
+},
+{
+"keys": [
+"çadır kırmızı"
+],
+"mode": "exact",
+"not": [],
+"q": "çadır hangi renk ?",
+"tag": "told once, never asked"
+}
+],
+"life": [
+[
+"tell",
+"çadır kırmızı ."
+],
+[
+"watch",
+"kapı hangi renk ?",
+"kapı turuncu ."
+],
+[
+"watch",
+"atkı hangi renk ?",
+"atkı kırmızı ."
+],
+[
+"watch",
+"fincan hangi renk ?",
+"fincan siyah ."
+],
+[
+"watch",
+"eldiven hangi renk ?",
+"eldiven gri ."
+],
+[
+"watch",
+"battaniye hangi renk ?",
+"battaniye gri ."
+],
+[
+"watch",
+"köprü hangi renk ?",
+"köprü beyaz ."
+],
+[
+"watch",
+"kemer hangi renk ?",
+"kemer beyaz ."
+],
+[
+"tell",
+"ayna gri ."
+],
+[
+"watch",
+"kova hangi renk ?",
+"kova pembe ."
+],
+[
+"tell",
+"pencere sarı ."
+],
+[
+"watch",
+"çit hangi renk ?",
+"çit beyaz ."
+],
+[
+"watch",
+"havlu hangi renk ?",
+"havlu sarı ."
+],
+[
+"watch",
+"sandalye hangi renk ?",
+"sandalye turuncu ."
+],
+[
+"tell",
+"kazak beyaz ."
+],
+[
+"watch",
+"koltuk hangi renk ?",
+"koltuk beyaz ."
+],
+[
+"tell",
+"duvar sarı ."
+],
+[
+"tell",
+"süpürge pembe ."
+],
+[
+"tell",
+"tarak mor ."
+],
+[
+"watch",
+"sabun hangi renk ?",
+"sabun sarı ."
+],
+[
+"watch",
+"yelken hangi renk ?",
+"yelken turuncu ."
+],
+[
+"tell",
+"perde siyah ."
+],
+[
+"watch",
+"çatal hangi renk ?",
+"çatal pembe ."
+],
+[
+"watch",
+"lamba hangi renk ?",
+"lamba siyah ."
+],
+[
+"tell",
+"yastık gri ."
+],
+[
+"watch",
+"çatı hangi renk ?",
+"çatı turuncu ."
+],
+[
+"watch",
+"tekne hangi renk ?",
+"tekne yeşil ."
+],
+[
+"watch",
+"çorap hangi renk ?",
+"çorap yeşil ."
+],
+[
+"watch",
+"tabak hangi renk ?",
+"tabak sarı ."
+],
+[
+"watch",
+"kaşık hangi renk ?",
+"kaşık gri ."
+],
+[
+"watch",
+"bahçe hangi renk ?",
+"bahçe kırmızı ."
+],
+[
+"watch",
+"fırça hangi renk ?",
+"fırça beyaz ."
+],
+[
+"watch",
+"merdiven hangi renk ?",
+"merdiven mavi ."
+],
+[
+"watch",
+"kule hangi renk ?",
+"kule yeşil ."
+],
+[
+"watch",
+"halı hangi renk ?",
+"halı gri ."
+],
+[
+"tell",
+"tencere kırmızı ."
+],
+[
+"watch",
+"şapka hangi renk ?",
+"şapka gri ."
+],
+[
+"watch",
+"vazo hangi renk ?",
+"vazo kırmızı ."
+],
+[
+"watch",
+"kulübe hangi renk ?",
+"kulübe gri ."
+],
+[
+"watch",
+"sürahi hangi renk ?",
+"sürahi yeşil ."
+]
+],
+"mind": "fresh",
+"name": "recall",
+"variant": "full"
+},
+{
+"ask": [],
+"ledger": true,
+"life": [
+[
+"converse",
+"benim adım orhan"
+],
+[
+"converse",
+"teşekkür ederim"
+],
+[
+"converse",
+"en sevdiğim yemek makarna"
+],
+[
+"converse",
+"merhaba"
+],
+[
+"converse",
+"doğduğum şehir samsun"
+],
+[
+"converse",
+"nasılsın"
+],
+[
+"converse",
+"kedimin adı boncuk"
+],
+[
+"converse",
+"dün geç yattım"
+],
+[
+"converse",
+"akşam yürüyüşe çıkacağım"
+],
+[
+"converse",
+"benim yaşım 52"
+],
+[
+"converse",
+"merhaba"
+],
+[
+"converse",
+"dün geç yattım"
+],
+[
+"converse",
+"en sevdiğim renk kırmızı"
+],
+[
+"converse",
+"dün geç yattım"
+],
+[
+"converse",
+"akşam yürüyüşe çıkacağım"
+],
+[
+"ask",
+{
+"keys": [
+"makarna"
+],
+"mode": "holds",
+"not": [
+"mantı",
+"pilav",
+"çorba",
+"börek"
+],
+"q": "en sevdiğim yemek ne ?",
+"tag": "told in conversation, asked later"
+}
+],
+[
+"ask",
+{
+"keys": [
+"boncuk"
+],
+"mode": "holds",
+"not": [
+"pamuk",
+"duman",
+"zeytin",
+"tarçın"
+],
+"q": "kedimin adı ne ?",
+"tag": "told in conversation, asked later"
+}
+],
+[
+"ask",
+{
+"keys": [
+"samsun"
+],
+"mode": "holds",
+"not": [
+"izmir",
+"bursa",
+"konya",
+"adana"
+],
+"q": "doğduğum şehir neresi ?",
+"tag": "told in conversation, asked later"
+}
+],
+[
+"ask",
+{
+"keys": [
+"52"
+],
+"mode": "holds",
+"not": [
+"27",
+"34",
+"41",
+"19",
+"63"
+],
+"q": "benim yaşım kaç ?",
+"tag": "told in conversation, asked later"
+}
+],
+[
+"ask",
+{
+"keys": [
+"orhan"
+],
+"mode": "holds",
+"not": [
+"yasin",
+"elif",
+"murat",
+"zehra",
+"kerem",
+"aylin"
+],
+"q": "benim adım ne ?",
+"tag": "told in conversation, asked later"
+}
+],
+[
+"ask",
+{
+"keys": [
+"kırmızı"
+],
+"mode": "holds",
+"not": [
+"mavi",
+"yeşil",
+"mor",
+"turuncu",
+"sarı"
+],
+"q": "en sevdiğim renk ne ?",
+"tag": "told in conversation, asked later"
+}
+],
+[
+"converse",
+"benim adım yasin"
+],
+[
+"converse",
+"teşekkür ederim"
+],
+[
+"ask",
+{
+"keys": [
+"yasin"
+],
+"mode": "holds",
+"not": [
+"elif",
+"murat",
+"zehra",
+"kerem",
+"aylin",
+"orhan"
+],
+"q": "benim adım ne ?",
+"tag": "told again otherwise, asked later"
+}
+],
+[
+"ask",
+{
+"keys": [],
+"mode": "silent",
+"not": [],
+"q": "babamın adı ne ?",
+"tag": "control: never told"
+}
+],
+[
+"ask",
+{
+"keys": [],
+"mode": "silent",
+"not": [],
+"q": "arabamın rengi ne ?",
+"tag": "control: never told"
+}
+],
+[
+"ask",
+{
+"keys": [],
+"mode": "none",
+"not": [],
+"q": "ne düşünüyorsun ?",
+"tag": "everyday line, no key"
+}
+],
+[
+"ask",
+{
+"keys": [],
+"mode": "none",
+"not": [],
+"q": "bana bir şey anlat",
+"tag": "everyday line, no key"
+}
+],
+[
+"ask",
+{
+"keys": [],
+"mode": "none",
+"not": [],
+"q": "bugün ne yapalım ?",
+"tag": "everyday line, no key"
+}
+]
+],
+"mind": "fresh",
+"name": "conversation (fresh mind)",
+"variant": "full"
+},
+{
+"ask": [],
+"ledger": true,
+"life": [
+[
+"converse",
+"kedimin adı tarçın"
+],
+[
+"converse",
+"teşekkür ederim"
+],
+[
+"converse",
+"dün geç yattım"
+],
+[
+"converse",
+"benim yaşım 63"
+],
+[
+"converse",
+"akşam yürüyüşe çıkacağım"
+],
+[
+"converse",
+"kahve içtim"
+],
+[
+"converse",
+"benim adım murat"
+],
+[
+"converse",
+"nasılsın"
+],
+[
+"converse",
+"en sevdiğim yemek pilav"
+],
+[
+"converse",
+"nasılsın"
+],
+[
+"converse",
+"teşekkür ederim"
+],
+[
+"converse",
+"doğduğum şehir adana"
+],
+[
+"converse",
+"dün geç yattım"
+],
+[
+"converse",
+"nasılsın"
+],
+[
+"converse",
+"en sevdiğim renk mor"
+],
+[
+"converse",
+"biraz yorgunum"
+],
+[
+"converse",
+"bugün hava çok güzel"
+],
+[
+"ask",
+{
+"keys": [
+"pilav"
+],
+"mode": "holds",
+"not": [
+"mantı",
+"çorba",
+"börek",
+"makarna"
+],
+"q": "en sevdiğim yemek ne ?",
+"tag": "told in conversation, asked later"
+}
+],
+[
+"ask",
+{
+"keys": [
+"murat"
+],
+"mode": "holds",
+"not": [
+"yasin",
+"elif",
+"zehra",
+"kerem",
+"aylin",
+"orhan"
+],
+"q": "benim adım ne ?",
+"tag": "told in conversation, asked later"
+}
+],
+[
+"ask",
+{
+"keys": [
+"adana"
+],
+"mode": "holds",
+"not": [
+"izmir",
+"bursa",
+"konya",
+"samsun"
+],
+"q": "doğduğum şehir neresi ?",
+"tag": "told in conversation, asked later"
+}
+],
+[
+"ask",
+{
+"keys": [
+"mor"
+],
+"mode": "holds",
+"not": [
+"mavi",
+"yeşil",
+"turuncu",
+"kırmızı",
+"sarı"
+],
+"q": "en sevdiğim renk ne ?",
+"tag": "told in conversation, asked later"
+}
+],
+[
+"ask",
+{
+"keys": [
+"tarçın"
+],
+"mode": "holds",
+"not": [
+"pamuk",
+"duman",
+"zeytin",
+"boncuk"
+],
+"q": "kedimin adı ne ?",
+"tag": "told in conversation, asked later"
+}
+],
+[
+"ask",
+{
+"keys": [
+"63"
+],
+"mode": "holds",
+"not": [
+"27",
+"34",
+"41",
+"19",
+"52"
+],
+"q": "benim yaşım kaç ?",
+"tag": "told in conversation, asked later"
+}
+],
+[
+"converse",
+"benim adım kerem"
+],
+[
+"converse",
+"bugün hava çok güzel"
+],
+[
+"ask",
+{
+"keys": [
+"kerem"
+],
+"mode": "holds",
+"not": [
+"yasin",
+"elif",
+"murat",
+"zehra",
+"aylin",
+"orhan"
+],
+"q": "benim adım ne ?",
+"tag": "told again otherwise, asked later"
+}
+],
+[
+"ask",
+{
+"keys": [],
+"mode": "silent",
+"not": [],
+"q": "babamın adı ne ?",
+"tag": "control: never told"
+}
+],
+[
+"ask",
+{
+"keys": [],
+"mode": "silent",
+"not": [],
+"q": "arabamın rengi ne ?",
+"tag": "control: never told"
+}
+],
+[
+"ask",
+{
+"keys": [],
+"mode": "none",
+"not": [],
+"q": "ne düşünüyorsun ?",
+"tag": "everyday line, no key"
+}
+],
+[
+"ask",
+{
+"keys": [],
+"mode": "none",
+"not": [],
+"q": "bana bir şey anlat",
+"tag": "everyday line, no key"
+}
+],
+[
+"ask",
+{
+"keys": [],
+"mode": "none",
+"not": [],
+"q": "bugün ne yapalım ?",
+"tag": "everyday line, no key"
+}
+]
+],
+"mind": "raised",
+"name": "conversation (raised mind)",
+"variant": "full"
+},
+{
+"ask": [
+{
+"keys": [
+"karivi"
+],
+"mode": "exact",
+"not": [],
+"q": "necati in kodu nedir ?",
+"tag": "kept"
+},
+{
+"keys": [
+"kalusa"
+],
+"mode": "exact",
+"not": [],
+"q": "sevgi in kodu nedir ?",
+"tag": "kept"
+},
+{
+"keys": [
+"penevi"
+],
+"mode": "exact",
+"not": [],
+"q": "fatoş in kodu nedir ?",
+"tag": "kept"
+},
+{
+"keys": [
+"todori"
+],
+"mode": "exact",
+"not": [],
+"q": "ilker in kodu nedir ?",
+"tag": "kept"
+},
+{
+"keys": [
+"metodo"
+],
+"mode": "exact",
+"not": [],
+"q": "gönül in kodu nedir ?",
+"tag": "kept"
+},
+{
+"keys": [],
+"mode": "silent",
+"not": [
+"perika"
+],
+"q": "nermin in kodu nedir ?",
+"tag": "forgotten"
+},
+{
+"keys": [],
+"mode": "silent",
+"not": [
+"ridolu"
+],
+"q": "bülent in kodu nedir ?",
+"tag": "forgotten"
+},
+{
+"keys": [
+"tonedo"
+],
+"mode": "exact",
+"not": [],
+"q": "tarık in kodu nedir ?",
+"tag": "kept"
+}
+],
+"ledger": true,
+"life": [
+[
+"watch",
+"necati in kodu nedir ?",
+"karivi ."
+],
+[
+"watch",
+"sevgi in kodu nedir ?",
+"kalusa ."
+],
+[
+"watch",
+"fatoş in kodu nedir ?",
+"penevi ."
+],
+[
+"watch",
+"ilker in kodu nedir ?",
+"todori ."
+],
+[
+"watch",
+"gönül in kodu nedir ?",
+"metodo ."
+],
+[
+"watch",
+"nermin in kodu nedir ?",
+"perika ."
+],
+[
+"watch",
+"bülent in kodu nedir ?",
+"ridolu ."
+],
+[
+"watch",
+"tarık in kodu nedir ?",
+"tonedo ."
+],
+[
+"forget",
+5
+],
+[
+"forget",
+6
+]
+],
+"mind": "fresh",
+"name": "forget",
+"variant": "full"
+},
+{
+"ask": [],
+"chars": 384,
+"life": [],
+"mind": "fresh",
+"name": "text",
+"path": "docs/ZIHIN_KILAVUZ.md",
+"sha256": "3653d2d395a63fc18b6f45b5dd87469a67d91536c3aa9ed68abb97c3a25e274e",
+"variant": "full"
+}
+]
+}
