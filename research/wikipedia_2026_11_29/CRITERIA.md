@@ -61,3 +61,19 @@ Each would be looked at again on a second part of the text before anything is sa
 - Conversation in forms never shown.
 - A comparison with a Transformer trained on the same text (that needs its own run and criteria).
 - Anything about the meaning of what is read.
+
+## Amendment, made before the run (29 November 2026)
+
+A first trial of the runner, up to the first checkpoint only, showed that the first article of the dump ("Cengiz
+Han") is 110,043 characters long. At 10^5 characters the mind has read one article, so the form "X nedir ?" could be
+shown with one dialogue only, and one dialogue cannot confirm a form. Nothing else was measured in that trial
+except what the first checkpoint gives without the form (prediction 4.42 bits a character; 100 of 100 never-read
+things met with silence; silence to every open line).
+
+Changed, before any checkpoint with the form taught had been run:
+
+- The form is taught once, at the first checkpoint where 8 articles that fit the question have been read.
+- At the checkpoints before it, "read, never asked" is not asked (there is no form to read it with). Prediction,
+  "never read" and the open lines are measured at every checkpoint.
+
+The predictions are unchanged.

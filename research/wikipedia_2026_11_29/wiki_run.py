@@ -150,12 +150,12 @@ def main() -> None:
             t_read += time.time() - t0
             if read // 10 ** 6 != start // 10 ** 6:
                 print("  read %d characters (%d articles), %.0f s" % (read, line_at, t_read), flush=True)
-        if not taught:                                       # the form is taught once
-            for i in sorted(firsts):
-                if i in where and len(taught) < TAUGHT:
-                    title, first = firsts[i]
-                    c.watch(title + " nedir ?", first)
-                    taught.append(i)
+        ready = [i for i in sorted(firsts) if i in where]
+        if not taught and len(ready) >= TAUGHT:              # the form is taught once, when 8 articles that fit it
+            for i in ready[:TAUGHT]:                         # have been read (CRITERIA.md, the amendment)
+                title, first = firsts[i]
+                c.watch(title + " nedir ?", first)
+                taught.append(i)
         row = {"code": code, "note": a.note, "checkpoint": checkpoint, "chars_read": read, "articles_read": line_at,
                "seconds_reading": round(t_read, 1), "chars_per_second": round(read / max(t_read, 1e-9)),
                "taught": [firsts[i][0] for i in taught]}
@@ -167,7 +167,7 @@ def main() -> None:
         early = [i for i in read_lines if where[i][1] <= 0.1 * read]
         late = [i for i in read_lines if where[i][0] >= 0.9 * read]
         row["read_never_asked"], row["examples"] = {}, {}
-        for name, pool in (("first tenth", early), ("last tenth", late)):
+        for name, pool in (("first tenth", early if taught else []), ("last tenth", late if taught else [])):
             got, shown = Counter(), []
             for i in rng.sample(pool, min(ASKED, len(pool))):
                 title, first = firsts[i]
